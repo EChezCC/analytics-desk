@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-10-31",
-  "end": "2026-11-27"
+  "start": "2026-11-01",
+  "end": "2026-11-28"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 120,
-  "sessions": 146,
-  "pageviews": 189,
+  "users": 116,
+  "sessions": 143,
+  "pageviews": 184,
   "daily": [
-   {
-    "day": "2026-10-31",
-    "users": 5,
-    "sessions": 5,
-    "pageviews": 6
-   },
    {
     "day": "2026-11-01",
     "users": 3,
@@ -177,18 +171,24 @@
     "users": 7,
     "sessions": 7,
     "pageviews": 9
+   },
+   {
+    "day": "2026-11-28",
+    "users": 1,
+    "sessions": 2,
+    "pageviews": 1
    }
   ],
   "top_pages": [
    {
     "page": "/es/",
-    "views": 63,
-    "users": 48
+    "views": 60,
+    "users": 46
    },
    {
     "page": "/",
-    "views": 44,
-    "users": 35
+    "views": 42,
+    "users": 33
    },
    {
     "page": "/es/historia-de-la-musica/",
@@ -234,11 +234,11 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 69
+    "sessions": 67
    },
    {
     "channel": "Organic Video",
-    "sessions": 49
+    "sessions": 48
    },
    {
     "channel": "Organic Search",
@@ -251,16 +251,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 124,
-  "sessions": 150,
-  "pageviews": 198
+  "users": 120,
+  "sessions": 147,
+  "pageviews": 193
  },
- "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (571 paths)",
+ "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (575 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
   "clicks": 7,
-  "impressions": 248,
+  "impressions": 257,
   "top_queries": [
    {
     "query": "letras mix merengues (eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1on) dj doo",
@@ -301,8 +301,8 @@
    {
     "query": "lyrics olga ta\u00f1on, juan luis guerra, elvis crespo mix merengue",
     "clicks": 0,
-    "impressions": 1,
-    "position": 9
+    "impressions": 4,
+    "position": 14.2
    },
    {
     "query": "merengue de los 80 dominicano",
@@ -311,16 +311,16 @@
     "position": 11
    },
    {
+    "query": "merengue dominicano de los 80 y 90",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 13
+   },
+   {
     "query": "merengueros dominicanos de los 80",
     "clicks": 0,
     "impressions": 1,
     "position": 21
-   },
-   {
-    "query": "merengues de los 80",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 3
    }
   ]
  }
