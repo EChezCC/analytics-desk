@@ -1,8 +1,8 @@
 {
  "domain": "morntidemusic.com",
  "range": {
-  "start": "2026-11-01",
-  "end": "2026-11-28"
+  "start": "2026-11-02",
+  "end": "2026-11-29"
  },
  "ga4_note": "Admin API lookup unavailable (Admin API 403); using seo-api configured ID 558780885 (name not verified)",
  "ga4_property": "558780885",
@@ -89,13 +89,13 @@
  "gsc": {
   "property": "https://morntidemusic.com/",
   "clicks": 0,
-  "impressions": 45,
+  "impressions": 46,
   "top_queries": [
    {
     "query": "brain focus",
     "clicks": 0,
-    "impressions": 2,
-    "position": 76.5
+    "impressions": 4,
+    "position": 71.8
    },
    {
     "query": "morning tide",
@@ -112,8 +112,8 @@
    {
     "query": "morntide",
     "clicks": 0,
-    "impressions": 5,
-    "position": 3
+    "impressions": 3,
+    "position": 2.3
    }
   ]
  }

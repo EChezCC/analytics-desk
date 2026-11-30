@@ -1,10 +1,17 @@
 {
- "fetched": "2026-11-29T09:57-05:00",
- "subs_public": 499,
- "studio_day": "2026-11-29",
- "subs_studio": 499,
- "earn": 923,
+ "fetched": "2026-11-30T05:53-05:00",
+ "subs_public": 501,
+ "studio_day": "2026-11-30",
+ "subs_studio": 501,
+ "earn": 924,
  "uploads": [
+  {
+   "id": "JecIfJ19IgA",
+   "title": "Why You Procrastinate Even When You Care (And 4 Ways to Break the Loop) | Morntide Focus Lab",
+   "views": 11,
+   "duration": 506,
+   "live": null
+  },
   {
    "id": "2TQeCPvbjLI",
    "title": "Why Your Brain Chooses Distraction Over Deep Work (The Dopamine Loop) | Morntide Focus Lab",
@@ -155,7 +162,7 @@
   {
    "id": "64tyeo8LkDM",
    "title": "Quiet Pool: 53 Minutes of Ambient Sleep Music",
-   "views": 170,
+   "views": 171,
    "duration": 3200,
    "live": null
   },
@@ -428,7 +435,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-11-29)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-11-30)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

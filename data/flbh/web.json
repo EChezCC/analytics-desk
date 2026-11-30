@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-01",
-  "end": "2026-11-28"
+  "start": "2026-11-02",
+  "end": "2026-11-29"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 2340,
-  "sessions": 2354,
-  "pageviews": 2387,
+  "users": 2250,
+  "sessions": 2262,
+  "pageviews": 2298,
   "daily": [
-   {
-    "day": "2026-11-01",
-    "users": 98,
-    "sessions": 98,
-    "pageviews": 98
-   },
    {
     "day": "2026-11-02",
     "users": 183,
@@ -177,6 +171,12 @@
     "users": 12,
     "sessions": 12,
     "pageviews": 12
+   },
+   {
+    "day": "2026-11-29",
+    "users": 8,
+    "sessions": 8,
+    "pageviews": 9
    }
   ],
   "top_pages": [
@@ -187,8 +187,8 @@
    },
    {
     "page": "/ramps/pinellas/fred-howard-park-wave-runner-launch-area",
-    "views": 9,
-    "users": 9
+    "views": 8,
+    "users": 8
    },
    {
     "page": "/guides/florida-channel-markers-icw",
@@ -234,11 +234,11 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 2243
+    "sessions": 2149
    },
    {
     "channel": "Organic Search",
-    "sessions": 96
+    "sessions": 100
    },
    {
     "channel": "AI Assistant",
@@ -249,26 +249,22 @@
     "sessions": 1
    },
    {
-    "channel": "Referral",
-    "sessions": 1
-   },
-   {
     "channel": "Unassigned",
     "sessions": 1
    }
   ]
  },
  "ga4_raw": {
-  "users": 2492,
-  "sessions": 2506,
-  "pageviews": 2542
+  "users": 2390,
+  "sessions": 2404,
+  "pageviews": 2442
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 0,
-  "impressions": 51,
+  "impressions": 63,
   "top_queries": [
    {
     "query": "collier boat ramp",
@@ -285,8 +281,8 @@
    {
     "query": "naples boat ramps",
     "clicks": 0,
-    "impressions": 6,
-    "position": 59.3
+    "impressions": 7,
+    "position": 60.3
    },
    {
     "query": "rainbow trout florida",
@@ -321,8 +317,8 @@
    {
     "query": "tampa boat ramps",
     "clicks": 0,
-    "impressions": 2,
-    "position": 42.5
+    "impressions": 3,
+    "position": 48
    },
    {
     "query": "tiderider boat docks hobe sound",
