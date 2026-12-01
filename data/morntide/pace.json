@@ -166,12 +166,16 @@
     {
      "day": "2026-11-30",
      "value": 501
+    },
+    {
+     "day": "2026-12-01",
+     "value": 501
     }
    ],
-   "rate_per_day": 0.043,
-   "window": "2026-10-14 to 2026-11-30 (47 days)",
+   "rate_per_day": 0.042,
+   "window": "2026-10-14 to 2026-12-01 (48 days)",
    "last": 501,
-   "projected": "2059-01-07",
+   "projected": "2059-09-15",
    "status": "projected"
   },
   {
@@ -326,10 +330,14 @@
     {
      "day": "2026-11-25",
      "value": 924
+    },
+    {
+     "day": "2026-11-26",
+     "value": 924
     }
    ],
-   "rate_per_day": -0.043,
-   "window": "2026-10-09 to 2026-11-25 (47 days)",
+   "rate_per_day": -0.042,
+   "window": "2026-10-09 to 2026-11-26 (48 days)",
    "last": 924,
    "status": "No net growth in window; no projection."
   }

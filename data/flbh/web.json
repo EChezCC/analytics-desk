@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-02",
-  "end": "2026-11-29"
+  "start": "2026-11-03",
+  "end": "2026-11-30"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 2250,
-  "sessions": 2262,
-  "pageviews": 2298,
+  "users": 2076,
+  "sessions": 2089,
+  "pageviews": 2129,
   "daily": [
-   {
-    "day": "2026-11-02",
-    "users": 183,
-    "sessions": 182,
-    "pageviews": 183
-   },
    {
     "day": "2026-11-03",
     "users": 75,
@@ -177,6 +171,12 @@
     "users": 8,
     "sessions": 8,
     "pageviews": 9
+   },
+   {
+    "day": "2026-11-30",
+    "users": 9,
+    "sessions": 9,
+    "pageviews": 14
    }
   ],
   "top_pages": [
@@ -196,6 +196,11 @@
     "users": 6
    },
    {
+    "page": "/map/",
+    "views": 6,
+    "users": 5
+   },
+   {
     "page": "/ramps/franklin/",
     "views": 6,
     "users": 2
@@ -204,11 +209,6 @@
     "page": "/ramps/pinellas/fred-howard-park-gulf-beach-kayak-launch",
     "views": 6,
     "users": 6
-   },
-   {
-    "page": "/map/",
-    "views": 5,
-    "users": 4
    },
    {
     "page": "/ramps/escambia/smiths-fish-camp-pay-ramp",
@@ -234,7 +234,7 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 2149
+    "sessions": 1975
    },
    {
     "channel": "Organic Search",
@@ -245,26 +245,26 @@
     "sessions": 11
    },
    {
-    "channel": "Organic Social",
-    "sessions": 1
+    "channel": "Unassigned",
+    "sessions": 2
    },
    {
-    "channel": "Unassigned",
+    "channel": "Organic Social",
     "sessions": 1
    }
   ]
  },
  "ga4_raw": {
-  "users": 2390,
-  "sessions": 2404,
-  "pageviews": 2442
+  "users": 2208,
+  "sessions": 2222,
+  "pageviews": 2265
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 0,
-  "impressions": 63,
+  "impressions": 71,
   "top_queries": [
    {
     "query": "collier boat ramp",
@@ -281,8 +281,8 @@
    {
     "query": "naples boat ramps",
     "clicks": 0,
-    "impressions": 7,
-    "position": 60.3
+    "impressions": 8,
+    "position": 62.1
    },
    {
     "query": "rainbow trout florida",
@@ -323,8 +323,8 @@
    {
     "query": "tiderider boat docks hobe sound",
     "clicks": 0,
-    "impressions": 4,
-    "position": 98.2
+    "impressions": 5,
+    "position": 98.6
    }
   ]
  }

@@ -1,21 +1,21 @@
 {
- "fetched": "2026-11-30T09:57-05:00",
+ "fetched": "2026-12-01T05:59-05:00",
  "subs_public": 501,
- "studio_day": "2026-11-30",
+ "studio_day": "2026-12-01",
  "subs_studio": 501,
  "earn": 924,
  "uploads": [
   {
    "id": "JecIfJ19IgA",
    "title": "Why You Procrastinate Even When You Care (And 4 Ways to Break the Loop) | Morntide Focus Lab",
-   "views": 11,
+   "views": 16,
    "duration": 506,
    "live": null
   },
   {
    "id": "2TQeCPvbjLI",
    "title": "Why Your Brain Chooses Distraction Over Deep Work (The Dopamine Loop) | Morntide Focus Lab",
-   "views": 5,
+   "views": 6,
    "duration": 501,
    "live": null
   },
@@ -50,7 +50,7 @@
   {
    "id": "I16A-_kPbvY",
    "title": "Can Bachata Lo-Fi Make Your Night Feel Like Santo Domingo?",
-   "views": 2,
+   "views": 3,
    "duration": 1659,
    "live": null
   },
@@ -435,7 +435,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-11-30)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-01)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
