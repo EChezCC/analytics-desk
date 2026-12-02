@@ -1,21 +1,21 @@
 {
- "fetched": "2026-12-01T09:54-05:00",
+ "fetched": "2026-12-02T05:48-05:00",
  "subs_public": 501,
- "studio_day": "2026-12-01",
+ "studio_day": "2026-12-02",
  "subs_studio": 501,
  "earn": 924,
  "uploads": [
   {
    "id": "lTUfTkXYYAE",
    "title": "Electric Piano & Restrained Guitar — 2 Hours of Deep Work Focus Music (No Vocals) | Morntide",
-   "views": 0,
+   "views": 8,
    "duration": 7216,
    "live": null
   },
   {
    "id": "JecIfJ19IgA",
    "title": "Why You Procrastinate Even When You Care (And 4 Ways to Break the Loop) | Morntide Focus Lab",
-   "views": 16,
+   "views": 17,
    "duration": 506,
    "live": null
   },
@@ -442,7 +442,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-01)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-02)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

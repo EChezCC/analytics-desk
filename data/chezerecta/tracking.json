@@ -1,91 +1,98 @@
 {
- "fetched": "2026-12-01T09:54-05:00",
- "subs_public": 6900,
- "studio_day": "2026-12-01",
- "subs_studio": 6898,
+ "fetched": "2026-12-02T05:48-05:00",
+ "subs_public": 6940,
+ "studio_day": "2026-12-02",
+ "subs_studio": 6943,
  "earn": null,
  "uploads": [
   {
+   "id": "D-4wuSJMhlA",
+   "title": "Rubby Pérez in the Mix: The Hits That Made History 🇩🇴",
+   "views": 877,
+   "duration": 4981,
+   "live": null
+  },
+  {
    "id": "FtujHeLaqNc",
    "title": "20 Songs to Fall in Love: The Best Selection of Spanish Ballads ❤️",
-   "views": 142,
+   "views": 548,
    "duration": 5016,
    "live": null
   },
   {
    "id": "fP4KE92CfMc",
    "title": "90s and 2000s Bachata Mix — The 20 Most Sung Bachatas | DJ Chezerecta",
-   "views": 519,
+   "views": 561,
    "duration": 5144,
    "live": null
   },
   {
    "id": "yrOPJrQ3-vg",
    "title": "Lost in the Sound of Heartbeat Weather | Original Deep House",
-   "views": 104,
+   "views": 105,
    "duration": 2653,
    "live": null
   },
   {
    "id": "kKZn6efcUU8",
    "title": "2000s Merengue Mix: Elvis Crespo, Juan Luis Guerra and More Classics",
-   "views": 369,
+   "views": 396,
    "duration": 3356,
    "live": null
   },
   {
    "id": "nCLD0A8pdq0",
    "title": "Silvio Mora — Llegó el Pavo (Versión Cartoon) | DJ Chezerecta",
-   "views": 8300,
+   "views": 9700,
    "duration": 194,
    "live": null
   },
   {
    "id": "QB06A9QuJdU",
    "title": "Music History S1E1: A Night of Boleros (El Reloj, Payaso) | DJ Chezerecta",
-   "views": 271,
+   "views": 277,
    "duration": 4454,
    "live": null
   },
   {
    "id": "0R0I7iQncTo",
    "title": "For Connoisseurs Only: The 20 Essential Salsa Baúl Anthems You Can't Miss",
-   "views": 97000,
+   "views": 105000,
    "duration": 6756,
    "live": null
   },
   {
    "id": "vVRqlxX5IKs",
    "title": "El Cuco and Los Dueños del Swing in a single Mix! 🎧 Non-Stop Merengue",
-   "views": 16000,
+   "views": 19000,
    "duration": 5238,
    "live": null
   },
   {
    "id": "auQYqMEFXsg",
    "title": "¡Solo Éxitos! Merengue de los 90: La Mejor Selección para tu Fiesta 💃🔥",
-   "views": 127000,
+   "views": 133000,
    "duration": 5257,
    "live": null
   },
   {
    "id": "VhWJrM9CfcI",
    "title": "Press Play on the Party! Cumbia Mix 2026 (20 Originals) 🔥🎧",
-   "views": 482,
+   "views": 485,
    "duration": 3011,
    "live": null
   },
   {
    "id": "9wpPWbF1Igk",
    "title": "Missing the Dominican flavor? This mix takes you back home",
-   "views": 483,
+   "views": 492,
    "duration": 4999,
    "live": null
   },
   {
    "id": "HUjm5IoPjHk",
    "title": "Only Classic Bachata: Anthony Santos, Aventura, Frank Reyes and more 🔥✔✔",
-   "views": 628,
+   "views": 639,
    "duration": 5001,
    "live": null
   },
@@ -99,7 +106,7 @@
   {
    "id": "sRMAtMQO4K0",
    "title": "Only the Best: 90s Freestyle Classics (Locked Play Order) 🕺",
-   "views": 603,
+   "views": 605,
    "duration": 6308,
    "live": null
   },
@@ -113,14 +120,14 @@
   {
    "id": "YxDf4e6hNWE",
    "title": "2000s Reggaetón — Golden Classic Mix (Daddy Yankee, Don Omar, Wisin & Yandel) | DJ Chezerecta",
-   "views": 504,
+   "views": 503,
    "duration": 4400,
    "live": null
   },
   {
    "id": "qo9lvqZ34e4",
    "title": "DJ Chezerecta - A Vallenato That Is True (Official Video)",
-   "views": 219,
+   "views": 221,
    "duration": 185,
    "live": null
   },
@@ -134,14 +141,14 @@
   {
    "id": "ezk1UqGkzQE",
    "title": "The Best of Classic Salsa 🎺🔥 Golden Mix (Héctor Lavoe, Celia Cruz, Rubén Blades, Frankie Ruiz)",
-   "views": 904,
+   "views": 931,
    "duration": 6116,
    "live": null
   },
   {
    "id": "_fHb1TAWwZo",
    "title": "Así sonaba la República Dominicana en los 80s | Mix Clásico",
-   "views": 497000,
+   "views": 509000,
    "duration": 5019,
    "live": null
   },
@@ -176,14 +183,14 @@
   {
    "id": "cL2in_1WVug",
    "title": "Lost in the Rain 🌧️ Sensual Bachata x R&B | Late Night Rhythms",
-   "views": 28,
+   "views": 29,
    "duration": 183,
    "live": null
   },
   {
    "id": "rpnx9YeW5Ns",
    "title": "My partner won't be able to resist this bachata | Burning Slowly | DJ Chezerecta",
-   "views": 37,
+   "views": 39,
    "duration": 215,
    "live": null
   },
@@ -211,7 +218,7 @@
   {
    "id": "gX8CCpAUOd8",
    "title": "Bolero a las Cuatro | The Perfect Late Night Bolero Track",
-   "views": 46,
+   "views": 47,
    "duration": 253,
    "live": null
   },
@@ -225,7 +232,7 @@
   {
    "id": "zS89Xb5Mv7s",
    "title": "Alleyway Accordion | Original Typical Merengue 2026 | DJ Chezerecta",
-   "views": 53,
+   "views": 56,
    "duration": 192,
    "live": null
   },
@@ -239,7 +246,7 @@
   {
    "id": "erWtoSBWIM8",
    "title": "Backyard Vallenato like at Grandma's House | Romantic Mix | DJ Chezerecta",
-   "views": 122,
+   "views": 123,
    "duration": 1354,
    "live": null
   },
@@ -267,7 +274,7 @@
   {
    "id": "jK5mJtu17q4",
    "title": "¿Quién es la Morena? | Pa'l Tíguere y la Morena de DJ Chezerecta",
-   "views": 65,
+   "views": 70,
    "duration": 187,
    "live": null
   },
@@ -281,21 +288,21 @@
   {
    "id": "wqExFdUeU0w",
    "title": "90s Pop Mix | Wheel of Fortune, Return of the Mack, The Sign, What Is Love… | DJ Chezerecta",
-   "views": 862,
+   "views": 864,
    "duration": 3669,
    "live": null
   },
   {
    "id": "gwXWy6fg36E",
    "title": "Your Perfume on My Pillow | Romantic Bachata (Official Video)",
-   "views": 172,
+   "views": 176,
    "duration": 179,
    "live": null
   },
   {
    "id": "PZ6SUCDAzSM",
    "title": "DEMBOW MIX 🔥 Bad Bunny, El Alfa, Karol G | Classic & Modern Dembow",
-   "views": 401,
+   "views": 403,
    "duration": 3235,
    "live": null
   },
@@ -309,7 +316,7 @@
   {
    "id": "gESUjka6Q3Q",
    "title": "MIX SALSA DURA 🎺 Grupo Niche, Joe Arroyo, Willie Colon | Clásicos Bravos",
-   "views": 280,
+   "views": 284,
    "duration": 7335,
    "live": null
   },
@@ -344,7 +351,7 @@
   {
    "id": "5WP-_FVC7Xw",
    "title": "Noches Sonideras — Full Album | Cumbia Sonidera (Official)",
-   "views": 309,
+   "views": 310,
    "duration": 1381,
    "live": null
   },
@@ -358,7 +365,7 @@
   {
    "id": "UQXNazwzf1s",
    "title": "BACHATAS QUE DUELEN 💔 Aventura, Zacarías Ferreira, Luis Vargas | Amargue & Romántica",
-   "views": 287,
+   "views": 286,
    "duration": 4837,
    "live": null
   },
@@ -386,7 +393,7 @@
   {
    "id": "z0iQlFW_F4w",
    "title": "MERENGUE MIX VOL. 2 🔥 Elvis Crespo, Juan Luis Guerra, Wilfrido Vargas | Dominican Classics",
-   "views": 509,
+   "views": 510,
    "duration": 4018,
    "live": null
   },
@@ -407,7 +414,7 @@
   {
    "id": "xRlcpZzmtwU",
    "title": "DJ Chezerecta Presents Salsa Dominicana (Official Video) | Yiyo Sarante and More",
-   "views": 724,
+   "views": 726,
    "duration": 4897,
    "live": null
   },
@@ -421,7 +428,7 @@
   {
    "id": "_stz9sNJrRY",
    "title": "Halloween Party Mix 2026: Bad Bunny, Daddy Yankee and more 👻",
-   "views": 916,
+   "views": 917,
    "duration": 2275,
    "live": null
   },
@@ -435,14 +442,14 @@
   {
    "id": "U5_j7XAX1CQ",
    "title": "DOMINICAN BIRTHDAY MIX 🎂 Juan Luis Guerra, Aventura and more | NON-STOP PARTY!",
-   "views": 91,
+   "views": 92,
    "duration": 6183,
    "live": null
   },
   {
    "id": "ixpT3pFRV-s",
    "title": "THE BEST CHRISTMAS SALSA El Gran Combo, Héctor Lavoe, Celia Cruz | Latin Christmas Salsa Mix",
-   "views": 650,
+   "views": 651,
    "duration": 5637,
    "live": null
   },
@@ -463,7 +470,7 @@
   {
    "id": "rFyM_O4LlRU",
    "title": "I Returned for Her Light 🌹 Romantic Bachata | The Light in Your Window (Official Video)",
-   "views": 169,
+   "views": 172,
    "duration": 256,
    "live": null
   },
@@ -477,7 +484,7 @@
   {
    "id": "QkzzL15urq8",
    "title": "Classic Merengue Mix 🔥 Juan Luis Guerra, Elvis Crespo, Sergio Vargas and More | DJ Chezerecta",
-   "views": 964,
+   "views": 965,
    "duration": 3384,
    "live": null
   },
@@ -526,7 +533,7 @@
   {
    "id": "mexzOt6jObE",
    "title": "Reggae & Dancehall Mix 2026 🔥 Sean Paul, Shaggy, Bob Marley, Vybz Kartel y Más | DJ Chezerecta",
-   "views": 101,
+   "views": 102,
    "duration": 2987,
    "live": null
   },
@@ -540,7 +547,7 @@
   {
    "id": "2K8VSZdA9-0",
    "title": "Reggaeton Mix 2026 🚀 Karol G x Blessd x Ozuna | La Mejor Selección de Perreo",
-   "views": 441,
+   "views": 442,
    "duration": 1865,
    "live": null
   },
@@ -553,7 +560,7 @@
   },
   {
    "id": "7it9ze-xJCM",
-   "title": "¿Quieres bailar? Merengue nuevo y noche de fiesta en el Malecón",
+   "title": "Wanna dance? New merengue and party night at the Malecón",
    "views": 36,
    "duration": 230,
    "live": null
@@ -687,7 +694,7 @@
   {
    "id": "U2k1y9-wFk0",
    "title": "DJ Chezerecta - Salsa Romántica Mix 2026 (Official Video)",
-   "views": 531,
+   "views": 532,
    "duration": 886,
    "live": null
   },
@@ -708,14 +715,14 @@
   {
    "id": "VUP9QzIg0JI",
    "title": "DJ Chezerecta - Somos El Pueblo (Official Video)",
-   "views": 147,
+   "views": 149,
    "duration": 179,
    "live": null
   },
   {
    "id": "zpCZ6e7GUGk",
    "title": "DJ Chezerecta - Saca la Pata (Official Video)",
-   "views": 110,
+   "views": 111,
    "duration": 180,
    "live": null
   },
@@ -862,7 +869,7 @@
   {
    "id": "ddj6anK6Q0Y",
    "title": "DJ Chezerecta - Aunque Sea Mentira (Official Video) | Bachata",
-   "views": 122,
+   "views": 123,
    "duration": 185,
    "live": null
   },
@@ -932,7 +939,7 @@
   {
    "id": "N4X76EMEBZA",
    "title": "DJ Chezerecta - Rompe Culo (Official Video) | Dominican Dembow",
-   "views": 107,
+   "views": 111,
    "duration": 165,
    "live": null
   },
@@ -983,7 +990,7 @@
   {
    "id": "BhlzJfQDaRM",
    "title": "DJ Chezerecta Radio (En Vivo / Live) | Latin Mix | Nov 24, 2026",
-   "views": 267,
+   "views": 269,
    "duration": 13969,
    "live": "was_live",
    "tag": null
@@ -991,7 +998,7 @@
   {
    "id": "1EobnFjFks4",
    "title": "Is This the Best Bachata Night Yet? DJ Chezerecta Live Stream",
-   "views": 42,
+   "views": 43,
    "duration": 17699,
    "live": "was_live",
    "tag": null
@@ -999,7 +1006,7 @@
   {
    "id": "9UtlW_o03Fk",
    "title": "After Hours R&B Session: DJ Chezerecta Live Stream",
-   "views": 71,
+   "views": 73,
    "duration": 17694,
    "live": "was_live",
    "tag": null
@@ -1007,7 +1014,7 @@
   {
    "id": "YlMQI1OcYF4",
    "title": "DJ Chezerecta Radio (Live) | Deep House Originals | Nov 10, 2026",
-   "views": 38,
+   "views": 41,
    "duration": 8883,
    "live": "was_live",
    "tag": null
@@ -1015,7 +1022,7 @@
   {
    "id": "R4W4LoTQ2BI",
    "title": "Romantic Boleros for the Night You Can't Sleep | DJ Chezerecta Live Radio",
-   "views": 78,
+   "views": 79,
    "duration": 16707,
    "live": "was_live",
    "tag": null
@@ -2358,7 +2365,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/chezerecta/latest.json (2026-12-01)",
+  "hours": "YouTube Studio Earn reading in data/chezerecta/latest.json (2026-12-02)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
