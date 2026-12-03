@@ -1,14 +1,14 @@
 {
- "fetched": "2026-12-03T04:55-05:00",
+ "fetched": "2026-12-03T06:00-05:00",
  "subs_public": 6980,
- "studio_day": "2026-12-02",
- "subs_studio": 6943,
+ "studio_day": "2026-12-03",
+ "subs_studio": 6989,
  "earn": null,
  "uploads": [
   {
    "id": "D-4wuSJMhlA",
    "title": "Rubby Pérez in the Mix: The Hits That Made History 🇩🇴",
-   "views": 8100,
+   "views": 8200,
    "duration": 4981,
    "live": null
   },
@@ -22,7 +22,7 @@
   {
    "id": "fP4KE92CfMc",
    "title": "90s and 2000s Bachata Mix — The 20 Most Sung Bachatas | DJ Chezerecta",
-   "views": 632,
+   "views": 633,
    "duration": 5144,
    "live": null
   },
@@ -560,7 +560,7 @@
   },
   {
    "id": "7it9ze-xJCM",
-   "title": "¿Quieres bailar? Merengue nuevo y noche de fiesta en el Malecón",
+   "title": "Wanna dance? New merengue and party night at the Malecón",
    "views": 36,
    "duration": 230,
    "live": null
@@ -686,7 +686,7 @@
   },
   {
    "id": "waKe80YXx3w",
-   "title": "DJ Chezerecta - Esta Noche Es Tuya (Official Video)",
+   "title": "DJ Chezerecta - This Night Is Yours (Official Video)",
    "views": 125,
    "duration": 190,
    "live": null
@@ -2365,7 +2365,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/chezerecta/latest.json (2026-12-02)",
+  "hours": "YouTube Studio Earn reading in data/chezerecta/latest.json (2026-12-03)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

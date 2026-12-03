@@ -1,14 +1,14 @@
 {
- "fetched": "2026-12-03T04:55-05:00",
+ "fetched": "2026-12-03T06:00-05:00",
  "subs_public": 501,
- "studio_day": "2026-12-02",
+ "studio_day": "2026-12-03",
  "subs_studio": 501,
  "earn": 924,
  "uploads": [
   {
    "id": "lTUfTkXYYAE",
    "title": "Electric Piano & Restrained Guitar — 2 Hours of Deep Work Focus Music (No Vocals) | Morntide",
-   "views": 29,
+   "views": 30,
    "duration": 7216,
    "live": null
   },
@@ -442,7 +442,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-02)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-03)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
