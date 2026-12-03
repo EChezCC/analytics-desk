@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-04",
-  "end": "2026-12-01"
+  "start": "2026-11-05",
+  "end": "2026-12-02"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 2021,
-  "sessions": 2033,
-  "pageviews": 2074,
+  "users": 1993,
+  "sessions": 2003,
+  "pageviews": 2045,
   "daily": [
-   {
-    "day": "2026-11-04",
-    "users": 38,
-    "sessions": 39,
-    "pageviews": 40
-   },
    {
     "day": "2026-11-05",
     "users": 40,
@@ -177,6 +171,12 @@
     "users": 20,
     "sessions": 20,
     "pageviews": 21
+   },
+   {
+    "day": "2026-12-02",
+    "users": 10,
+    "sessions": 10,
+    "pageviews": 11
    }
   ],
   "top_pages": [
@@ -187,8 +187,8 @@
    },
    {
     "page": "/ramps/pinellas/fred-howard-park-wave-runner-launch-area",
-    "views": 8,
-    "users": 8
+    "views": 7,
+    "users": 7
    },
    {
     "page": "/guides/florida-channel-markers-icw",
@@ -234,15 +234,15 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 1922
+    "sessions": 1896
    },
    {
     "channel": "Organic Search",
-    "sessions": 99
+    "sessions": 98
    },
    {
     "channel": "AI Assistant",
-    "sessions": 9
+    "sessions": 7
    },
    {
     "channel": "Organic Social",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 2147,
-  "sessions": 2160,
-  "pageviews": 2204
+  "users": 2119,
+  "sessions": 2131,
+  "pageviews": 2175
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 0,
-  "impressions": 75,
+  "impressions": 84,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
@@ -273,10 +273,22 @@
     "position": 84
    },
    {
+    "query": "boating regs",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 71
+   },
+   {
     "query": "collier boat ramp",
     "clicks": 0,
     "impressions": 1,
     "position": 25
+   },
+   {
+    "query": "don roehr boat ramp",
+    "clicks": 0,
+    "impressions": 3,
+    "position": 63.7
    },
    {
     "query": "how to read channel markers in the intracoastal waterway",
@@ -289,6 +301,12 @@
     "clicks": 0,
     "impressions": 8,
     "position": 62.1
+   },
+   {
+    "query": "ponte vedra radar",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 67
    },
    {
     "query": "rainbow trout florida",
@@ -307,24 +325,6 @@
     "clicks": 0,
     "impressions": 1,
     "position": 98
-   },
-   {
-    "query": "snook saltwater",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 69
-   },
-   {
-    "query": "state fish florida",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 100
-   },
-   {
-    "query": "tampa boat ramps",
-    "clicks": 0,
-    "impressions": 3,
-    "position": 48
    }
   ]
  }

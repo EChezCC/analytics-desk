@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-04",
-  "end": "2026-12-01"
+  "start": "2026-11-05",
+  "end": "2026-12-02"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 106,
-  "sessions": 134,
-  "pageviews": 176,
+  "users": 99,
+  "sessions": 128,
+  "pageviews": 169,
   "daily": [
-   {
-    "day": "2026-11-04",
-    "users": 8,
-    "sessions": 8,
-    "pageviews": 9
-   },
    {
     "day": "2026-11-05",
     "users": 16,
@@ -177,18 +171,24 @@
     "users": 2,
     "sessions": 4,
     "pageviews": 4
+   },
+   {
+    "day": "2026-12-02",
+    "users": 1,
+    "sessions": 2,
+    "pageviews": 2
    }
   ],
   "top_pages": [
    {
     "page": "/es/",
-    "views": 54,
-    "users": 41
+    "views": 49,
+    "users": 36
    },
    {
     "page": "/",
-    "views": 38,
-    "users": 29
+    "views": 36,
+    "users": 27
    },
    {
     "page": "/es/player/",
@@ -234,11 +234,11 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 62
+    "sessions": 61
    },
    {
     "channel": "Organic Video",
-    "sessions": 41
+    "sessions": 36
    },
    {
     "channel": "Organic Search",
@@ -251,16 +251,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 109,
-  "sessions": 137,
-  "pageviews": 185
+  "users": 102,
+  "sessions": 131,
+  "pageviews": 178
  },
  "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (587 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 8,
-  "impressions": 304,
+  "clicks": 9,
+  "impressions": 317,
   "top_queries": [
    {
     "query": "cumbia mix 2026",
@@ -307,8 +307,8 @@
    {
     "query": "lyrics olga ta\u00f1on, juan luis guerra, elvis crespo mix merengue",
     "clicks": 0,
-    "impressions": 4,
-    "position": 14.2
+    "impressions": 5,
+    "position": 14.6
    },
    {
     "query": "merengue de los 80 dominicano",
