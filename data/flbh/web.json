@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-05",
-  "end": "2026-12-02"
+  "start": "2026-11-06",
+  "end": "2026-12-03"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 1993,
-  "sessions": 2003,
-  "pageviews": 2045,
+  "users": 1962,
+  "sessions": 1971,
+  "pageviews": 2010,
   "daily": [
-   {
-    "day": "2026-11-05",
-    "users": 40,
-    "sessions": 40,
-    "pageviews": 44
-   },
    {
     "day": "2026-11-06",
     "users": 51,
@@ -177,13 +171,19 @@
     "users": 10,
     "sessions": 10,
     "pageviews": 11
+   },
+   {
+    "day": "2026-12-03",
+    "users": 9,
+    "sessions": 9,
+    "pageviews": 9
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 25,
-    "users": 24
+    "views": 24,
+    "users": 23
    },
    {
     "page": "/ramps/pinellas/fred-howard-park-wave-runner-launch-area",
@@ -191,14 +191,14 @@
     "users": 7
    },
    {
+    "page": "/species/tarpon",
+    "views": 7,
+    "users": 7
+   },
+   {
     "page": "/guides/florida-channel-markers-icw",
     "views": 6,
     "users": 6
-   },
-   {
-    "page": "/map/",
-    "views": 6,
-    "users": 5
    },
    {
     "page": "/ramps/franklin/",
@@ -211,22 +211,22 @@
     "users": 6
    },
    {
+    "page": "/map/",
+    "views": 5,
+    "users": 4
+   },
+   {
     "page": "/ramps/escambia/smiths-fish-camp-pay-ramp",
     "views": 5,
     "users": 4
    },
    {
-    "page": "/species/tarpon",
-    "views": 5,
-    "users": 5
-   },
-   {
-    "page": "/ramps/",
-    "views": 4,
-    "users": 4
-   },
-   {
     "page": "/ramps/charlotte/tippecanoe-environmental-park-canoe-and-kayak-launch",
+    "views": 4,
+    "users": 3
+   },
+   {
+    "page": "/ramps/glades/harney-pond-canal-margaret-van-de-velde-park-central-lake-side-boat-ramp",
     "views": 4,
     "users": 3
    }
@@ -234,15 +234,15 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 1896
+    "sessions": 1869
    },
    {
     "channel": "Organic Search",
-    "sessions": 98
+    "sessions": 93
    },
    {
     "channel": "AI Assistant",
-    "sessions": 7
+    "sessions": 6
    },
    {
     "channel": "Organic Social",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 2119,
-  "sessions": 2131,
-  "pageviews": 2175
+  "users": 2084,
+  "sessions": 2095,
+  "pageviews": 2136
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 0,
-  "impressions": 84,
+  "impressions": 101,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
@@ -285,10 +285,28 @@
     "position": 25
    },
    {
+    "query": "cutter bank channel",
+    "clicks": 0,
+    "impressions": 6,
+    "position": 82.3
+   },
+   {
     "query": "don roehr boat ramp",
     "clicks": 0,
     "impressions": 3,
     "position": 63.7
+   },
+   {
+    "query": "florida law states that a boater under 21",
+    "clicks": 0,
+    "impressions": 4,
+    "position": 86.2
+   },
+   {
+    "query": "how to read",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 1
    },
    {
     "query": "how to read channel markers in the intracoastal waterway",
@@ -299,32 +317,14 @@
    {
     "query": "naples boat ramps",
     "clicks": 0,
-    "impressions": 8,
-    "position": 62.1
+    "impressions": 9,
+    "position": 62.7
    },
    {
     "query": "ponte vedra radar",
     "clicks": 0,
     "impressions": 1,
     "position": 67
-   },
-   {
-    "query": "rainbow trout florida",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 98
-   },
-   {
-    "query": "red drum season",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 97
-   },
-   {
-    "query": "snook freshwater",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 98
    }
   ]
  }

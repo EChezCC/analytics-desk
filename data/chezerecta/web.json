@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-05",
-  "end": "2026-12-02"
+  "start": "2026-11-06",
+  "end": "2026-12-03"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 99,
-  "sessions": 128,
-  "pageviews": 169,
+  "users": 87,
+  "sessions": 115,
+  "pageviews": 161,
   "daily": [
-   {
-    "day": "2026-11-05",
-    "users": 16,
-    "sessions": 17,
-    "pageviews": 17
-   },
    {
     "day": "2026-11-06",
     "users": 3,
@@ -177,23 +171,34 @@
     "users": 1,
     "sessions": 2,
     "pageviews": 2
+   },
+   {
+    "day": "2026-12-03",
+    "users": 4,
+    "sessions": 4,
+    "pageviews": 9
    }
   ],
   "top_pages": [
    {
     "page": "/es/",
-    "views": 49,
-    "users": 36
+    "views": 44,
+    "users": 31
    },
    {
     "page": "/",
-    "views": 36,
-    "users": 27
+    "views": 37,
+    "users": 28
    },
    {
     "page": "/es/player/",
     "views": 7,
     "users": 6
+   },
+   {
+    "page": "/es/releases/cumbia-mix-2026/",
+    "views": 7,
+    "users": 5
    },
    {
     "page": "/es/historia-de-la-musica/",
@@ -211,11 +216,6 @@
     "users": 4
    },
    {
-    "page": "/es/releases/cumbia-mix-2026/",
-    "views": 4,
-    "users": 4
-   },
-   {
     "page": "/es/releases/merengues-de-los-anos-dorados-de-los-80s-mix-clasico-dominicano/",
     "views": 4,
     "users": 3
@@ -226,41 +226,41 @@
     "users": 1
    },
    {
-    "page": "/player/",
+    "page": "/es/releases/cumbia-originals-mix-2026/",
     "views": 3,
-    "users": 2
+    "users": 3
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 61
+    "sessions": 51
    },
    {
     "channel": "Organic Video",
-    "sessions": 36
+    "sessions": 31
    },
    {
     "channel": "Organic Search",
-    "sessions": 25
+    "sessions": 26
    },
    {
     "channel": "Organic Social",
-    "sessions": 6
+    "sessions": 7
    }
   ]
  },
  "ga4_raw": {
-  "users": 102,
-  "sessions": 131,
-  "pageviews": 178
+  "users": 90,
+  "sessions": 118,
+  "pageviews": 170
  },
  "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (587 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
   "clicks": 9,
-  "impressions": 317,
+  "impressions": 325,
   "top_queries": [
    {
     "query": "cumbia mix 2026",
@@ -277,8 +277,8 @@
    {
     "query": "lyrics merengue mix @djyellowpanama (olga ta\u00f1on, sergio vargas, eddy herrera, jl guerra, elvis crespo, ) dj yellow",
     "clicks": 0,
-    "impressions": 4,
-    "position": 9.8
+    "impressions": 3,
+    "position": 10
    },
    {
     "query": "lyrics mix merengue de oro eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1\u00f3n y m\u00e1s# reggaeton retro flow",

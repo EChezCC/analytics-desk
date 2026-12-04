@@ -1,14 +1,21 @@
 {
- "fetched": "2026-12-03T06:00-05:00",
+ "fetched": "2026-12-04T06:42-04:00",
  "subs_public": 501,
  "studio_day": "2026-12-03",
  "subs_studio": 501,
  "earn": 924,
  "uploads": [
   {
+   "id": "hCEfCBbnQvo",
+   "title": "Felt Piano & Muted Rhodes for Two Hours of Morning Coding and Study",
+   "views": 26,
+   "duration": 7270,
+   "live": null
+  },
+  {
    "id": "lTUfTkXYYAE",
    "title": "Electric Piano & Restrained Guitar — 2 Hours of Deep Work Focus Music (No Vocals) | Morntide",
-   "views": 30,
+   "views": 36,
    "duration": 7216,
    "live": null
   },
@@ -211,6 +218,30 @@
    "duration": 32681,
    "live": "was_live",
    "tag": null
+  },
+  {
+   "id": "QmPOSboD7EA",
+   "title": "Can't Get Things Done? Play This for Deep Focus",
+   "views": 176,
+   "duration": 30475,
+   "live": "was_live",
+   "tag": null
+  },
+  {
+   "id": "rVn_kQSXWhU",
+   "title": "Can't Start Your Writing? Play This for Instant Focus",
+   "views": 169,
+   "duration": 27626,
+   "live": "was_live",
+   "tag": null
+  },
+  {
+   "id": "Hqb229qBnis",
+   "title": "Morntide Focus Radio (Live) | Thursday | Sep 24, 2026",
+   "views": 69,
+   "duration": 28606,
+   "live": "was_live",
+   "tag": "Focus Radio"
   }
  ],
  "releases": [
@@ -226,7 +257,7 @@
     "Tidal": "https://tidal.com/browse/album/575200310",
     "Deezer": "https://www.deezer.com/album/1136456621"
    },
-   "checked": "2026-11-19 09:55 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 1. Opening Bowls",
@@ -241,7 +272,7 @@
     "Deezer": "https://www.deezer.com/album/1113080482",
     "HyperFollow": "https://distrokid.com/hyperfollow/morntide/spa-bowls"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 2. Warm Light",
@@ -255,7 +286,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 3. Deep Stillness",
@@ -269,7 +300,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 4. Morning Garden",
@@ -283,7 +314,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 5. Cedar Room",
@@ -297,7 +328,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 6. Open Sky",
@@ -311,7 +342,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 7. Evening Stone",
@@ -325,7 +356,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 8. Floating",
@@ -339,7 +370,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 9. Golden Hour",
@@ -353,7 +384,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 10. Closing Circle",
@@ -367,7 +398,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Deep Focus Coding",
@@ -382,7 +413,7 @@
     "Tidal": "https://listen.tidal.com/album/571569019",
     "Deezer": "https://www.deezer.com/album/1126317411"
    },
-   "checked": "2026-11-12 10:01 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Deep Channel",
@@ -396,7 +427,7 @@
     "Tidal": "https://tidal.com/browse/track/564226408",
     "Deezer": "https://www.deezer.com/album/1106728412"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Deep Work",
@@ -410,7 +441,7 @@
     "Tidal": "https://tidal.com/browse/track/564226044",
     "Deezer": "https://www.deezer.com/album/1106728822"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "First Light on the Water",
@@ -424,7 +455,7 @@
     "Tidal": "https://tidal.com/browse/track/564226050",
     "Deezer": "https://www.deezer.com/album/1106729192"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   },
   {
    "title": "Music for Coding",
@@ -437,7 +468,7 @@
     "Amazon": "https://music.amazon.com/albums/B0HL4V9HSV?trackAsin=B0HL4SN7G3",
     "Deezer": "https://www.deezer.com/album/1107412192"
    },
-   "checked": "2026-11-05 10:05 ET"
+   "checked": "2026-12-03 09:50 ET"
   }
  ],
  "sources": {
