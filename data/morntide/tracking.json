@@ -1,21 +1,21 @@
 {
- "fetched": "2026-12-04T06:42-04:00",
- "subs_public": 501,
- "studio_day": "2026-12-03",
+ "fetched": "2026-12-05T06:50-04:00",
+ "subs_public": null,
+ "studio_day": "2026-12-05",
  "subs_studio": 501,
- "earn": 924,
+ "earn": 958,
  "uploads": [
   {
    "id": "hCEfCBbnQvo",
    "title": "Felt Piano & Muted Rhodes for Two Hours of Morning Coding and Study",
-   "views": 26,
+   "views": 31,
    "duration": 7270,
    "live": null
   },
   {
    "id": "lTUfTkXYYAE",
    "title": "Electric Piano & Restrained Guitar — 2 Hours of Deep Work Focus Music (No Vocals) | Morntide",
-   "views": 36,
+   "views": 44,
    "duration": 7216,
    "live": null
   },
@@ -473,7 +473,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-03)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-05)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

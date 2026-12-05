@@ -1,22 +1,16 @@
 {
  "domain": "morntidemusic.com",
  "range": {
-  "start": "2026-11-06",
-  "end": "2026-12-03"
+  "start": "2026-11-07",
+  "end": "2026-12-04"
  },
  "ga4_note": "Admin API lookup unavailable (Admin API 403); using seo-api configured ID 558780885 (name not verified)",
  "ga4_property": "558780885",
  "ga4": {
-  "users": 13,
-  "sessions": 14,
-  "pageviews": 13,
+  "users": 9,
+  "sessions": 11,
+  "pageviews": 10,
   "daily": [
-   {
-    "day": "2026-11-06",
-    "users": 5,
-    "sessions": 5,
-    "pageviews": 5
-   },
    {
     "day": "2026-11-08",
     "users": 1,
@@ -40,66 +34,47 @@
     "users": 1,
     "sessions": 2,
     "pageviews": 1
+   },
+   {
+    "day": "2026-12-04",
+    "users": 1,
+    "sessions": 2,
+    "pageviews": 2
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 8,
-    "users": 8
-   },
-   {
-    "page": "/releases/merengue-lofi-tropical-beats/",
-    "views": 1,
-    "users": 1
-   },
-   {
-    "page": "/releases/morning-piano-focus/",
-    "views": 1,
-    "users": 1
-   },
-   {
-    "page": "/releases/night-calm-sleep-ambient/",
-    "views": 1,
-    "users": 1
-   },
-   {
-    "page": "/releases/pure-focus-ambient/",
-    "views": 1,
-    "users": 1
-   },
-   {
-    "page": "/releases/quiet-pool-sleep/",
-    "views": 1,
-    "users": 1
+    "views": 10,
+    "users": 9
    }
   ],
   "sources": [
    {
-    "channel": "Direct",
-    "sessions": 8
+    "channel": "Organic Video",
+    "sessions": 4
    },
    {
     "channel": "Paid Search",
     "sessions": 4
    },
    {
-    "channel": "Organic Video",
-    "sessions": 2
+    "channel": "Direct",
+    "sessions": 3
    }
   ]
  },
  "ga4_raw": {
-  "users": 13,
-  "sessions": 14,
-  "pageviews": 13
+  "users": 9,
+  "sessions": 11,
+  "pageviews": 10
  },
  "ga4_filter": "hostName in morntidemusic.com (+www), pagePath in sitemap allowlist (107 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "https://morntidemusic.com/",
   "clicks": 0,
-  "impressions": 58,
+  "impressions": 61,
   "top_queries": [
    {
     "query": "brain focus",
@@ -122,7 +97,7 @@
    {
     "query": "morntide",
     "clicks": 0,
-    "impressions": 7,
+    "impressions": 8,
     "position": 2.1
    }
   ]
