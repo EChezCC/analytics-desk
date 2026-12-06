@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-07",
-  "end": "2026-12-04"
+  "start": "2026-11-08",
+  "end": "2026-12-05"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 1944,
-  "sessions": 1955,
-  "pageviews": 1988,
+  "users": 1758,
+  "sessions": 1768,
+  "pageviews": 1802,
   "daily": [
-   {
-    "day": "2026-11-07",
-    "users": 223,
-    "sessions": 223,
-    "pageviews": 223
-   },
    {
     "day": "2026-11-08",
     "users": 9,
@@ -177,21 +171,27 @@
     "users": 32,
     "sessions": 32,
     "pageviews": 32
+   },
+   {
+    "day": "2026-12-05",
+    "users": 37,
+    "sessions": 37,
+    "pageviews": 37
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 25,
-    "users": 24
-   },
-   {
-    "page": "/species/tarpon",
-    "views": 8,
-    "users": 8
+    "views": 32,
+    "users": 31
    },
    {
     "page": "/ramps/pinellas/fred-howard-park-wave-runner-launch-area",
+    "views": 7,
+    "users": 7
+   },
+   {
+    "page": "/species/tarpon",
     "views": 7,
     "users": 7
    },
@@ -211,17 +211,12 @@
     "users": 6
    },
    {
-    "page": "/map/",
-    "views": 5,
-    "users": 4
-   },
-   {
     "page": "/ramps/escambia/smiths-fish-camp-pay-ramp",
     "views": 5,
     "users": 4
    },
    {
-    "page": "/ramps/charlotte/tippecanoe-environmental-park-canoe-and-kayak-launch",
+    "page": "/map/",
     "views": 4,
     "users": 3
    },
@@ -229,12 +224,17 @@
     "page": "/ramps/glades/harney-pond-canal-margaret-van-de-velde-park-central-lake-side-boat-ramp",
     "views": 4,
     "users": 3
+   },
+   {
+    "page": "/ramps/hernando/mountain-lake-public-boat-ramp",
+    "views": 4,
+    "users": 3
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 1860
+    "sessions": 1673
    },
    {
     "channel": "Organic Search",
@@ -249,22 +249,26 @@
     "sessions": 1
    },
    {
+    "channel": "Referral",
+    "sessions": 1
+   },
+   {
     "channel": "Unassigned",
     "sessions": 1
    }
   ]
  },
  "ga4_raw": {
-  "users": 2063,
-  "sessions": 2075,
-  "pageviews": 2111
+  "users": 1852,
+  "sessions": 1863,
+  "pageviews": 1900
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 0,
-  "impressions": 114,
+  "impressions": 120,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
@@ -273,10 +277,22 @@
     "position": 84
    },
    {
+    "query": "boat ramp palm beach",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 53.5
+   },
+   {
     "query": "boating regs",
     "clicks": 0,
     "impressions": 1,
     "position": 71
+   },
+   {
+    "query": "channel markers",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 3
    },
    {
     "query": "collier boat ramp",
@@ -313,18 +329,6 @@
     "clicks": 0,
     "impressions": 1,
     "position": 48
-   },
-   {
-    "query": "naples boat ramps",
-    "clicks": 0,
-    "impressions": 11,
-    "position": 61.1
-   },
-   {
-    "query": "ponte vedra radar",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 67
    }
   ]
  }
