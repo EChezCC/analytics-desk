@@ -1,14 +1,21 @@
 {
- "fetched": "2026-12-06T06:53-04:00",
- "subs_public": null,
- "studio_day": "2026-12-06",
+ "fetched": "2026-12-07T07:03-04:00",
+ "subs_public": 501,
+ "studio_day": "2026-12-07",
  "subs_studio": 501,
- "earn": 961,
+ "earn": 964,
  "uploads": [
+  {
+   "id": "r9khqe4S4Ug",
+   "title": "Restrained Guitar & Warm Analog Pads for Deep Writing and Long Drafts (2 Hours)",
+   "views": 7,
+   "duration": 7191,
+   "live": null
+  },
   {
    "id": "hCEfCBbnQvo",
    "title": "Felt Piano & Muted Rhodes for Two Hours of Morning Coding and Study",
-   "views": 35,
+   "views": 42,
    "duration": 7270,
    "live": null
   },
@@ -29,7 +36,7 @@
   {
    "id": "2TQeCPvbjLI",
    "title": "Why Your Brain Chooses Distraction Over Deep Work (The Dopamine Loop) | Morntide Focus Lab",
-   "views": 6,
+   "views": 7,
    "duration": 501,
    "live": null
   },
@@ -473,7 +480,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-06)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-07)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

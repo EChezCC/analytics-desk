@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-08",
-  "end": "2026-12-05"
+  "start": "2026-11-09",
+  "end": "2026-12-06"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 1758,
-  "sessions": 1768,
-  "pageviews": 1802,
+  "users": 1770,
+  "sessions": 1780,
+  "pageviews": 1815,
   "daily": [
-   {
-    "day": "2026-11-08",
-    "users": 9,
-    "sessions": 9,
-    "pageviews": 8
-   },
    {
     "day": "2026-11-09",
     "users": 56,
@@ -177,21 +171,27 @@
     "users": 37,
     "sessions": 37,
     "pageviews": 37
+   },
+   {
+    "day": "2026-12-06",
+    "users": 21,
+    "sessions": 21,
+    "pageviews": 21
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 32,
+    "views": 33,
     "users": 31
    },
    {
-    "page": "/ramps/pinellas/fred-howard-park-wave-runner-launch-area",
-    "views": 7,
-    "users": 7
+    "page": "/species/tarpon",
+    "views": 8,
+    "users": 8
    },
    {
-    "page": "/species/tarpon",
+    "page": "/ramps/pinellas/fred-howard-park-wave-runner-launch-area",
     "views": 7,
     "users": 7
    },
@@ -221,12 +221,12 @@
     "users": 3
    },
    {
-    "page": "/ramps/glades/harney-pond-canal-margaret-van-de-velde-park-central-lake-side-boat-ramp",
+    "page": "/ramps/",
     "views": 4,
-    "users": 3
+    "users": 4
    },
    {
-    "page": "/ramps/hernando/mountain-lake-public-boat-ramp",
+    "page": "/ramps/glades/harney-pond-canal-margaret-van-de-velde-park-central-lake-side-boat-ramp",
     "views": 4,
     "users": 3
    }
@@ -234,11 +234,11 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 1673
+    "sessions": 1684
    },
    {
     "channel": "Organic Search",
-    "sessions": 86
+    "sessions": 87
    },
    {
     "channel": "AI Assistant",
@@ -251,24 +251,20 @@
    {
     "channel": "Referral",
     "sessions": 1
-   },
-   {
-    "channel": "Unassigned",
-    "sessions": 1
    }
   ]
  },
  "ga4_raw": {
-  "users": 1852,
-  "sessions": 1863,
-  "pageviews": 1900
+  "users": 1863,
+  "sessions": 1874,
+  "pageviews": 1912
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 0,
-  "impressions": 120,
+  "impressions": 129,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
@@ -289,16 +285,16 @@
     "position": 71
    },
    {
+    "query": "boating times",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 98
+   },
+   {
     "query": "channel markers",
     "clicks": 0,
     "impressions": 1,
     "position": 3
-   },
-   {
-    "query": "collier boat ramp",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 25
    },
    {
     "query": "cutter bank channel",
@@ -313,22 +309,22 @@
     "position": 63.7
    },
    {
+    "query": "florida jet ski laws",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 96
+   },
+   {
     "query": "florida law states that a boater under 21",
     "clicks": 0,
     "impressions": 4,
     "position": 86.2
    },
    {
-    "query": "how to read",
+    "query": "fwc boat",
     "clicks": 0,
     "impressions": 1,
-    "position": 1
-   },
-   {
-    "query": "how to read channel markers in the intracoastal waterway",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 48
+    "position": 52
    }
   ]
  }
