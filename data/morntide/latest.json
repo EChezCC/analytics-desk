@@ -1,21 +1,21 @@
 {
-  "day": "2026-12-07",
+  "day": "2026-12-08",
   "channel": "@morntidemusic",
   "channel_id": "UCjIlIYsKiIyUOVsHpItKOWA",
   "kpis": {
     "subs": 501,
-    "earn": 964,
-    "an7": 20.1,
-    "views7": 661,
-    "an28": 31.7,
-    "views28": 1187,
-    "channel_views": 22783,
-    "video_count": 66,
-    "shorts90": 757,
+    "earn": 973,
+    "an7": 25.4,
+    "views7": 742,
+    "an28": 37.5,
+    "views28": 1288,
+    "channel_views": 23042,
+    "video_count": 67,
+    "shorts90": 776,
     "subs_api_rounded": 501,
-    "earn_as_of": "2026-12-02"
+    "earn_as_of": "2026-12-03"
   },
-  "content_source": "Studio eyes-on 2026-12-07 ~5:43-6:10 AM ET (REPORT read_at as written 2026-12-07T06:50-07:10 AST; files on disk ~05:43-06:10 ET / 06:43-07:10 AST; pull status OK): identity Morntide Music / @Morntidemusic (account menu) Studio URL https://studio.youtube.com/channel/UCjIlIYsKiIyUOVsHpItKOWA; proof /workspace/desk-studio-pull/20261207/studio-proof/morntide/REPORT.json (named screenshots present: morntide_advanced_7d.png, morntide_content_top_28d.png, morntide_day_table.png, morntide_earn.png, morntide_earn_ads.png, morntide_identity.png, morntide_overview_28d.png). Figures taken from REPORT.json and verified on morntide_identity.png (account menu Morntide Music / @Morntidemusic; URL channel id UCjIlIYsKiIyUOVsHpItKOWA; dashboard Current subscribers 501; no Verify-it's-you modal on today's identity shot) / morntide_earn.png / morntide_earn_ads.png / morntide_overview_28d.png (hub Last 28 days Nov 9 – Dec 6, 2026: 1.1K views / 31.7h / +1 sub / 501 total subscribers; exact 1,187 views / 31.7h from Advanced Content totals) / morntide_advanced_7d.png (Advanced Content table, Last 7 days Nov 30 – Dec 6, 2026: 661 views / 20.1h) / morntide_day_table.png (Advanced Date table Last 7 days Nov 30 – Dec 6, 2026, including Dec 6 row 149 views / 1.5h) / morntide_content_top_28d.png (REPORT listed 8 top rows, all verified on the saved 28d Content breakdown totals 1,187 views / 31.7h / 16,480 impressions / 0.9% CTR). DESK.json and DESK-CARD-morntide.md were not present; not used. /workspace/desk-studio-pull/20261207/phase-b-last-known.json MATCH REPORT on identity, Earn, 7d, 28d, and day. Insights banner noted in NOTES (not clicked): co-views from TV may make recent numbers higher. Noted as displayed; no adjustment made. Subs CURRENT 501 = Studio exact (Earn 501/500, ads tier 501/1,000, dashboard Current subscribers 501; REPORT realtime_subs (integer; identity PNG dashboard Current subscribers); live-count not opened); Data API rounded 501 stored as subs_api_rounded. Earn CURRENT 964 qualified public watch hours (Studio Earn, 365d meter as of Dec 2, 2026; threshold 3,000; ads tier also shows 4,000). shorts90 CURRENT 757 (Studio Earn). uploads_90d CURRENT 3/3. Analytics 7d CURRENT 20.1h / 661 views / 0 (Studio Nov 30 – Dec 6, 2026; CTR 1.0% on 6,509; 661 views / 20.1h verified on the 7d Content table totals). Analytics 28d CURRENT 31.7h / 1,187 views / +1 (Studio Nov 9 – Dec 6, 2026; 1,187 views / 31.7h verified on the 28d Content breakdown totals). 28d CTR CURRENT 0.9% on 16,480 impressions (verified on the 28d Content breakdown totals). Yesterday (Studio single-day) day_date 2026-12-06 day_views 149 day_watch_hours 1.5 CURRENT as displayed (Dec 6, 2026 row on the Last 7 days Date table: 149 views / 1.5h as displayed). Analytics API 2026-11-29..2026-12-05 7d 17.7h/498 views, 28d 2026-11-08..2026-12-05 28.8h/1010 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). Data API CURRENT 2026-12-07 ~5:35 AM ET: video_count 66, channel_views 22,783. Content rows = Data API lifetime viewCount (higher kept; board IDs re-fetched 2026-12-07; other rows carried; new titles in the 28d Content table are not added as board rows). Per-video hours/CTR not invented. Board view updates: L11Hc6Jc1SA 1104->1105, WqhaduWaToI 104->105. EARN CHANGE: Studio Earn meter CURRENT 964 as of Dec 2, 2026 vs prior desk 961 as of 2026-12-01 (+3); reported as displayed (meters can revise when as-of date rolls) on both Eligibility tiers (early-access 964/3,000; ads tier 964/4,000). Shorts 90d 757 (was 740). Data API public video_count 66 (was 63 on 2026-12-06 desk); channel_views 22,783 (was 22,770) — reported as CURRENT from Data API. 28d views 1,187 (was 1,053) / hours 31.7 (was 30.2) as the Studio window rolled from the prior desk's Nov 8 – Dec 5, 2026 range to Nov 9 – Dec 6, 2026; figures as displayed, not estimated. Do not log Earn 0 from a Memberships card or blank Earn tab.",
+  "content_source": "Studio eyes-on 2026-12-08 ~5:43-6:10 AM ET (REPORT read_at as written 2026-12-08T05:58:00-05:00; files on disk ~05:43-06:10 ET / 06:43-07:10 AST; pull status PARTIAL): identity Morntide Music / @Morntidemusic (account menu); URL UCjIlIYsKiIyUOVsHpItKOWA Studio URL https://studio.youtube.com/channel/UCjIlIYsKiIyUOVsHpItKOWA; proof /workspace/desk-studio-pull/20261208/studio-proof/morntide/REPORT.json (named screenshots present: morntide_advanced_7d.png, morntide_content_top_28d.png, morntide_day_table.png, morntide_earn.png, morntide_earn_ads.png, morntide_identity.png, morntide_overview_28d.png). Figures taken from REPORT.json and verified on morntide_identity.png (account menu Morntide Music / @Morntidemusic; URL channel id UCjIlIYsKiIyUOVsHpItKOWA; dashboard Current subscribers 501; no Verify-it's-you modal on today's identity shot) / morntide_earn.png / morntide_earn_ads.png / morntide_overview_28d.png (hub Last 28 days Nov 10 – Dec 7, 2026: 1.2K views / 37.5h / +1 sub / 501 total subscribers; exact 1,288 views / 37.5h from Advanced Content totals) / morntide_advanced_7d.png (Advanced Content table, Last 7 days Dec 1 – Dec 7, 2026: 742 views / 25.4h) / morntide_day_table.png (Advanced Date table Last 7 days Dec 1 – Dec 7, 2026, including Dec 7 row 122 views / 6.1h) / morntide_content_top_28d.png (REPORT listed 8 top rows, all verified on the saved 28d Content breakdown totals 1,288 views / 37.5h / 17,061 impressions / 0.9% CTR). DESK.json and DESK-CARD-morntide.md were not present; not used. /workspace/desk-studio-pull/phase-b-last-known.json not yet refreshed from today's pull (updated_at 2026-12-07T06:01:46-05:00; still prior-day figures) — not used; figures taken from today's REPORT.json and verified on screenshots. Insights banner noted in NOTES (not clicked): co-views from TV may make recent numbers higher. Noted as displayed; no adjustment made. Subs CURRENT 501 = Studio exact (Earn 501/500, ads tier 501/1,000, dashboard Current subscribers 501; REPORT realtime_subs (integer; identity PNG dashboard Current subscribers); live-count not opened); Data API rounded 501 stored as subs_api_rounded. Earn CURRENT 973 qualified public watch hours (Studio Earn, 365d meter as of Dec 3, 2026; threshold 3,000; ads tier also shows 4,000). shorts90 CURRENT 776 (Studio Earn). uploads_90d CURRENT 3/3. Analytics 7d CURRENT 25.4h / 742 views / 0 (Studio Dec 1 – Dec 7, 2026; CTR 1.0% on 7,008; 742 views / 25.4h verified on the 7d Content table totals). Analytics 28d CURRENT 37.5h / 1,288 views / +1 (Studio Nov 10 – Dec 7, 2026; 1,288 views / 37.5h verified on the 28d Content breakdown totals). 28d CTR CURRENT 0.9% on 17,061 impressions (verified on the 28d Content breakdown totals). Yesterday (Studio single-day) day_date 2026-12-07 day_views 122 day_watch_hours 6.1 CURRENT as displayed (Dec 6, 2026 row on the Last 7 days Date table: 122 views / 6.1h as displayed). Analytics API 2026-11-30..2026-12-06 7d 18.6h/510 views, 28d 2026-11-09..2026-12-06 30.2h/1036 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). Data API CURRENT 2026-12-08 ~5:35 AM ET: video_count 67, channel_views 23,042. Content rows = Data API lifetime viewCount (higher kept; board IDs re-fetched 2026-12-08; other rows carried; new titles in the 28d Content table are not added as board rows). Per-video hours/CTR not invented. Board view updates: L11Hc6Jc1SA 1105->1106, 6dkl1uzGgjA 893->896, uX25We2YQgA 525->526. EARN CHANGE: Studio Earn meter CURRENT 973 as of Dec 3, 2026 vs prior desk 964 as of 2026-12-02 (+9); reported as displayed (meters can revise when as-of date rolls) on both Eligibility tiers (early-access 973/3,000; ads tier 973/4,000). Shorts 90d 776 (was 757). Data API public video_count 67 (was 66 on 2026-12-07 desk); channel_views 23,042 (was 22,783) — reported as CURRENT from Data API. 28d views 1,288 (was 1,187) / hours 37.5 (was 31.7) as the Studio window rolled from the prior desk's Nov 9 – Dec 6, 2026 range to Nov 10 – Dec 7, 2026; figures as displayed, not estimated. Do not log Earn 0 from a Memberships card or blank Earn tab.",
   "content": [
     {
       "title": "Deep Work (1h)",
@@ -26,7 +26,7 @@
     {
       "title": "First Light (~2h)",
       "kind": "long",
-      "views": 1105,
+      "views": 1106,
       "id": "L11Hc6Jc1SA"
     },
     {
@@ -110,13 +110,13 @@
     {
       "title": "First Light on the Water",
       "kind": "short",
-      "views": 893,
+      "views": 896,
       "id": "6dkl1uzGgjA"
     },
     {
       "title": "Night ambient music",
       "kind": "short",
-      "views": 525,
+      "views": 526,
       "id": "uX25We2YQgA"
     },
     {
@@ -151,10 +151,10 @@
     }
   ],
   "recs": [
-    "Subs 501 (Studio exact, 2026-12-07) remains at the first Earn tier 500-sub bar (unchanged from 501 on the 2026-12-06 desk); that tier still needs 3,000 hours. Hours 964 / 3,000 (Studio Earn 2026-12-07, meter as of Dec 2, 2026; up from 961 as of 2026-12-01). Full YPP still needs 1,000 subs and 4,000 hours. End-screen Subscribe on Deep Work and First Light ~2h.",
-    "Deep Work 1h (9,322) and First Light ~2h (1,105) still carry the catalog. Wake Calm 377 next. Do not lead with Night Calm or the 8h sleep/spa longs.",
+    "Subs 501 (Studio exact, 2026-12-08) remains at the first Earn tier 500-sub bar (unchanged from 501 on the 2026-12-07 desk); that tier still needs 3,000 hours. Hours 973 / 3,000 (Studio Earn 2026-12-08, meter as of Dec 3, 2026; up from 964 as of 2026-12-02). Full YPP still needs 1,000 subs and 4,000 hours. End-screen Subscribe on Deep Work and First Light ~2h.",
+    "Deep Work 1h (9,322) and First Light ~2h (1,106) still carry the catalog. Wake Calm 377 next. Do not lead with Night Calm or the 8h sleep/spa longs.",
     "8h work-done long is 3 views. Rainforest 35, Spa Bowls 33, Ocean Night 38. HOLD spa/meditation on FOCUS. Keep the daily loop on Deep Work.",
-    "Top 28d (Studio Content breakdown 2026-12-07, Nov 9 – Dec 6, 2026): Sunday Planning & Deep Work — Electric Piano & Guitar (No Vocals) | Morntide #Shorts 127 views/1.3h; First Light on the Water | Deep Work Music for Focus, Study & Flow | Morntide 98 views/0.2h; Quiet Syntax Without Lyrics or Drops — Morning Focus Flow ☕💻 #codingmusic #Shorts 74 views/0.0h; Lock In for 1 Hour — Calm Instrumental Focus Music (No Vocals) | Morntide #Shorts 73 views/1.0h; Clear Your Head Before You Start Your Hardest Task ☕✨ #focusmusic #Shorts 69 views/0.1h; Start Your Morning Desk Block in Complete Calm ☕🎹 #morningmusic #focus #Shorts 67 views/0.1h; Lock Into Deep Architecture Without Lyrics or Drops ☕🎸 #deepwork #focusmusic #Shorts 64 views/0.1h; This is how you finish the task you keep avoiding #shorts #focus 61 views/0.0h. Lifetime API: Morning focus music 4,204, Still Tide 1,917, Deep Channel 1,381. shorts90 757 (meter as of Dec 2, 2026).",
-    "Studio 28d CURRENT 31.7h / 1,187 views / +1; 7d CURRENT 20.1h / 661 (Nov 30 – Dec 6, 2026, 0). Yesterday 2026-12-06: 149 views / 1.5h CURRENT. CTR 0.9% on 16,480 (28d); 7d CTR 1.0% on 6,509. Analytics API 2026-11-29..2026-12-05 7d 17.7h/498 views, 28d 2026-11-08..2026-12-05 28.8h/1010 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). Identity PASS after switching to Morntide Music via youtube.com/account All channels (direct Studio URL showed no permission once because the wrong channel was active; not retried a third time). No Verify-it's-you modal on Earn, analytics, or Advanced pages (pull status OK). Earn meter 964 as of Dec 2, 2026, up from 961 (as of 2026-12-01). Data API video_count 66 / channel_views 22,783 CURRENT. 28d views moved from 1,053 to 1,187 and hours from 30.2 to 31.7 as the window rolled to Nov 9 – Dec 6, 2026 (as displayed, not estimated). Do not log Earn as 0 from a blank Earn tab or Memberships card. No snapshots backfilled for Nov 14–20."
+    "Top 28d (Studio Content breakdown 2026-12-08, Nov 10 – Dec 7, 2026): Sunday Planning & Deep Work — Electric Piano & G… 138 views/1.4h; First Light on the Water | Deep Work Music for Foc… 97 views/0.2h; Warm Rhodes & Restrained Guitar for Monday Dee… 88 views/0.1h; Quiet Syntax Without Lyrics or Drops — Morning Fo… 74 views/0.0h; Lock In for 1 Hour — Calm Instrumental Focus Mu… 73 views/1.0h; Clear Your Head Before You Start Your Hardest Ta… 69 views/0.1h; Start Your Morning Desk Block in Complete Calm … 67 views/0.1h; Lock Into Deep Architecture Without Lyrics or Drop… 64 views/0.1h; This is how you finish the task you keep avoiding #… 61 views/0.0h. Lifetime API: Morning focus music 4,204, Still Tide 1,917, Deep Channel 1,381. shorts90 776 (meter as of Dec 3, 2026).",
+    "Studio 28d CURRENT 37.5h / 1,288 views / +1; 7d CURRENT 25.4h / 742 (Dec 1 – Dec 7, 2026, 0). Yesterday 2026-12-07: 122 views / 6.1h CURRENT. CTR 0.9% on 17,061 (28d); 7d CTR 1.0% on 7,008. Analytics API 2026-11-30..2026-12-06 7d 18.6h/510 views, 28d 2026-11-09..2026-12-06 30.2h/1036 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). Identity PASS after switching to Morntide Music via youtube.com/account All channels (direct Studio URL showed no permission once because the wrong channel was active; not retried a third time). No Verify-it's-you modal on Earn, analytics, or Advanced pages (pull status PARTIAL). Earn meter 973 as of Dec 3, 2026, up from 964 (as of 2026-12-02). Data API video_count 67 / channel_views 23,042 CURRENT. 28d views moved from 1,187 to 1,288 and hours from 31.7 to 37.5 as the window rolled to Nov 10 – Dec 7, 2026 (as displayed, not estimated). Do not log Earn as 0 from a blank Earn tab or Memberships card. No snapshots backfilled for Nov 14–20."
   ]
 }
