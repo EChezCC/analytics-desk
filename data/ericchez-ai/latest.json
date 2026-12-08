@@ -1,0 +1,408 @@
+{
+  "day": "2026-12-08",
+  "generated_at": "2026-12-08T12:29:10-05:00",
+  "lane": "ericchez-ai",
+  "channel": "@ericchez",
+  "channel_name_seen": "Eric Chez — AI Workflows",
+  "channel_id": "UCapWr118A30WV240rJzaELw",
+  "identity": {
+    "check": "PASS",
+    "method": "Data API channels.list(mine=true) id == UCapWr118A30WV240rJzaELw",
+    "at": "2026-12-08T12:29:10-05:00"
+  },
+  "kpis": {
+    "subs": null,
+    "subs_api_rounded": 51,
+    "subs_status": "MISSING",
+    "subs_note": "Studio exact subs not read this run; Data API rounded 51 stored separately. Last-known Studio 51 as of 2026-12-06.",
+    "subs_last_known": 51,
+    "subs_last_known_as_of": "2026-12-06",
+    "earn": null,
+    "earn_status": "UNVERIFIED",
+    "earn_last_known": 6,
+    "earn_last_known_as_of": "2026-12-06",
+    "earn_target": 4000,
+    "earn_as_of": null,
+    "an7": 0.05,
+    "views7": 25,
+    "an28": 7.2,
+    "views28": 1450,
+    "an7_range": "2026-11-29..2026-12-05",
+    "an28_range": "2026-11-08..2026-12-05",
+    "analytics_status": "CURRENT",
+    "analytics_note": "YouTube Analytics API, data through 2026-12-05 (API lags ~3 days; all-visibility, not cross-checked with Studio).",
+    "day_views": 2,
+    "day_watch_hours": 0.0,
+    "day_date": "2026-12-05",
+    "channel_views": 21186,
+    "video_count": 6,
+    "public_video_count": 3,
+    "spend_mtd_usd": 11.0,
+    "spend_cap_usd": 50,
+    "spend_flag_usd": 42
+  },
+  "ypp": {
+    "subs_target": 1000,
+    "subs_exact": {
+      "value": null,
+      "status": "MISSING",
+      "source": "Studio exact subscriber count (not available this run)",
+      "note": "Studio not read this run (no browser by design); daily routine passes it via --studio-json. Never falls back to the rounded API value."
+    },
+    "subs_last_known": {
+      "value": 51,
+      "status": "LAST-KNOWN",
+      "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio Earn figures logged by Gemini)",
+      "as_of": "2026-12-06"
+    },
+    "subs_api_rounded": {
+      "value": 51,
+      "status": "CURRENT",
+      "source": "Data API channels.list 2026-12-08T12:29-05:00",
+      "note": "Rounded; never used as the exact count."
+    },
+    "watch_hours_target": {
+      "value": 4000,
+      "status": "UNVERIFIED",
+      "source": "Brief/charter (4,000); live Earn meter target to be read by the daily Studio routine"
+    },
+    "valid_public_hours": {
+      "value": 6,
+      "status": "LAST-KNOWN",
+      "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio Earn figures logged by Gemini)",
+      "as_of": "2026-12-06",
+      "note": "Studio Earn qualified public watch hours. Studio not read this run; Analytics API cannot give the Earn (public-only) figure."
+    },
+    "analytics_365d": {
+      "value": {
+        "views": 3094,
+        "watch_hours": 14.08,
+        "range": "2025-12-06..2026-12-05"
+      },
+      "status": "UNVERIFIED",
+      "source": "YouTube Analytics API (all-visibility watch time, NOT the Earn figure)",
+      "note": "Includes non-public/legacy watch time; differs from Studio Earn."
+    }
+  },
+  "videos": [
+    {
+      "id": "JuR220Ap__k",
+      "ep": 1,
+      "kind": "Long",
+      "title": "How to Connect Gemini + Grok Bot Into One Automated AI Team (Git Handoff Setup)",
+      "duration_s": 399,
+      "privacy": {
+        "value": "public",
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-08T12:29-05:00"
+      },
+      "public_at": {
+        "value": "2026-12-07T11:00-05:00",
+        "status": "CURRENT",
+        "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
+      },
+      "views": {
+        "value": 7,
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-08T12:29-05:00"
+      },
+      "likes": {
+        "value": 1,
+        "status": "CURRENT",
+        "source": "Data API videos.list"
+      },
+      "ctr_48h_due": "2026-12-09T11:00-05:00",
+      "ctr_48h_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "Studio only (Analytics API v2 has no impressions/CTR)",
+        "note": "48h window not closed; closes 2026-12-09 11:00 ET."
+      },
+      "watch_hours": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-07; API channel data ends 2026-12-05)."
+      },
+      "avd_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-07; API channel data ends 2026-12-05)."
+      },
+      "avd_seconds": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-07; API channel data ends 2026-12-05)."
+      },
+      "retention_30s_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-07; API channel data ends 2026-12-05)."
+      }
+    },
+    {
+      "id": "386-QgZBaUo",
+      "ep": 1,
+      "kind": "Short 01",
+      "title": "Gemini wrote this note. Grok Bot picked it up and committed the answer.",
+      "duration_s": 36,
+      "privacy": {
+        "value": "public",
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-08T12:29-05:00"
+      },
+      "public_at": {
+        "value": "2026-12-07T12:00-05:00",
+        "status": "CURRENT",
+        "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
+      },
+      "views": {
+        "value": 33,
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-08T12:29-05:00"
+      },
+      "likes": {
+        "value": 0,
+        "status": "CURRENT",
+        "source": "Data API videos.list"
+      },
+      "ctr_48h_due": "2026-12-09T12:00-05:00",
+      "ctr_48h_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "Studio only (Analytics API v2 has no impressions/CTR)",
+        "note": "48h window not closed; closes 2026-12-09 12:00 ET."
+      },
+      "watch_hours": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-07; API channel data ends 2026-12-05)."
+      },
+      "avd_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-07; API channel data ends 2026-12-05)."
+      },
+      "avd_seconds": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-07; API channel data ends 2026-12-05)."
+      },
+      "retention_30s_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-07; API channel data ends 2026-12-05)."
+      }
+    },
+    {
+      "id": "ZZjy0XiZJfU",
+      "ep": 1,
+      "kind": "Short 02",
+      "title": "How replies get back to Antigravity without sharing logins",
+      "duration_s": 37,
+      "privacy": {
+        "value": "public",
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-08T12:29-05:00"
+      },
+      "public_at": {
+        "value": "2026-12-08T11:00-05:00",
+        "status": "CURRENT",
+        "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
+      },
+      "views": {
+        "value": 2,
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-08T12:29-05:00"
+      },
+      "likes": {
+        "value": 0,
+        "status": "CURRENT",
+        "source": "Data API videos.list"
+      },
+      "ctr_48h_due": "2026-12-10T11:00-05:00",
+      "ctr_48h_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "Studio only (Analytics API v2 has no impressions/CTR)",
+        "note": "48h window not closed; closes 2026-12-10 11:00 ET."
+      },
+      "watch_hours": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-08; API channel data ends 2026-12-05)."
+      },
+      "avd_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-08; API channel data ends 2026-12-05)."
+      },
+      "avd_seconds": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-08; API channel data ends 2026-12-05)."
+      },
+      "retention_30s_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-05)",
+        "note": "No Analytics rows yet (published 2026-12-08; API channel data ends 2026-12-05)."
+      }
+    },
+    {
+      "id": "mSHHHvgs7oU",
+      "ep": 2,
+      "kind": "Long",
+      "title": "Antigravity vs Grok Bot: Speed and Automation on 3 Logged Repo Tasks",
+      "duration_s": 402,
+      "privacy": {
+        "value": "unlisted",
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-08T12:29-05:00"
+      },
+      "note": "Unlisted, tracked once Public"
+    },
+    {
+      "id": "bklHDu4gtho",
+      "ep": 2,
+      "kind": "Short 01",
+      "title": "Cursor Is Now Grok Build. Antigravity vs a Grok Bot Script, Timed.",
+      "duration_s": 44,
+      "privacy": {
+        "value": "unlisted",
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-08T12:29-05:00"
+      },
+      "note": "Unlisted, tracked once Public"
+    },
+    {
+      "id": "91GC0xc0jNw",
+      "ep": 2,
+      "kind": "Short 02",
+      "title": "What Happens When Antigravity and a Grok Bot Script Run Unattended?",
+      "duration_s": 45,
+      "privacy": {
+        "value": "unlisted",
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-08T12:29-05:00"
+      },
+      "note": "Unlisted, tracked once Public"
+    }
+  ],
+  "pivots": [
+    {
+      "key": "ctr_48h",
+      "label": "48h CTR",
+      "threshold": "< 5.0%",
+      "action": "Title/Thumb Option B swap (YCM) + GD audit",
+      "state": "NOT EVALUABLE",
+      "label_status": "MISSING",
+      "note": "No 48h CTR measured yet; first window closes 2026-12-09 11:00 ET (Studio-only metric)."
+    },
+    {
+      "key": "retention_30s",
+      "label": "30s retention",
+      "threshold": "< 60% on 3 consecutive videos",
+      "action": "< 12s cold open (Gemini)",
+      "state": "NOT EVALUABLE",
+      "label_status": "MISSING",
+      "note": "Needs 3 consecutive measured videos; 0 measured, 3 Public videos without Analytics rows yet."
+    },
+    {
+      "key": "watch_hours",
+      "label": "Valid public watch hours",
+      "threshold": "< 1,000 by 2027-01-10 (end of Wk 5)",
+      "action": "15-20 min search-pillar pivot (Gemini)",
+      "state": "NOT YET DUE",
+      "label_status": "LAST-KNOWN",
+      "note": "Due 2027-01-10. Last-known valid public watch hours 6 (Studio Earn, as of 2026-12-06)."
+    }
+  ],
+  "revenue": {
+    "target_usd": 1000,
+    "window": [
+      "2026-12-06",
+      "2027-03-31"
+    ],
+    "cumulative_usd": {
+      "value": 0.0,
+      "status": "LAST-KNOWN",
+      "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
+      "as_of": "2026-12-06"
+    },
+    "adsense_usd": {
+      "value": 0.0,
+      "status": "LAST-KNOWN",
+      "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
+      "as_of": "2026-12-06",
+      "note": "Analytics token has no yt-analytics-monetary scope; estimatedRevenue returns 401. Channel is pre-YPP."
+    },
+    "affiliates_usd": {
+      "value": 0.0,
+      "status": "LAST-KNOWN",
+      "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
+      "as_of": "2026-12-06",
+      "note": "Affiliate payout dashboards (Awin, Railway, ElevenLabs) are Eric-owned and not readable here."
+    },
+    "packs_usd": {
+      "value": 0.0,
+      "status": "LAST-KNOWN",
+      "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
+      "as_of": "2026-12-06",
+      "note": "Gumroad workflow-pack-ep01 is an unpublished draft (not for sale) per Projects/ericchez-ai/monetization-links.md."
+    }
+  },
+  "spend": {
+    "cap_usd": 50,
+    "flag_usd": 42,
+    "month": "2026-12",
+    "plan": "ElevenLabs Creator: $11 month 1 (2026-12-06), $22/mo from 2027-01-06 (Projects/ericchez-ai/README.md)",
+    "mtd_usd": {
+      "value": 11.0,
+      "status": "LAST-KNOWN",
+      "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard",
+      "as_of": "2026-12-06",
+      "note": "ElevenLabs Creator logged 2026-12-06; no separate spend ledger exists for @ericchez in the vault (Projects/ledger-and-ruin/spend-tracker.md covers L&R only)."
+    },
+    "state": "OK, under $42 flag"
+  },
+  "studio_known": {
+    "subs": 51,
+    "earn": 6,
+    "as_of": "2026-12-06",
+    "earn_as_of": "2026-12-06",
+    "src": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio Earn figures logged by Gemini)",
+    "tgt_h": null,
+    "tgt_s": null
+  },
+  "content_source": "Data API + Analytics API (read-only token ericchez.json; scopes incl. yt-analytics.readonly, monetary scope absent); vault scoreboard Projects/ericchez-ai/README.md YPP & Revenue Scoreboard. Studio not read this run; daily routine does Studio eyes-on.",
+  "content": [
+    {
+      "id": "JuR220Ap__k",
+      "title": "How to Connect Gemini + Grok Bot Into One Automated AI Team (Git Handoff Setup)",
+      "views": 7
+    },
+    {
+      "id": "386-QgZBaUo",
+      "title": "Gemini wrote this note. Grok Bot picked it up and committed the answer.",
+      "views": 33
+    },
+    {
+      "id": "ZZjy0XiZJfU",
+      "title": "How replies get back to Antigravity without sharing logins",
+      "views": 2
+    }
+  ],
+  "recs": [],
+  "no_vidiq": true
+}
