@@ -1,0 +1,78 @@
+{
+  "day": "2026-12-08",
+  "channel": "@wrensolacemusic",
+  "channel_name_seen": "Wren Solace",
+  "lane": "ledger-and-ruin",
+  "channel_id": "UCS-6nTe2OvY-DCUWZW2yCog",
+  "kpis": {
+    "subs": 1411,
+    "subs_api_rounded": 1410,
+    "subs_status": "CURRENT",
+    "subs_note": "Studio exact Current subscribers 1,411 on dashboard and Earn. Data API rounded 1,410 stored separately as subs_api_rounded.",
+    "earn": 7,
+    "earn_as_of": "2026-12-03",
+    "earn_status": "CURRENT",
+    "earn_target_shown_early": 3000,
+    "earn_ads_tier_target_shown": 4000,
+    "earn_note": "Studio Earn eyes-on 2026-12-08: 7 qualified public watch hours. Early-access meter target shown 3,000 on ledger_earn.png. REPORT also records ads-tier target 4,000. Earn screen still Showing data as of Dec 3, 2026. Reloaded once about 5:57 AM ET, unchanged. Not 0.",
+    "shorts90": 40,
+    "an7": 0.1,
+    "views7": 3,
+    "an28": 0.2,
+    "views28": 15,
+    "an7_range": "Dec 1 – Dec 7, 2026",
+    "an28_range": "Nov 10 – Dec 7, 2026",
+    "analytics_status": "CURRENT",
+    "day_views": null,
+    "day_watch_hours": null,
+    "day_date": "2026-12-07",
+    "day_status": "MISSING",
+    "day_note": "Studio custom Dec 7, 2026 cards show em-dash for views and watch time. Not backfilled.",
+    "channel_views": 12394,
+    "video_count": 12,
+    "ctr_48h": null,
+    "ctr_48h_status": "MISSING",
+    "ctr_48h_note": "No Ledger & Ruin episode is published. Legacy Wren uploads are unlisted. 48h impressions CTR not shown.",
+    "retention_30s": null,
+    "avd_pct": null,
+    "retention_status": "MISSING",
+    "retention_note": "No new Ledger & Ruin episode in its first 14 days.",
+    "pivot": {
+      "week": 1,
+      "pivot_start": "2026-12-07",
+      "week5_under_1500h": false,
+      "note": "Week 1 of the pivot (started 2026-12-07). Week-5 collapse-pillar trigger not applicable yet. Valid public watch hours 7."
+    },
+    "monetization": {
+      "beehiiv": "not signed up (publication-config draft; Eric-only signup ON HOLD pending brand/handle clearance)",
+      "affiliate": "no active affiliate slugs; pilot affiliateSlugs empty",
+      "revenue_usd": null,
+      "revenue_status": "UNVERIFIED",
+      "spend_mtd_usd": 0,
+      "spend_cap_usd": 75,
+      "spend_flag_usd": 64,
+      "spend_status": "OK, under $64 flag",
+      "spend_note": "Projects/ledger-and-ruin/spend-tracker.md 2026-12: $0 billed (UNVERIFIED, capacity approved Dec 7)."
+    }
+  },
+  "content_source": "Studio eyes-on 2026-12-08 ~5:51-5:58 AM ET @wrensolacemusic / UCS-6nTe2OvY-DCUWZW2yCog identity PASS (channel name still Wren Solace) + Data API CURRENT. Analytics API UNVERIFIED vs Studio.",
+  "content": [],
+  "recs": [],
+  "seeded": true,
+  "seed_note": "First snapshot for the Ledger & Ruin lane, seeded 2026-12-08. Remote folder data/ledger-and-ruin/ was absent on origin/main before this write.",
+  "analytics_api_unverified": {
+    "7d": {
+      "range": "2026-12-01..2026-12-07",
+      "views": 3,
+      "watch_hours": 0.05,
+      "subs_net": -1
+    },
+    "28d": {
+      "range": "2026-11-10..2026-12-07",
+      "views": 12,
+      "watch_hours": 0.17,
+      "subs_net": -8
+    },
+    "note": "Analytics API, UNVERIFIED vs Studio; not used for KPIs"
+  }
+}
