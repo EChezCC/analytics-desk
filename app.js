@@ -90,6 +90,7 @@ let channels = [];
 const OPTIONAL = { morntide: ['pace'] }; // chezerecta ypp.json is retired (earnings focus, Nov 5)
 const EARN_DESK = ['chezerecta']; // channels showing earnings instead of YPP tracking
 const WEB = ['chezerecta', 'morntide', 'flbh'];
+const VIDEO_DESK = ['ericchez-ai']; // lane with per-video metrics, YPP, revenue/spend and pivot triggers (data/ericchez-ai/latest.json)
 const TREND_EARN = [['subs', 'Subscribers'], ['an7', 'Watch hours, 7d'], ['views7', 'Views, 7d rolling'], ['est_revenue_day_usd', 'Revenue / day'], ['rpm_28d_usd', 'RPM, 28d']];
 let TREND_CUR;
 const TREND = [['subs', 'Subscribers'], ['earn', 'YPP hours (Earn)'], ['views7', 'Views, 7d rolling'], ['an7', 'Hours, 7d rolling']];
@@ -149,6 +150,44 @@ function earningsSection(k, S) {
   return h;
 }
 
+
+// @ericchez lane. Every figure in latest.json is {value, status, source, note?, as_of?}; status is CURRENT / LAST-KNOWN / UNVERIFIED / MISSING. Nothing is computed or filled in here.
+const lab = f => !f ? '' : tag(f.status, f.status === 'CURRENT' ? '' : f.status === 'LAST-KNOWN' ? 'acc' : f.status === 'UNVERIFIED' ? 'warn' : 'mut');
+const lbl = (st) => tag(st, st === 'CURRENT' ? '' : st === 'LAST-KNOWN' ? 'acc' : st === 'UNVERIFIED' ? 'warn' : 'mut');
+const fdet = f => f ? esc([f.source, f.as_of ? 'as of ' + f.as_of : '', f.note].filter(Boolean).join(' · ')) : '';
+const cell = (f, f2 = x => fmt(x)) => !f ? '<span class="muted">—</span>' : `<span title="${fdet(f)}">${f.value == null ? '—' : f2(f.value)}</span> ${lab(f)}`;
+const usdf = f => f && f.value != null ? usd(f.value) : '—';
+function ericchezSection(L) {
+  const Y = L?.ypp || {}, V = L?.videos || [], P = L?.pivots || [], R = L?.revenue || {}, SP = L?.spend || {};
+  if (!L) return card('@ericchez', '', na('Data unavailable', 'data/ericchez-ai/latest.json missing.'));
+  const meter = (label, f, goal, det, fmtv = fmt) => `<div class="meter"><div class="top"><b>${label}</b><span>${f?.value == null ? '—' : fmtv(f.value)} / ${fmtv(goal)} · ${f?.value == null ? '—' : Math.min(100, f.value / goal * 100).toFixed(1) + '%'}</span></div><div class="bar"><i style="width:${f?.value == null ? 0 : Math.min(100, f.value / goal * 100)}%"></i></div><div class="muted">${lab(f)} ${fdet(f)}</div></div>`;
+  const subs = Y.subs_exact?.value != null ? Y.subs_exact : Y.subs_last_known;
+  const ypp = card('YPP progress', 'full ads tier', meter('Subscribers' + (Y.subs_exact?.value == null ? ' (last-known Studio exact)' : ' (Studio exact)'), subs, Y.subs_target || 1000)
+    + meter('Valid public watch hours (Studio Earn)', Y.valid_public_hours, Y.watch_hours_target?.value || 4000)
+    + `<dl class="props"><dt>Subs, exact</dt><dd>${cell(Y.subs_exact)}</dd><dt>Subs, API rounded</dt><dd>${cell(Y.subs_api_rounded)} <span class="muted">never used as exact</span></dd><dt>Hours target</dt><dd>${cell(Y.watch_hours_target)}</dd>${Y.analytics_365d ? `<dt>Analytics 365d</dt><dd>${fmt(Y.analytics_365d.value.watch_hours)} h ${lab(Y.analytics_365d)} <span class="muted">all-visibility, not the Earn figure · ${esc(Y.analytics_365d.value.range)}</span></dd>` : ''}</dl>`);
+  const cum = R.cumulative_usd, mtd = SP.mtd_usd, cap = SP.cap_usd || 50, flag = SP.flag_usd || 42;
+  const mrow = (l, f) => `<tr><td>${l}</td><td class="n">${usdf(f)}</td><td>${lab(f)}</td><td class="muted">${fdet(f)}</td></tr>`;
+  const rev = card('Revenue and spend', `${esc((R.window || []).join(' → '))}`,
+    meter('Cumulative revenue', cum, R.target_usd || 1000, '', usd)
+    + meter(`Spend this month (${esc(SP.month || '')}) vs $${cap}/mo cap`, mtd, cap, '', usd)
+    + `<p class="muted">${SP.state && /FLAG/.test(SP.state) ? tag(SP.state, 'bad') : tag(SP.state || 'UNVERIFIED', SP.state?.startsWith('OK') ? '' : 'warn')} Board-Business-Cost flag at $${flag} (85%). ${esc(SP.plan || '')}</p>`
+    + `<div class="scroll">${table(['Revenue source', 'USD', 'Label', 'Source'], [mrow('AdSense', R.adsense_usd), mrow('Affiliates', R.affiliates_usd), mrow('Workflow packs (Gumroad)', R.packs_usd)], 1)}</div>`);
+  const vrows = V.map(v => {
+    const link = `<a href="${yt(v.id)}" target="_blank" rel="noopener">${esc(v.title || v.id)}</a> <span class="muted">Ep ${v.ep} ${esc(v.kind)}</span>`;
+    if (v.privacy?.value !== 'public') return `<tr><td>${link}</td><td>${cell(v.privacy, x => esc(x))}</td><td colspan="6" class="muted">${esc(v.note || 'Not Public, tracked once Public')}</td></tr>`;
+    return `<tr><td>${link}</td><td>${cell(v.privacy, x => esc(x))}<div class="muted">${esc((v.public_at?.value || '').replace('T', ' ').replace(/[-+]\d\d:\d\d$/, ''))} ET</div></td><td class="n">${cell(v.views)}</td>`
+      + `<td class="n">${cell(v.ctr_48h_pct, x => x + '%')}<div class="muted">due ${esc((v.ctr_48h_due || '').replace('T', ' ').replace(/[-+]\d\d:\d\d$/, ''))}</div></td><td class="n">${cell(v.retention_30s_pct, x => x + '%')}</td><td class="n">${cell(v.avd_pct, x => x + '%')}</td><td class="n">${cell(v.watch_hours, x => x + ' h')}</td></tr>`;
+  });
+  const vids = card('Video performance', `${V.filter(v => v.privacy?.value === 'public').length} Public · ${V.filter(v => v.privacy?.value !== 'public').length} Unlisted`,
+    `<div class="scroll">${table(['Video', 'Privacy', 'Views', '48h CTR', '30s retention', 'AVD %', 'Watch time'], vrows, 2)}</div><p class="muted">Views: Data API. 30s retention, AVD and watch time: Analytics API (lags about 3 days; new videos show MISSING until rows appear). 48h CTR is Studio-only and starts at each video's Public time. Hover a value for its source.</p>`);
+  const piv = card('Fail-fast pivot triggers', '', `<div class="scroll">${table(['Trigger', 'Threshold', 'Action', 'State', 'Basis'], P.map(p => `<tr><td>${esc(p.label)}</td><td>${esc(p.threshold)}</td><td>${esc(p.action)}</td><td>${tag(p.state, p.state === 'TRIGGERED' ? 'bad' : p.state === 'CLEAR' ? '' : 'mut')} ${lbl(p.label_status)}</td><td class="muted">${esc(p.note)}</td></tr>`))}</div>`);
+  return `<div class="grid two">${ypp}${rev}</div>${vids}${piv}<p class="muted">Identity: ${esc(L.identity?.check || '—')} (${esc(L.identity?.method || '')}). ${esc(L.content_source || '')}</p>`;
+}
+
+function snapshotsCard(slug, S) {
+  return card('Snapshots', (S || []).length + ' days', `<div class="scroll">${EARN_DESK.includes(slug) ? table(['Day', 'Subs', 'Rev/day', 'RPM 28d', 'Views 7d', 'Hours 7d', 'Views 28d', 'Hours 28d'], (S || []).map(s => `<tr><td>${s.day}</td><td class="n">${fmt(s.subs)}</td><td class="n">${usd(s.est_revenue_day_usd) ?? '—'}</td><td class="n">${usd(s.rpm_28d_usd) ?? '—'}</td><td class="n">${fmt(s.views7)}</td><td class="n">${fmt(s.an7)}</td><td class="n">${fmt(s.views28)}</td><td class="n">${fmt(s.an28)}</td></tr>`), 1) : table(['Day', 'Subs', 'Earn h', 'Views 7d', 'Hours 7d', 'Views 28d', 'Hours 28d'], (S || []).map(s => `<tr><td>${s.day}</td><td class="n">${fmt(s.subs)}</td><td class="n">${fmt(s.earn)}</td><td class="n">${fmt(s.views7)}</td><td class="n">${fmt(s.an7)}</td><td class="n">${fmt(s.views28)}</td><td class="n">${fmt(s.an28)}</td></tr>`), 1)}</div>`);
+}
+
 async function show(slug) {
   const c = channels.find(x => x.slug === slug); if (!c) return;
   if (location.hash.slice(1) !== slug) history.replaceState(null, '', '#' + slug);
@@ -160,7 +199,7 @@ async function show(slug) {
   const base = 'data/' + slug + '/', extra = OPTIONAL[slug] || [], opt = f => extra.includes(f) ? get(base + f + '.json') : Promise.resolve(null);
   const [L, S, T, Y, P] = await Promise.all([get(base + 'latest.json'), get(base + 'snapshots.json'), get(base + 'tracking.json'), opt('ypp'), opt('pace')]);
   const k = L?.kpis || {}, snap = (S || [])[0] || {}, prev7 = (S || []).find(x => x.day && snap.day && (new Date(snap.day) - new Date(x.day)) / 864e5 === 7);
-  $('meta').textContent = `${c.name} · ${c.handle} · Studio ${L?.day ?? '—'} · public feed ${T?.fetched ?? '—'}`;
+  $('meta').textContent = VIDEO_DESK.includes(slug) ? `${c.name} · ${c.handle} · API pull ${L?.day ?? '—'} · Studio figures labelled` : `${c.name} · ${c.handle} · Studio ${L?.day ?? '—'} · public feed ${T?.fetched ?? '—'}`;
   let h = `<div class="hd"><h2>Channel · ${esc(c.handle)}</h2><span class="r">${upd('Updated', L?.day)}</span></div><div class="grid k4">`
     + (k.subs == null && k.subs_api_rounded != null
       ? kpi('Subscribers', '~' + fmt(k.subs_api_rounded), 'Data API rounded; Studio exact missing', k.subs_api_rounded)
@@ -170,7 +209,8 @@ async function show(slug) {
     + (EARN_DESK.includes(slug) ? kpi('Views, yesterday', fmt(snap.day_views), snap.day_date || 'Studio single day', snap.day_views) : k.earn == null
       ? kpi('YPP hours', 'UNVERIFIED', k.earn_last_known != null ? `Studio Earn not shown; last known ${fmt(k.earn_last_known)} h as of ${k.earn_last_known_as_of ?? '—'}` : 'Studio Earn not shown', null)
       : kpi('YPP hours', fmt(k.earn), 'Studio Earn, 365d' + ((k.earn_as_of || snap.earn_as_of) ? ', as of ' + (k.earn_as_of || snap.earn_as_of) : ''), k.earn)) + `</div>`;
-  if (EARN_DESK.includes(slug)) h += earningsSection(k, S);
+  if (VIDEO_DESK.includes(slug)) h += ericchezSection(L);
+  else if (EARN_DESK.includes(slug)) h += earningsSection(k, S);
   else {
   // YPP
   let pace = '';
@@ -187,6 +227,11 @@ async function show(slug) {
   h += card('Trend', 'daily snapshots', `<div class="seg" id="trend-seg" style="margin-bottom:10px">${TREND_CUR.map(([key, l]) => `<button data-k="${key}">${l}</button>`).join('')}</div><div id="trend"></div>`, '', upd('Updated', snap.day));
   h += EARN_DESK.includes(slug) ? daily(S, 'day_views', 'Views per day') : `<div class="grid two">`
     + daily(S, 'day_views', 'Views per day') + daily(S, 'day_watch_hours', 'Watch hours per day') + `</div>`;
+  if (VIDEO_DESK.includes(slug)) {
+    h += snapshotsCard(slug, S); $('view').innerHTML = h; S_cur = S || []; drawTrend(); countUp();
+    $('trend-seg').onclick = e => { if (e.target.dataset.k) { trendKey = e.target.dataset.k; drawTrend(); } };
+    $('src').textContent = 'Sources: YouTube Data API · YouTube Analytics API · vault scoreboard (Projects/ericchez-ai/README.md) · Studio eyes-on when the daily routine supplies it. Labels: CURRENT / LAST-KNOWN / UNVERIFIED / MISSING.'; return;
+  }
   // Top content
   const up = T?.uploads || [], lv = T?.streams || [];
   h += `<div class="grid two">` + card('Top content', 'lifetime views', hbars((L?.content || []).slice(0, 10), 'title', 'views', r => yt(r.id)) || na('Top content unavailable', 'latest.json has no content list.'), '', upd('Updated', L?.day))
@@ -201,7 +246,7 @@ async function show(slug) {
   const vids = (list, tagged) => list.map(v => `<tr><td><a href="${yt(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a>${tagged && v.tag ? tag(v.tag, 'acc') : ''}${v.live === 'is_live' ? tag('LIVE', 'bad') : ''}</td><td class="n">${dur(v.duration)}</td><td class="n">${fmt(v.views)}</td></tr>`);
   h += `<div class="grid two">` + card('Uploads', up.length + ' public', `<div class="scroll">${table(['Title', 'Length', 'Views'], vids(up))}</div>`)
     + card('Lives', lv.length + ' public' + (c.live_tag ? ` · ${lv.filter(s => s.tag).length} ${esc(c.live_tag)}` : ''), `<div class="scroll">${table(['Title', 'Length', 'Views'], vids(lv, true))}</div>`) + `</div>`;
-  h += card('Snapshots', (S || []).length + ' days', `<div class="scroll">${EARN_DESK.includes(slug) ? table(['Day', 'Subs', 'Rev/day', 'RPM 28d', 'Views 7d', 'Hours 7d', 'Views 28d', 'Hours 28d'], (S || []).map(s => `<tr><td>${s.day}</td><td class="n">${fmt(s.subs)}</td><td class="n">${usd(s.est_revenue_day_usd) ?? '—'}</td><td class="n">${usd(s.rpm_28d_usd) ?? '—'}</td><td class="n">${fmt(s.views7)}</td><td class="n">${fmt(s.an7)}</td><td class="n">${fmt(s.views28)}</td><td class="n">${fmt(s.an28)}</td></tr>`), 1) : table(['Day', 'Subs', 'Earn h', 'Views 7d', 'Hours 7d', 'Views 28d', 'Hours 28d'], (S || []).map(s => `<tr><td>${s.day}</td><td class="n">${fmt(s.subs)}</td><td class="n">${fmt(s.earn)}</td><td class="n">${fmt(s.views7)}</td><td class="n">${fmt(s.an7)}</td><td class="n">${fmt(s.views28)}</td><td class="n">${fmt(s.an28)}</td></tr>`), 1)}</div>`);
+  h += snapshotsCard(slug, S);
   h += await webSection(slug);
   $('view').innerHTML = h;
   S_cur = S || []; drawTrend(); countUp();
