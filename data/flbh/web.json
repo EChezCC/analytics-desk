@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-09",
-  "end": "2026-12-06"
+  "start": "2026-11-10",
+  "end": "2026-12-07"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 1770,
-  "sessions": 1780,
-  "pageviews": 1815,
+  "users": 1740,
+  "sessions": 1748,
+  "pageviews": 1785,
   "daily": [
-   {
-    "day": "2026-11-09",
-    "users": 56,
-    "sessions": 59,
-    "pageviews": 58
-   },
    {
     "day": "2026-11-10",
     "users": 51,
@@ -177,23 +171,29 @@
     "users": 21,
     "sessions": 21,
     "pageviews": 21
+   },
+   {
+    "day": "2026-12-07",
+    "users": 26,
+    "sessions": 27,
+    "pageviews": 28
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 33,
-    "users": 31
+    "views": 35,
+    "users": 33
+   },
+   {
+    "page": "/radar/",
+    "views": 11,
+    "users": 11
    },
    {
     "page": "/species/tarpon",
-    "views": 8,
-    "users": 8
-   },
-   {
-    "page": "/ramps/pinellas/fred-howard-park-wave-runner-launch-area",
-    "views": 7,
-    "users": 7
+    "views": 9,
+    "users": 9
    },
    {
     "page": "/guides/florida-channel-markers-icw",
@@ -211,38 +211,38 @@
     "users": 6
    },
    {
+    "page": "/ramps/pinellas/fred-howard-park-wave-runner-launch-area",
+    "views": 6,
+    "users": 6
+   },
+   {
+    "page": "/map/",
+    "views": 5,
+    "users": 4
+   },
+   {
     "page": "/ramps/escambia/smiths-fish-camp-pay-ramp",
     "views": 5,
     "users": 4
    },
    {
-    "page": "/map/",
-    "views": 4,
-    "users": 3
-   },
-   {
-    "page": "/ramps/",
-    "views": 4,
-    "users": 4
-   },
-   {
-    "page": "/ramps/glades/harney-pond-canal-margaret-van-de-velde-park-central-lake-side-boat-ramp",
-    "views": 4,
-    "users": 3
+    "page": "/tides/",
+    "views": 5,
+    "users": 5
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 1684
+    "sessions": 1662
    },
    {
     "channel": "Organic Search",
-    "sessions": 87
+    "sessions": 78
    },
    {
     "channel": "AI Assistant",
-    "sessions": 6
+    "sessions": 4
    },
    {
     "channel": "Organic Social",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 1863,
-  "sessions": 1874,
-  "pageviews": 1912
+  "users": 1831,
+  "sessions": 1840,
+  "pageviews": 1880
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 0,
-  "impressions": 129,
+  "impressions": 132,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
