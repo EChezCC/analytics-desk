@@ -1,6 +1,6 @@
 {
   "day": "2026-12-09",
-  "generated_at": "2026-12-09T05:57:05-05:00",
+  "generated_at": "2026-12-09T12:41:20-05:00",
   "lane": "ericchez-ai",
   "channel": "@ericchez",
   "channel_name_seen": "Eric Chez — AI Workflows",
@@ -8,14 +8,14 @@
   "identity": {
     "check": "PASS",
     "method": "Data API channels.list(mine=true) id == UCapWr118A30WV240rJzaELw",
-    "at": "2026-12-09T05:57:05-05:00"
+    "at": "2026-12-09T12:41:20-05:00"
   },
   "kpis": {
-    "subs": 51,
-    "subs_api_rounded": 51,
+    "subs": 53,
+    "subs_api_rounded": 53,
     "subs_status": "CURRENT",
     "subs_note": "Studio exact count.",
-    "subs_last_known": 51,
+    "subs_last_known": 53,
     "subs_last_known_as_of": "2026-12-09",
     "earn": 0,
     "earn_status": "CURRENT",
@@ -44,14 +44,14 @@
   "ypp": {
     "subs_target": 500,
     "subs_exact": {
-      "value": 51,
+      "value": 53,
       "status": "CURRENT",
       "source": "Studio exact count"
     },
     "subs_api_rounded": {
-      "value": 51,
+      "value": 53,
       "status": "CURRENT",
-      "source": "Data API channels.list 2026-12-09T05:57-05:00",
+      "source": "Data API channels.list 2026-12-09T12:41-05:00",
       "note": "Rounded; never used as the exact count."
     },
     "watch_hours_target": {
@@ -87,7 +87,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-09T05:57-05:00"
+        "source": "Data API videos.list 2026-12-09T12:41-05:00"
       },
       "public_at": {
         "value": "2026-12-07T11:00-05:00",
@@ -95,9 +95,9 @@
         "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
       },
       "views": {
-        "value": 11,
+        "value": 13,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-09T05:57-05:00"
+        "source": "Data API videos.list 2026-12-09T12:41-05:00"
       },
       "likes": {
         "value": 1,
@@ -106,10 +106,10 @@
       },
       "ctr_48h_due": "2026-12-09T11:00-05:00",
       "ctr_48h_pct": {
-        "value": null,
-        "status": "MISSING",
-        "source": "Studio only (Analytics API v2 has no impressions/CTR)",
-        "note": "48h window not closed; closes 2026-12-09 11:00 ET."
+        "value": 12.1,
+        "status": "CURRENT",
+        "source": "Studio eyes-on (daily routine)",
+        "note": "impressions 33"
       },
       "watch_hours": {
         "value": null,
@@ -145,7 +145,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-09T05:57-05:00"
+        "source": "Data API videos.list 2026-12-09T12:41-05:00"
       },
       "public_at": {
         "value": "2026-12-07T12:00-05:00",
@@ -155,7 +155,7 @@
       "views": {
         "value": 32,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-09T05:57-05:00"
+        "source": "Data API videos.list 2026-12-09T12:41-05:00"
       },
       "likes": {
         "value": 0,
@@ -167,7 +167,7 @@
         "value": null,
         "status": "MISSING",
         "source": "Studio only (Analytics API v2 has no impressions/CTR)",
-        "note": "48h window not closed; closes 2026-12-09 12:00 ET."
+        "note": "Window closed; daily routine must read Studio Reach and pass it via --studio-json."
       },
       "watch_hours": {
         "value": null,
@@ -203,7 +203,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-09T05:57-05:00"
+        "source": "Data API videos.list 2026-12-09T12:41-05:00"
       },
       "public_at": {
         "value": "2026-12-08T11:00-05:00",
@@ -211,9 +211,9 @@
         "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
       },
       "views": {
-        "value": 6,
+        "value": 8,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-09T05:57-05:00"
+        "source": "Data API videos.list 2026-12-09T12:41-05:00"
       },
       "likes": {
         "value": 0,
@@ -253,41 +253,41 @@
       }
     },
     {
-      "id": "mSHHHvgs7oU",
+      "id": "Ns-2rJ8NAaM",
       "ep": 2,
       "kind": "Long",
       "title": "Antigravity vs Grok Bot: Speed and Automation on 3 Logged Repo Tasks",
-      "duration_s": 402,
+      "duration_s": 435,
       "privacy": {
         "value": "private",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-09T05:57-05:00"
+        "source": "Data API videos.list 2026-12-09T12:41-05:00"
       },
       "note": "Private, tracked once Public"
     },
     {
-      "id": "bklHDu4gtho",
+      "id": "cpQQCQ_kXgc",
       "ep": 2,
       "kind": "Short 01",
       "title": "Cursor Is Now Grok Build. Antigravity vs a Grok Bot Script, Timed.",
-      "duration_s": 44,
+      "duration_s": 48,
       "privacy": {
         "value": "private",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-09T05:57-05:00"
+        "source": "Data API videos.list 2026-12-09T12:41-05:00"
       },
       "note": "Private, tracked once Public"
     },
     {
-      "id": "91GC0xc0jNw",
+      "id": "5BiAg3nPdY8",
       "ep": 2,
       "kind": "Short 02",
       "title": "What Happens When Antigravity and a Grok Bot Script Run Unattended?",
-      "duration_s": 45,
+      "duration_s": 54,
       "privacy": {
         "value": "private",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-09T05:57-05:00"
+        "source": "Data API videos.list 2026-12-09T12:41-05:00"
       },
       "note": "Private, tracked once Public"
     }
@@ -298,9 +298,9 @@
       "label": "48h CTR",
       "threshold": "< 5.0%",
       "action": "Title/Thumb Option B swap (YCM) + GD audit",
-      "state": "NOT EVALUABLE",
-      "label_status": "MISSING",
-      "note": "No 48h CTR measured yet; first window closes 2026-12-09 11:00 ET (Studio-only metric)."
+      "state": "CLEAR",
+      "label_status": "CURRENT",
+      "note": "0 of 1 measured videos under 5.0%."
     },
     {
       "key": "retention_30s",
@@ -331,27 +331,27 @@
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-08"
+      "as_of": "2026-12-09"
     },
     "adsense_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "note": "Analytics token has no yt-analytics-monetary scope; estimatedRevenue returns 401. Channel is pre-YPP."
     },
     "affiliates_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "note": "Affiliate payout dashboards (Awin, Railway, ElevenLabs) are Eric-owned and not readable here."
     },
     "packs_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "note": "Gumroad workflow-pack-ep01 is an unpublished draft (not for sale) per Projects/ericchez-ai/monetization-links.md."
     }
   },
@@ -364,13 +364,13 @@
       "value": 11.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard",
-      "as_of": "2026-12-08",
-      "note": "ElevenLabs Creator logged 2026-12-08; no separate spend ledger exists for @ericchez in the vault (Projects/ledger-and-ruin/spend-tracker.md covers L&R only)."
+      "as_of": "2026-12-09",
+      "note": "ElevenLabs Creator logged 2026-12-09; no separate spend ledger exists for @ericchez in the vault (Projects/ledger-and-ruin/spend-tracker.md covers L&R only)."
     },
     "state": "OK, under $42 flag"
   },
   "studio_known": {
-    "subs": 51,
+    "subs": 53,
     "earn": 0,
     "as_of": "2026-12-09",
     "earn_as_of": "2026-12-04",
@@ -383,7 +383,7 @@
     {
       "id": "JuR220Ap__k",
       "title": "How to Connect Gemini + Grok Bot Into One Automated AI Team (Git Handoff Setup)",
-      "views": 11
+      "views": 13
     },
     {
       "id": "386-QgZBaUo",
@@ -393,7 +393,7 @@
     {
       "id": "ZZjy0XiZJfU",
       "title": "How replies get back to Antigravity without sharing logins",
-      "views": 6
+      "views": 8
     }
   ],
   "recs": [],

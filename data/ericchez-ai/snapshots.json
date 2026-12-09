@@ -1,9 +1,9 @@
 [
   {
     "day": "2026-12-09",
-    "subs": 51,
-    "subs_api_rounded": 51,
-    "subs_last_known": 51,
+    "subs": 53,
+    "subs_api_rounded": 53,
+    "subs_last_known": 53,
     "subs_last_known_as_of": "2026-12-09",
     "earn": 0,
     "earn_last_known": null,
@@ -16,9 +16,9 @@
     "day_watch_hours": 0.0,
     "day_date": "2026-12-06",
     "public_views": {
-      "JuR220Ap__k": 11,
+      "JuR220Ap__k": 13,
       "386-QgZBaUo": 32,
-      "ZZjy0XiZJfU": 6
+      "ZZjy0XiZJfU": 8
     },
     "spend_mtd_usd": 11.0,
     "cumulative_revenue_usd": 0.0,
