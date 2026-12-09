@@ -27,7 +27,8 @@ OUT = os.path.join(REPO, 'data', 'ericchez-ai')
 ET = ZoneInfo('America/New_York')
 VIDEOS = [  # (id, ep, kind) in Public order
     ('JuR220Ap__k', 1, 'Long'), ('386-QgZBaUo', 1, 'Short 01'), ('ZZjy0XiZJfU', 1, 'Short 02'),
-    ('mSHHHvgs7oU', 2, 'Long'), ('bklHDu4gtho', 2, 'Short 01'), ('91GC0xc0jNw', 2, 'Short 02')]
+    # Ep 2 active Unlisted IDs (Gemini handoff 2026-12-09); retired Private drafts were mSHHHvgs7oU, bklHDu4gtho, 91GC0xc0jNw
+    ('Ns-2rJ8NAaM', 2, 'Long'), ('cpQQCQ_kXgc', 2, 'Short 01'), ('5BiAg3nPdY8', 2, 'Short 02')]
 SPEND_CAP, SPEND_FLAG = 50, 42
 REV_TARGET, WINDOW = 1000, ('2026-12-06', '2027-03-31')
 SPEND_PLAN = 'ElevenLabs Creator: $11 month 1 (2026-12-06), $22/mo from 2027-01-06 (Projects/ericchez-ai/README.md)'
