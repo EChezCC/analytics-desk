@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-10",
-  "end": "2026-12-07"
+  "start": "2026-11-11",
+  "end": "2026-12-08"
  },
  "ga4_property": "558598980",
  "ga4": {
   "users": 91,
-  "sessions": 115,
-  "pageviews": 155,
+  "sessions": 114,
+  "pageviews": 152,
   "daily": [
-   {
-    "day": "2026-11-10",
-    "users": 4,
-    "sessions": 4,
-    "pageviews": 8
-   },
    {
     "day": "2026-11-11",
     "users": 3,
@@ -177,28 +171,34 @@
     "users": 2,
     "sessions": 2,
     "pageviews": 2
+   },
+   {
+    "day": "2026-12-08",
+    "users": 3,
+    "sessions": 3,
+    "pageviews": 5
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 43,
+    "views": 42,
     "users": 36
    },
    {
     "page": "/es/",
-    "views": 35,
-    "users": 26
-   },
-   {
-    "page": "/es/player/",
-    "views": 6,
-    "users": 5
+    "views": 39,
+    "users": 29
    },
    {
     "page": "/es/historia-de-la-musica/",
     "views": 5,
     "users": 3
+   },
+   {
+    "page": "/es/player/",
+    "views": 5,
+    "users": 4
    },
    {
     "page": "/es/releases/bachata-mix-2026/",
@@ -234,15 +234,15 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 53
+    "sessions": 52
    },
    {
     "channel": "Organic Video",
-    "sessions": 27
+    "sessions": 30
    },
    {
     "channel": "Organic Search",
-    "sessions": 25
+    "sessions": 22
    },
    {
     "channel": "Organic Social",
@@ -252,15 +252,15 @@
  },
  "ga4_raw": {
   "users": 92,
-  "sessions": 116,
-  "pageviews": 156
+  "sessions": 115,
+  "pageviews": 153
  },
- "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (599 paths)",
+ "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (603 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 9,
-  "impressions": 362,
+  "clicks": 7,
+  "impressions": 370,
   "top_queries": [
    {
     "query": "bachata 2000",
@@ -301,8 +301,8 @@
    {
     "query": "lyrics mix merengues (eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1on) dj doo dj doo per\u00fa",
     "clicks": 0,
-    "impressions": 3,
-    "position": 10.3
+    "impressions": 2,
+    "position": 11
    },
    {
     "query": "lyrics mix merengues (eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1on) dj doo mix merengues (eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1on) dj doo",

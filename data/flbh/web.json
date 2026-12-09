@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-10",
-  "end": "2026-12-07"
+  "start": "2026-11-11",
+  "end": "2026-12-08"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 1740,
-  "sessions": 1748,
-  "pageviews": 1785,
+  "users": 1706,
+  "sessions": 1714,
+  "pageviews": 1749,
   "daily": [
-   {
-    "day": "2026-11-10",
-    "users": 51,
-    "sessions": 52,
-    "pageviews": 53
-   },
    {
     "day": "2026-11-11",
     "users": 218,
@@ -177,28 +171,34 @@
     "users": 26,
     "sessions": 27,
     "pageviews": 28
+   },
+   {
+    "day": "2026-12-08",
+    "users": 17,
+    "sessions": 17,
+    "pageviews": 17
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 35,
-    "users": 33
+    "views": 30,
+    "users": 28
    },
    {
     "page": "/radar/",
-    "views": 11,
-    "users": 11
+    "views": 13,
+    "users": 13
    },
    {
     "page": "/species/tarpon",
-    "views": 9,
-    "users": 9
+    "views": 8,
+    "users": 8
    },
    {
-    "page": "/guides/florida-channel-markers-icw",
+    "page": "/map/",
     "views": 6,
-    "users": 6
+    "users": 5
    },
    {
     "page": "/ramps/franklin/",
@@ -216,33 +216,33 @@
     "users": 6
    },
    {
-    "page": "/map/",
+    "page": "/guides/florida-channel-markers-icw",
     "views": 5,
-    "users": 4
-   },
-   {
-    "page": "/ramps/escambia/smiths-fish-camp-pay-ramp",
-    "views": 5,
-    "users": 4
+    "users": 5
    },
    {
     "page": "/tides/",
     "views": 5,
     "users": 5
+   },
+   {
+    "page": "/plan/",
+    "views": 4,
+    "users": 4
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 1662
+    "sessions": 1631
    },
    {
     "channel": "Organic Search",
-    "sessions": 78
+    "sessions": 77
    },
    {
     "channel": "AI Assistant",
-    "sessions": 4
+    "sessions": 3
    },
    {
     "channel": "Organic Social",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 1831,
-  "sessions": 1840,
-  "pageviews": 1880
+  "users": 1797,
+  "sessions": 1806,
+  "pageviews": 1844
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 0,
-  "impressions": 132,
+  "impressions": 138,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
@@ -299,8 +299,8 @@
    {
     "query": "cutter bank channel",
     "clicks": 0,
-    "impressions": 12,
-    "position": 85.1
+    "impressions": 13,
+    "position": 84.9
    },
    {
     "query": "don roehr boat ramp",

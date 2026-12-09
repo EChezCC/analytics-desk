@@ -1,14 +1,21 @@
 {
- "fetched": "2026-12-08T05:57-05:00",
+ "fetched": "2026-12-09T05:55-05:00",
  "subs_public": null,
- "studio_day": "2026-12-08",
- "subs_studio": 501,
+ "studio_day": "2026-12-09",
+ "subs_studio": 502,
  "earn": 973,
  "uploads": [
   {
+   "id": "-tKelIWHYwM",
+   "title": "Deep Work Sprint Vol. 4 — 2 Hours of Warm Rhodes & Muted Guitar (No Vocals) | Morntide",
+   "views": 8,
+   "duration": 7318,
+   "live": null
+  },
+  {
    "id": "r9khqe4S4Ug",
    "title": "Restrained Guitar & Warm Analog Pads for Deep Writing and Long Drafts (2 Hours)",
-   "views": 24,
+   "views": 29,
    "duration": 7191,
    "live": null
   },
@@ -229,7 +236,7 @@
   {
    "id": "QmPOSboD7EA",
    "title": "Can't Get Things Done? Play This for Deep Focus",
-   "views": 176,
+   "views": 177,
    "duration": 30475,
    "live": "was_live",
    "tag": null
@@ -480,7 +487,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-08)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-09)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
