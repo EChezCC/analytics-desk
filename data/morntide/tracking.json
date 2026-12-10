@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-09T05:55-05:00",
- "subs_public": null,
+ "fetched": "2026-12-10T05:46-05:00",
+ "subs_public": 502,
  "studio_day": "2026-12-09",
  "subs_studio": 502,
  "earn": 973,
@@ -8,14 +8,14 @@
   {
    "id": "-tKelIWHYwM",
    "title": "Deep Work Sprint Vol. 4 — 2 Hours of Warm Rhodes & Muted Guitar (No Vocals) | Morntide",
-   "views": 8,
+   "views": 9,
    "duration": 7318,
    "live": null
   },
   {
    "id": "r9khqe4S4Ug",
    "title": "Restrained Guitar & Warm Analog Pads for Deep Writing and Long Drafts (2 Hours)",
-   "views": 29,
+   "views": 32,
    "duration": 7191,
    "live": null
   },
@@ -236,7 +236,7 @@
   {
    "id": "QmPOSboD7EA",
    "title": "Can't Get Things Done? Play This for Deep Focus",
-   "views": 177,
+   "views": 178,
    "duration": 30475,
    "live": "was_live",
    "tag": null
