@@ -2,5 +2,6 @@
  {"slug":"chezerecta","name":"DJ Chezerecta","handle":"@DJChezerecta","channel_id":"UC9HS14jsqdRpXw9tGBPckeg","artist":"DJ Chezerecta","live_tag":null},
  {"slug":"morntide","name":"Morntide","handle":"@morntidemusic","channel_id":"UCjIlIYsKiIyUOVsHpItKOWA","artist":"Morntide","live_tag":"Focus Radio"},
  {"slug":"ericchez-ai","name":"Eric Chez — AI Workflows","handle":"@ericchez","channel_id":"UCapWr118A30WV240rJzaELw","artist":null,"live_tag":null},
- {"slug":"flbh","name":"FL Boating Hub (web only)","web_only":true}
+ {"slug":"flbh","name":"FL Boating Hub (web only)","web_only":true},
+ {"slug":"la-libreta","name":"La Libreta","app":true}
 ]

@@ -188,10 +188,30 @@ function snapshotsCard(slug, S) {
   return card('Snapshots', (S || []).length + ' days', `<div class="scroll">${EARN_DESK.includes(slug) ? table(['Day', 'Subs', 'Rev/day', 'RPM 28d', 'Views 7d', 'Hours 7d', 'Views 28d', 'Hours 28d'], (S || []).map(s => `<tr><td>${s.day}</td><td class="n">${fmt(s.subs)}</td><td class="n">${usd(s.est_revenue_day_usd) ?? '—'}</td><td class="n">${usd(s.rpm_28d_usd) ?? '—'}</td><td class="n">${fmt(s.views7)}</td><td class="n">${fmt(s.an7)}</td><td class="n">${fmt(s.views28)}</td><td class="n">${fmt(s.an28)}</td></tr>`), 1) : table(['Day', 'Subs', 'Earn h', 'Views 7d', 'Hours 7d', 'Views 28d', 'Hours 28d'], (S || []).map(s => `<tr><td>${s.day}</td><td class="n">${fmt(s.subs)}</td><td class="n">${fmt(s.earn)}</td><td class="n">${fmt(s.views7)}</td><td class="n">${fmt(s.an7)}</td><td class="n">${fmt(s.views28)}</td><td class="n">${fmt(s.an28)}</td></tr>`), 1)}</div>`);
 }
 
+
+// La Libreta app lane. Reads data/la-libreta/latest.json (badged metrics) and web.json; PENDING = awaiting access, never filled in.
+const lbTag = s => tag(s, s === 'CURRENT' ? '' : s === 'PENDING' ? 'mut' : s === 'UNVERIFIED' ? 'bad' : 'warn');
+const lbRows = o => Object.entries(o).map(([k, m]) => `<tr><td>${esc(k.replace(/_/g, ' '))}</td><td class="n">${m.value == null ? '<span class="muted">awaiting access</span>' : esc(m.value)}</td><td>${lbTag(m.status)}</td><td class="muted">${esc(m.as_of || '')} ${esc(m.note || '')}</td></tr>`);
+const lbCard = (title, o, why) => card(title, '', `<div class="scroll">${table(['Metric', 'Value', 'Status', 'As of / note'], lbRows(o), 1)}</div>` + (why ? `<p class="muted">Blocker: ${esc(why)}</p>` : ''));
+async function laLibretaSection() {
+  const [L, W] = await Promise.all([get('data/la-libreta/latest.json'), get('data/la-libreta/web.json')]);
+  if (!L) return card('La Libreta', '', na('La Libreta data unavailable', 'No latest.json.'));
+  $('meta').textContent = `La Libreta · ${L.app.package} · updated ${L.updated}`;
+  let h = `<div class="hd"><h2>La Libreta · Android + AdMob + ads</h2><span class="r">${upd('Updated', L.updated)}</span></div><p class="muted">${esc(L.badges)}</p>`;
+  const o = W?.djchezerecta_outbound, g = W?.gsc;
+  h += `<div class="grid k4">` + kpi('Android live', esc(L.play.android_live_version.value), 'Google Play', null) + kpi('AdMob Android', 'Verified', 'last seen ' + L.admob.android_verification.as_of, null)
+    + kpi('Ad spend', '$' + L.ads.spend_usd.value, `of $${L.ads.budget_cap_usd.value} cap · ${L.ads.campaign_state.value}`, null)
+    + kpi('Play clicks from djchezerecta.com', o && o.status === 'CURRENT' ? fmt(o.clicks_28d) : '—', o?.status === 'CURRENT' ? 'GA4, 28 days (counting since 2026-12-11)' : 'awaiting data', o?.status === 'CURRENT' ? o.clicks_28d : null) + `</div>`;
+  h += lbCard('Google Play', L.play, L.blockers?.play) + lbCard('AdMob', L.admob, L.blockers?.admob) + lbCard('Paid acquisition', L.ads, L.blockers?.ads);
+  h += card('Web funnel', W ? `${W.range.start} → ${W.range.end}` : '', (o?.by_utm_source?.length ? hbars(o.by_utm_source, 'source', 'clicks') : na('No Play clicks recorded yet', 'GA4 outbound clicks from djchezerecta.com; the link went live 2026-12-11.'))
+    + (g?.status === 'CURRENT' ? table(['Page', 'Clicks', 'Impr.'], g.pages.map(r => `<tr><td>${esc(r.page)}</td><td class="n">${fmt(r.clicks)}</td><td class="n">${fmt(r.impressions)}</td></tr>`), 1) : `<p class="muted">Search Console for datavisualsolutions.com: awaiting access. ${esc(g?.blocker || g?.error || '')}</p>`));
+  return h;
+}
 async function show(slug) {
   const c = channels.find(x => x.slug === slug); if (!c) return;
   if (location.hash.slice(1) !== slug) history.replaceState(null, '', '#' + slug);
   document.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-selected', b.dataset.slug === slug));
+  if (c.app) { $('view').innerHTML = await laLibretaSection(); countUp(); $('src').textContent = 'Sources: data/la-libreta/latest.json (console readings, badged) · GA4 / Search Console (web.json).'; return; }
   if (c.web_only) {
     $('meta').textContent = c.name.replace(/ \(web only\)/, '') + ' · website analytics';
     $('view').innerHTML = await webSection(slug); countUp(); $('src').textContent = 'Sources: GA4 Data API · Search Console API (data/' + slug + '/web.json).'; return;
