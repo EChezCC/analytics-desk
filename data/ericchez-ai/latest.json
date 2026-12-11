@@ -1,6 +1,6 @@
 {
-  "day": "2026-12-10",
-  "generated_at": "2026-12-10T05:52:33-05:00",
+  "day": "2026-12-11",
+  "generated_at": "2026-12-11T06:02:19-05:00",
   "lane": "ericchez-ai",
   "channel": "@ericchez",
   "channel_name_seen": "Eric Chez — AI Workflows",
@@ -8,7 +8,7 @@
   "identity": {
     "check": "PASS",
     "method": "Data API channels.list(mine=true) id == UCapWr118A30WV240rJzaELw",
-    "at": "2026-12-10T05:52:33-05:00"
+    "at": "2026-12-11T06:02:19-05:00"
   },
   "kpis": {
     "subs": 54,
@@ -16,27 +16,27 @@
     "subs_status": "CURRENT",
     "subs_note": "Studio exact count.",
     "subs_last_known": 54,
-    "subs_last_known_as_of": "2026-12-10",
+    "subs_last_known_as_of": "2026-12-11",
     "earn": 0,
     "earn_status": "CURRENT",
     "earn_last_known": null,
     "earn_last_known_as_of": null,
     "earn_target": 3000,
-    "earn_as_of": "2026-12-05",
-    "an7": 0.27,
-    "views7": 65,
-    "an28": 7.42,
-    "views28": 1491,
-    "an7_range": "2026-12-01..2026-12-07",
-    "an28_range": "2026-11-10..2026-12-07",
+    "earn_as_of": "2026-12-06",
+    "an7": 0.62,
+    "views7": 76,
+    "an28": 7.78,
+    "views28": 1510,
+    "an7_range": "2026-12-02..2026-12-08",
+    "an28_range": "2026-11-11..2026-12-08",
     "analytics_status": "CURRENT",
-    "analytics_note": "YouTube Analytics API, data through 2026-12-07 (API lags ~3 days; all-visibility, not cross-checked with Studio).",
-    "day_views": 42,
-    "day_watch_hours": 0.22,
-    "day_date": "2026-12-07",
-    "channel_views": 21254,
-    "video_count": 6,
-    "public_video_count": 3,
+    "analytics_note": "YouTube Analytics API, data through 2026-12-08 (API lags ~3 days; all-visibility, not cross-checked with Studio).",
+    "day_views": 20,
+    "day_watch_hours": 0.35,
+    "day_date": "2026-12-08",
+    "channel_views": 21297,
+    "video_count": 8,
+    "public_video_count": 5,
     "spend_mtd_usd": 11.0,
     "spend_cap_usd": 50,
     "spend_flag_usd": 42
@@ -51,7 +51,7 @@
     "subs_api_rounded": {
       "value": 54,
       "status": "CURRENT",
-      "source": "Data API channels.list 2026-12-10T05:52-05:00",
+      "source": "Data API channels.list 2026-12-11T06:02-05:00",
       "note": "Rounded; never used as the exact count."
     },
     "watch_hours_target": {
@@ -63,14 +63,14 @@
       "value": 0,
       "status": "CURRENT",
       "source": "Studio eyes-on (daily routine)",
-      "as_of": "2026-12-05",
+      "as_of": "2026-12-06",
       "note": "Studio Earn qualified public watch hours."
     },
     "analytics_365d": {
       "value": {
-        "views": 3130,
-        "watch_hours": 14.3,
-        "range": "2025-12-08..2026-12-07"
+        "views": 3147,
+        "watch_hours": 14.65,
+        "range": "2025-12-09..2026-12-08"
       },
       "status": "UNVERIFIED",
       "source": "YouTube Analytics API (all-visibility watch time, NOT the Earn figure)",
@@ -87,7 +87,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-10T05:52-05:00"
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
       },
       "public_at": {
         "value": "2026-12-07T11:00-05:00",
@@ -95,9 +95,9 @@
         "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
       },
       "views": {
-        "value": 21,
+        "value": 24,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-10T05:52-05:00"
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
       },
       "likes": {
         "value": 1,
@@ -106,39 +106,39 @@
       },
       "ctr_48h_due": "2026-12-09T11:00-05:00",
       "ctr_48h_pct": {
-        "value": 10.3,
+        "value": 13.3,
         "status": "CURRENT",
         "source": "Studio eyes-on (daily routine)",
-        "note": "impressions 39"
+        "note": "impressions 45"
       },
       "analytics_views": {
-        "value": 7,
+        "value": 11,
         "status": "CURRENT",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "2026-12-07..2026-12-07"
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-07..2026-12-08"
       },
       "watch_hours": {
-        "value": 0.183,
+        "value": 0.2,
         "status": "CURRENT",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "2026-12-07..2026-12-07"
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-07..2026-12-08"
       },
       "avd_seconds": {
-        "value": 111,
+        "value": 82,
         "status": "CURRENT",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "2026-12-07..2026-12-07"
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-07..2026-12-08"
       },
       "avd_pct": {
-        "value": 27.99,
+        "value": 20.61,
         "status": "CURRENT",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "2026-12-07..2026-12-07"
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-07..2026-12-08"
       },
       "retention_30s_pct": {
         "value": null,
         "status": "MISSING",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
         "note": "No audienceWatchRatio rows yet."
       }
     },
@@ -151,7 +151,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-10T05:52-05:00"
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
       },
       "public_at": {
         "value": "2026-12-07T12:00-05:00",
@@ -161,7 +161,7 @@
       "views": {
         "value": 34,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-10T05:52-05:00"
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
       },
       "likes": {
         "value": 0,
@@ -173,36 +173,36 @@
         "value": 1.3,
         "status": "CURRENT",
         "source": "Studio eyes-on (daily routine)",
-        "note": "impressions 75"
+        "note": "impressions 78"
       },
       "analytics_views": {
         "value": 33,
         "status": "CURRENT",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "2026-12-07..2026-12-07"
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-07..2026-12-08"
       },
       "watch_hours": {
         "value": 0.017,
         "status": "CURRENT",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "2026-12-07..2026-12-07"
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-07..2026-12-08"
       },
       "avd_seconds": {
         "value": 7,
         "status": "CURRENT",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "2026-12-07..2026-12-07"
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-07..2026-12-08"
       },
       "avd_pct": {
         "value": 21.78,
         "status": "CURRENT",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "2026-12-07..2026-12-07"
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-07..2026-12-08"
       },
       "retention_30s_pct": {
         "value": null,
         "status": "MISSING",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
         "note": "No audienceWatchRatio rows yet."
       }
     },
@@ -215,7 +215,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-10T05:52-05:00"
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
       },
       "public_at": {
         "value": "2026-12-08T11:00-05:00",
@@ -225,7 +225,7 @@
       "views": {
         "value": 9,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-10T05:52-05:00"
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
       },
       "likes": {
         "value": 0,
@@ -234,34 +234,40 @@
       },
       "ctr_48h_due": "2026-12-10T11:00-05:00",
       "ctr_48h_pct": {
-        "value": 0.0,
+        "value": 0,
         "status": "CURRENT",
         "source": "Studio eyes-on (daily routine)",
-        "note": "impressions 112"
+        "note": "impressions 137"
+      },
+      "analytics_views": {
+        "value": 6,
+        "status": "CURRENT",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-08..2026-12-08"
       },
       "watch_hours": {
-        "value": null,
-        "status": "MISSING",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "No Analytics rows yet (published 2026-12-08; API channel data ends 2026-12-07)."
-      },
-      "avd_pct": {
-        "value": null,
-        "status": "MISSING",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "No Analytics rows yet (published 2026-12-08; API channel data ends 2026-12-07)."
+        "value": 0.017,
+        "status": "CURRENT",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-08..2026-12-08"
       },
       "avd_seconds": {
-        "value": null,
-        "status": "MISSING",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "No Analytics rows yet (published 2026-12-08; API channel data ends 2026-12-07)."
+        "value": 38,
+        "status": "CURRENT",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-08..2026-12-08"
+      },
+      "avd_pct": {
+        "value": 104.78,
+        "status": "CURRENT",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "2026-12-08..2026-12-08"
       },
       "retention_30s_pct": {
         "value": null,
         "status": "MISSING",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-07)",
-        "note": "No Analytics rows yet (published 2026-12-08; API channel data ends 2026-12-07)."
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "No audienceWatchRatio rows yet."
       }
     },
     {
@@ -271,11 +277,56 @@
       "title": "Antigravity vs Grok Bot: Speed and Automation on 3 Logged Repo Tasks",
       "duration_s": 435,
       "privacy": {
-        "value": "private",
+        "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-10T05:52-05:00"
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
       },
-      "note": "Private, tracked once Public"
+      "public_at": {
+        "value": "2026-12-10T11:00-05:00",
+        "status": "CURRENT",
+        "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
+      },
+      "views": {
+        "value": 23,
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
+      },
+      "likes": {
+        "value": 0,
+        "status": "CURRENT",
+        "source": "Data API videos.list"
+      },
+      "ctr_48h_due": "2026-12-12T11:00-05:00",
+      "ctr_48h_pct": {
+        "value": 1.8,
+        "status": "CURRENT",
+        "source": "Studio eyes-on (daily routine)",
+        "note": "impressions 168"
+      },
+      "watch_hours": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "No Analytics rows yet (published 2026-12-10; API channel data ends 2026-12-08)."
+      },
+      "avd_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "No Analytics rows yet (published 2026-12-10; API channel data ends 2026-12-08)."
+      },
+      "avd_seconds": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "No Analytics rows yet (published 2026-12-10; API channel data ends 2026-12-08)."
+      },
+      "retention_30s_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "No Analytics rows yet (published 2026-12-10; API channel data ends 2026-12-08)."
+      }
     },
     {
       "id": "cpQQCQ_kXgc",
@@ -284,11 +335,56 @@
       "title": "Cursor Is Now Grok Build. Antigravity vs a Grok Bot Script, Timed.",
       "duration_s": 48,
       "privacy": {
-        "value": "private",
+        "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-10T05:52-05:00"
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
       },
-      "note": "Private, tracked once Public"
+      "public_at": {
+        "value": "2026-12-10T12:00-05:00",
+        "status": "CURRENT",
+        "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
+      },
+      "views": {
+        "value": 28,
+        "status": "CURRENT",
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
+      },
+      "likes": {
+        "value": 0,
+        "status": "CURRENT",
+        "source": "Data API videos.list"
+      },
+      "ctr_48h_due": "2026-12-12T12:00-05:00",
+      "ctr_48h_pct": {
+        "value": 2.4,
+        "status": "CURRENT",
+        "source": "Studio eyes-on (daily routine)",
+        "note": "impressions 85"
+      },
+      "watch_hours": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "No Analytics rows yet (published 2026-12-10; API channel data ends 2026-12-08)."
+      },
+      "avd_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "No Analytics rows yet (published 2026-12-10; API channel data ends 2026-12-08)."
+      },
+      "avd_seconds": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "No Analytics rows yet (published 2026-12-10; API channel data ends 2026-12-08)."
+      },
+      "retention_30s_pct": {
+        "value": null,
+        "status": "MISSING",
+        "source": "YouTube Analytics API (video==ID; data through 2026-12-08)",
+        "note": "No Analytics rows yet (published 2026-12-10; API channel data ends 2026-12-08)."
+      }
     },
     {
       "id": "5BiAg3nPdY8",
@@ -299,7 +395,7 @@
       "privacy": {
         "value": "private",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-10T05:52-05:00"
+        "source": "Data API videos.list 2026-12-11T06:02-05:00"
       },
       "note": "Private, tracked once Public"
     }
@@ -312,7 +408,7 @@
       "action": "Title/Thumb Option B swap (YCM) + GD audit",
       "state": "TRIGGERED",
       "label_status": "CURRENT",
-      "note": "2 of 3 measured videos under 5.0%."
+      "note": "4 of 5 measured videos under 5.0%."
     },
     {
       "key": "retention_30s",
@@ -321,7 +417,7 @@
       "action": "< 12s cold open (Gemini)",
       "state": "NOT EVALUABLE",
       "label_status": "MISSING",
-      "note": "Needs 3 consecutive measured videos; 0 measured, 3 Public videos without Analytics rows yet."
+      "note": "Needs 3 consecutive measured videos; 0 measured, 5 Public videos without Analytics rows yet."
     },
     {
       "key": "watch_hours",
@@ -330,7 +426,7 @@
       "action": "15-20 min search-pillar pivot (Gemini)",
       "state": "NOT YET DUE",
       "label_status": "LAST-KNOWN",
-      "note": "Due 2027-01-10. Last-known valid public watch hours 0 (Studio Earn, as of 2026-12-05)."
+      "note": "Due 2027-01-10. Last-known valid public watch hours 0 (Studio Earn, as of 2026-12-06)."
     }
   ],
   "revenue": {
@@ -343,27 +439,27 @@
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-09"
+      "as_of": "2026-12-10"
     },
     "adsense_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "note": "Analytics token has no yt-analytics-monetary scope; estimatedRevenue returns 401. Channel is pre-YPP."
     },
     "affiliates_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "note": "Affiliate payout dashboards (Awin, Railway, ElevenLabs) are Eric-owned and not readable here."
     },
     "packs_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "note": "Gumroad workflow-pack-ep01 is an unpublished draft (not for sale) per Projects/ericchez-ai/monetization-links.md."
     }
   },
@@ -376,16 +472,16 @@
       "value": 11.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard",
-      "as_of": "2026-12-09",
-      "note": "ElevenLabs Creator logged 2026-12-09; no separate spend ledger exists for @ericchez in the vault (Projects/ledger-and-ruin/spend-tracker.md covers L&R only)."
+      "as_of": "2026-12-10",
+      "note": "ElevenLabs Creator logged 2026-12-10; no separate spend ledger exists for @ericchez in the vault (Projects/ledger-and-ruin/spend-tracker.md covers L&R only)."
     },
     "state": "OK, under $42 flag"
   },
   "studio_known": {
     "subs": 54,
     "earn": 0,
-    "as_of": "2026-12-10",
-    "earn_as_of": "2026-12-05",
+    "as_of": "2026-12-11",
+    "earn_as_of": "2026-12-06",
     "src": "Studio eyes-on (daily routine)",
     "tgt_h": 3000,
     "tgt_s": 500
@@ -395,7 +491,7 @@
     {
       "id": "JuR220Ap__k",
       "title": "How to Connect Gemini + Grok Bot Into One Automated AI Team (Git Handoff Setup)",
-      "views": 21
+      "views": 24
     },
     {
       "id": "386-QgZBaUo",
@@ -406,6 +502,16 @@
       "id": "ZZjy0XiZJfU",
       "title": "How replies get back to Antigravity without sharing logins",
       "views": 9
+    },
+    {
+      "id": "Ns-2rJ8NAaM",
+      "title": "Antigravity vs Grok Bot: Speed and Automation on 3 Logged Repo Tasks",
+      "views": 23
+    },
+    {
+      "id": "cpQQCQ_kXgc",
+      "title": "Cursor Is Now Grok Build. Antigravity vs a Grok Bot Script, Timed.",
+      "views": 28
     }
   ],
   "recs": [],
