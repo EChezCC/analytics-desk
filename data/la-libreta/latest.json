@@ -178,6 +178,6 @@
  "blockers": {
   "play": "Play Console > Users and permissions: invite seo-reader@voltaic-flag-511502-i7.iam.gserviceaccount.com with 'View app information and download bulk reports (read-only)' (no financial data), and enable the Google Play Developer Reporting API in GCP project 520764993277.",
   "admob": "The AdMob API has no service-account access. Eric authorizes one OAuth consent (admob.readonly) once, or schedules AdMob email reports to a mailbox the desk can read.",
-  "ads": "Launch of the $50 App Campaign is Eric's. Reporting also needs a Google Ads developer token plus read access to the Ads account."
+  "ads": "The $50 App Campaign was published Dec 11, 2026. The only open item is ad spend reporting, which needs a Google Ads developer token plus read access to the Ads account."
  }
 }
