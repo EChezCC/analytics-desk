@@ -1,0 +1,22 @@
+{
+ "range": {
+  "start": "2026-11-13",
+  "end": "2026-12-10"
+ },
+ "djchezerecta_outbound": {
+  "status": "CURRENT",
+  "property": "558598980",
+  "clicks_28d": 0,
+  "daily": [],
+  "by_utm_source": [],
+  "note": "GA4 outbound-click events on djchezerecta.com whose link goes to the La Libreta Play listing. Counts started 2026-12-11 when the callout went live."
+ },
+ "gsc": {
+  "status": "PENDING",
+  "blocker": "Add seo-reader@voltaic-flag-511502-i7.iam.gserviceaccount.com to the Search Console property sc-domain:datavisualsolutions.com (Restricted is enough)."
+ },
+ "ga4_datavisualsolutions": {
+  "status": "PENDING",
+  "blocker": "datavisualsolutions.com has no GA4 tag or property. Search Console covers its search traffic."
+ }
+}

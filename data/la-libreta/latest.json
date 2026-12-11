@@ -1,0 +1,159 @@
+{
+ "updated": "2026-12-11",
+ "app": {
+  "package": "com.datavisualsolutions.lalibreta",
+  "admob_app_id": "ca-app-pub-2060205614836612~4676027310",
+  "publisher": "pub-2060205614836612"
+ },
+ "badges": "CURRENT = read from the source today; LAST-KNOWN = seen in the console on as_of, no daily feed; UNVERIFIED = read failed; PENDING = awaiting access",
+ "play": {
+  "android_live_version": {
+   "value": "1.1.1",
+   "status": "CURRENT",
+   "as_of": "2026-12-11",
+   "note": "Live on Google Play per the public listing"
+  },
+  "store_listing_review": {
+   "value": "6 changes in review",
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "EN and ES descriptions and camera scanner screenshots sent to Google 2026-12-11"
+  },
+  "ios": {
+   "value": "TestFlight only",
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "App Store release pending review"
+  },
+  "installs_1d": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "installs_7d": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "installs_28d": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "listing_visitors_to_installs_pct": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "crashes_anrs": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "rating_and_reviews": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "remove_ads_iap_units_revenue": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "Needs Play financial data access, optional. Product com.datavisualsolutions.lalibreta.removeads, $2.99."
+  }
+ },
+ "admob": {
+  "android_verification": {
+   "value": "Verified, no limited-ad-serving warning",
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "Read in AdMob 2026-12-11; next step in AdMob is a Google-certified consent tool"
+  },
+  "ios_verification": {
+   "value": "Not started",
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "iOS app not released yet"
+  },
+  "impressions": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "match_rate": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "ecpm": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "estimated_earnings": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  }
+ },
+ "ads": {
+  "campaign_state": {
+   "value": "Pre-launch",
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "$50 Google App Campaign not launched; launch is Eric's"
+  },
+  "budget_cap_usd": {
+   "value": 50,
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "Hard cap from the campaign brief"
+  },
+  "spend_usd": {
+   "value": 0,
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "No campaign running, so nothing spent"
+  },
+  "impressions": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "clicks": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "verified_installs": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  },
+  "blended_cpi_usd": {
+   "value": null,
+   "status": "PENDING",
+   "as_of": null,
+   "note": "see blocker below"
+  }
+ },
+ "web": "data/la-libreta/web.json",
+ "blockers": {
+  "play": "Play Console > Users and permissions: invite seo-reader@voltaic-flag-511502-i7.iam.gserviceaccount.com with 'View app information and download bulk reports (read-only)' (no financial data), and enable the Google Play Developer Reporting API in GCP project 520764993277.",
+  "admob": "The AdMob API has no service-account access. Eric authorizes one OAuth consent (admob.readonly) once, or schedules AdMob email reports to a mailbox the desk can read.",
+  "ads": "Launch of the $50 App Campaign is Eric's. Reporting also needs a Google Ads developer token plus read access to the Ads account."
+ }
+}
