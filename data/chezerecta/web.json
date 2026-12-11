@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-12",
-  "end": "2026-12-09"
+  "start": "2026-11-13",
+  "end": "2026-12-10"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 90,
+  "users": 89,
   "sessions": 115,
   "pageviews": 152,
   "daily": [
-   {
-    "day": "2026-11-12",
-    "users": 2,
-    "sessions": 2,
-    "pageviews": 2
-   },
    {
     "day": "2026-11-13",
     "users": 3,
@@ -177,13 +171,19 @@
     "users": 2,
     "sessions": 4,
     "pageviews": 5
+   },
+   {
+    "day": "2026-12-10",
+    "users": 2,
+    "sessions": 2,
+    "pageviews": 2
    }
   ],
   "top_pages": [
    {
     "page": "/",
     "views": 40,
-    "users": 36
+    "users": 35
    },
    {
     "page": "/es/",
@@ -242,25 +242,25 @@
    },
    {
     "channel": "Organic Search",
-    "sessions": 24
+    "sessions": 25
    },
    {
     "channel": "Organic Social",
-    "sessions": 10
+    "sessions": 9
    }
   ]
  },
  "ga4_raw": {
-  "users": 91,
-  "sessions": 116,
-  "pageviews": 153
+  "users": 89,
+  "sessions": 115,
+  "pageviews": 152
  },
  "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (603 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 7,
-  "impressions": 362,
+  "clicks": 8,
+  "impressions": 403,
   "top_queries": [
    {
     "query": "bachata 2000",
@@ -277,8 +277,14 @@
    {
     "query": "bachatas de los 90 y 2000",
     "clicks": 0,
-    "impressions": 2,
-    "position": 17.5
+    "impressions": 3,
+    "position": 14.3
+   },
+   {
+    "query": "combo tezeta",
+    "clicks": 0,
+    "impressions": 3,
+    "position": 61.7
    },
    {
     "query": "cumbia mix 2026",
@@ -289,8 +295,8 @@
    {
     "query": "lyrics mix merengue cl\u00e1sico bailable | \u00e9xitos de siempre | djbravo bachata music",
     "clicks": 0,
-    "impressions": 3,
-    "position": 18.7
+    "impressions": 4,
+    "position": 19
    },
    {
     "query": "lyrics mix merengue de oro eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1\u00f3n y m\u00e1s# reggaeton retro flow",
@@ -313,14 +319,8 @@
    {
     "query": "lyrics olga ta\u00f1on, juan luis guerra, elvis crespo mix merengue",
     "clicks": 0,
-    "impressions": 6,
-    "position": 14.7
-   },
-   {
-    "query": "merengue de los 2000",
-    "clicks": 0,
-    "impressions": 2,
-    "position": 9.5
+    "impressions": 5,
+    "position": 15.8
    }
   ]
  }

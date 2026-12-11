@@ -1,22 +1,16 @@
 {
  "domain": "morntidemusic.com",
  "range": {
-  "start": "2026-11-12",
-  "end": "2026-12-09"
+  "start": "2026-11-13",
+  "end": "2026-12-10"
  },
  "ga4_note": "Admin API lookup unavailable (Admin API 403); using seo-api configured ID 558780885 (name not verified)",
  "ga4_property": "558780885",
  "ga4": {
-  "users": 5,
-  "sessions": 7,
-  "pageviews": 6,
+  "users": 3,
+  "sessions": 5,
+  "pageviews": 4,
   "daily": [
-   {
-    "day": "2026-11-12",
-    "users": 2,
-    "sessions": 2,
-    "pageviews": 2
-   },
    {
     "day": "2026-11-30",
     "users": 1,
@@ -39,8 +33,8 @@
   "top_pages": [
    {
     "page": "/",
-    "views": 6,
-    "users": 5
+    "views": 4,
+    "users": 3
    }
   ],
   "sources": [
@@ -50,27 +44,27 @@
    },
    {
     "channel": "Direct",
-    "sessions": 3
+    "sessions": 1
    }
   ]
  },
  "ga4_raw": {
-  "users": 5,
-  "sessions": 7,
-  "pageviews": 6
+  "users": 3,
+  "sessions": 5,
+  "pageviews": 4
  },
  "ga4_filter": "hostName in morntidemusic.com (+www), pagePath in sitemap allowlist (107 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "https://morntidemusic.com/",
   "clicks": 0,
-  "impressions": 66,
+  "impressions": 69,
   "top_queries": [
    {
     "query": "brain focus",
     "clicks": 0,
-    "impressions": 10,
-    "position": 71.5
+    "impressions": 12,
+    "position": 71
    },
    {
     "query": "morning tide",
@@ -87,7 +81,7 @@
    {
     "query": "morntide",
     "clicks": 0,
-    "impressions": 9,
+    "impressions": 10,
     "position": 2
    }
   ]

@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-12",
-  "end": "2026-12-09"
+  "start": "2026-11-13",
+  "end": "2026-12-10"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 1530,
-  "sessions": 1537,
-  "pageviews": 1577,
+  "users": 1542,
+  "sessions": 1545,
+  "pageviews": 1589,
   "daily": [
-   {
-    "day": "2026-11-12",
-    "users": 14,
-    "sessions": 16,
-    "pageviews": 15
-   },
    {
     "day": "2026-11-13",
     "users": 135,
@@ -177,12 +171,18 @@
     "users": 42,
     "sessions": 42,
     "pageviews": 46
+   },
+   {
+    "day": "2026-12-10",
+    "users": 26,
+    "sessions": 26,
+    "pageviews": 27
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 32,
+    "views": 31,
     "users": 30
    },
    {
@@ -191,17 +191,17 @@
     "users": 13
    },
    {
-    "page": "/map/",
+    "page": "/tides/",
     "views": 8,
-    "users": 7
+    "users": 8
+   },
+   {
+    "page": "/map/",
+    "views": 7,
+    "users": 6
    },
    {
     "page": "/species/tarpon",
-    "views": 7,
-    "users": 7
-   },
-   {
-    "page": "/tides/",
     "views": 7,
     "users": 7
    },
@@ -234,15 +234,15 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 1451
+    "sessions": 1463
    },
    {
     "channel": "Organic Search",
-    "sessions": 79
+    "sessions": 77
    },
    {
     "channel": "AI Assistant",
-    "sessions": 4
+    "sessions": 3
    },
    {
     "channel": "Organic Social",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 1614,
-  "sessions": 1623,
-  "pageviews": 1669
+  "users": 1625,
+  "sessions": 1630,
+  "pageviews": 1680
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
-  "clicks": 0,
-  "impressions": 135,
+  "clicks": 1,
+  "impressions": 147,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
