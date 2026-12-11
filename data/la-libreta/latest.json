@@ -108,10 +108,10 @@
  },
  "ads": {
   "campaign_state": {
-   "value": "Pre-launch",
+   "value": "Launching",
    "status": "LAST-KNOWN",
    "as_of": "2026-12-11",
-   "note": "$50 Google App Campaign not launched; launch is Eric's"
+   "note": "$50 Google App Campaign being created as of 2026-12-11 9:54 AM ET; results pending. Launch is Eric's."
   },
   "budget_cap_usd": {
    "value": 50,
@@ -123,7 +123,7 @@
    "value": 0,
    "status": "LAST-KNOWN",
    "as_of": "2026-12-11",
-   "note": "No campaign running, so nothing spent"
+   "note": "No spend reported yet"
   },
   "impressions": {
    "value": null,
