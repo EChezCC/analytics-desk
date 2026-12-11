@@ -108,10 +108,10 @@
  },
  "ads": {
   "campaign_state": {
-   "value": "Launching",
+   "value": "Live — Eligible (Learning)",
    "status": "LAST-KNOWN",
    "as_of": "2026-12-11",
-   "note": "$50 Google App Campaign being created as of 2026-12-11 9:54 AM ET; results pending. Launch is Eric's."
+   "note": "Eric published the campaign about 10:20 AM ET on 2026-12-11. Read back from Google Ads at about 10:35 AM ET."
   },
   "budget_cap_usd": {
    "value": 50,
@@ -148,6 +148,30 @@
    "status": "PENDING",
    "as_of": null,
    "note": "see blocker below"
+  },
+  "campaign": {
+   "value": "La Libreta — Android Launch $50 (Dec 2026)",
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "Google Ads account 218-209-2756. Live campaign ID 24628595671; staged draft ID 281499598943502."
+  },
+  "daily_budget": {
+   "value": "$6/day",
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "Hard cap $50 for the run"
+  },
+  "flight_dates": {
+   "value": "Dec 11–18, 2026",
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "Start Dec 11, end Dec 18 (account time zone Pacific)"
+  },
+  "ad_groups": {
+   "value": "Ad group 1 (Spanish); EN — US Bilingual",
+   "status": "LAST-KNOWN",
+   "as_of": "2026-12-11",
+   "note": "At about 10:35 AM ET: EN — US Bilingual Eligible, ad strength Average; Ad group 1 (Spanish) Pending, under review after the EN ad group was added. Warning: add at least 1 landscape video (both promo videos are vertical)."
   }
  },
  "web": "data/la-libreta/web.json",
