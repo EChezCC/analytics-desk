@@ -32,11 +32,12 @@ ensure_seo_venv() {
 if [ -n "${GOOGLE_APPLICATION_CREDENTIALS:-}" ]; then
   ensure_seo_venv
   "${VENV}/bin/python" tools/web_update.py
+  "${VENV}/bin/python" tools/la_libreta_web.py || echo "la_libreta_web failed; continuing"
 else
   echo "web_update skipped: GOOGLE_APPLICATION_CREDENTIALS not set"
 fi
 
-OWN=(data/chezerecta/tracking.json data/morntide/tracking.json data/morntide/pace.json data/chezerecta/web.json data/morntide/web.json data/flbh/web.json)
+OWN=(data/chezerecta/tracking.json data/morntide/tracking.json data/morntide/pace.json data/chezerecta/web.json data/morntide/web.json data/flbh/web.json data/la-libreta/web.json)
 git add -- "${OWN[@]}"
 if git diff --cached --quiet -- "${OWN[@]}"; then echo "no changes"; exit 0; fi
 git commit -m 'data: daily tracking/pace/web update' -- "${OWN[@]}"
