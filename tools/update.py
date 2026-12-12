@@ -29,6 +29,8 @@ row = lambda e: {"id": e['id'], "title": e.get('title'), "views": e.get('view_co
                  "duration": e.get('duration'), "live": e.get('live_status')}
 for c in json.load(open('channels.json')):
     if c.get('web_only') or (a.only and c['slug'] != a.only): continue
+    if not c.get('channel_id'):  # non-YouTube lanes (e.g. la-libreta app/web) have no channel_id
+        print(c['slug'], 'skipped: no channel_id (not a YouTube channel)'); continue
     path = f"data/{c['slug']}"
     L = json.load(open(f'{path}/latest.json')); k = L.get('kpis', {})
     V, S = tab(c['channel_id'], 'videos'), tab(c['channel_id'], 'streams')
