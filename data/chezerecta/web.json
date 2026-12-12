@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-13",
-  "end": "2026-12-10"
+  "start": "2026-11-14",
+  "end": "2026-12-11"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 89,
-  "sessions": 115,
-  "pageviews": 152,
+  "users": 99,
+  "sessions": 128,
+  "pageviews": 171,
   "daily": [
-   {
-    "day": "2026-11-13",
-    "users": 3,
-    "sessions": 3,
-    "pageviews": 3
-   },
    {
     "day": "2026-11-14",
     "users": 2,
@@ -177,23 +171,29 @@
     "users": 2,
     "sessions": 2,
     "pageviews": 2
+   },
+   {
+    "day": "2026-12-11",
+    "users": 15,
+    "sessions": 16,
+    "pageviews": 22
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 40,
-    "users": 35
+    "views": 49,
+    "users": 41
    },
    {
     "page": "/es/",
-    "views": 40,
-    "users": 30
+    "views": 46,
+    "users": 33
    },
    {
     "page": "/es/player/",
-    "views": 8,
-    "users": 5
+    "views": 10,
+    "users": 6
    },
    {
     "page": "/es/releases/cumbia-originals-mix-2026/",
@@ -234,15 +234,15 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 51
+    "sessions": 61
    },
    {
     "channel": "Organic Video",
-    "sessions": 30
+    "sessions": 32
    },
    {
     "channel": "Organic Search",
-    "sessions": 25
+    "sessions": 26
    },
    {
     "channel": "Organic Social",
@@ -251,16 +251,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 89,
-  "sessions": 115,
-  "pageviews": 152
+  "users": 103,
+  "sessions": 132,
+  "pageviews": 175
  },
- "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (603 paths)",
+ "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (607 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 8,
-  "impressions": 403,
+  "clicks": 9,
+  "impressions": 411,
   "top_queries": [
    {
     "query": "bachata 2000",
@@ -305,22 +305,22 @@
     "position": 16
    },
    {
-    "query": "lyrics mix merengues (eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1on) dj doo dj doo per\u00fa",
-    "clicks": 0,
-    "impressions": 2,
-    "position": 11
-   },
-   {
-    "query": "lyrics mix merengues (eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1on) dj doo mix merengues (eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1on) dj doo",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 7
-   },
-   {
     "query": "lyrics olga ta\u00f1on, juan luis guerra, elvis crespo mix merengue",
     "clicks": 0,
     "impressions": 5,
     "position": 15.8
+   },
+   {
+    "query": "lyrics rubby p\u00e9rez mix 2025 | best of rubby p\u00e9rez in loving memory dj elijah",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 16
+   },
+   {
+    "query": "merengue 2026",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 7
    }
   ]
  }

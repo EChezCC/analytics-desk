@@ -1,21 +1,21 @@
 {
- "fetched": "2026-12-11T06:00-05:00",
- "subs_public": null,
- "studio_day": "2026-12-11",
+ "fetched": "2026-12-12T05:52-05:00",
+ "subs_public": 502,
+ "studio_day": "2026-12-12",
  "subs_studio": 502,
- "earn": 974,
+ "earn": 980,
  "uploads": [
   {
    "id": "o4vARY2ObyQ",
    "title": "Two Hours of Calm Focus — Warm Felt Piano & Coastal Pads (No Vocals) | Morntide",
-   "views": 17,
+   "views": 18,
    "duration": 7291,
    "live": null
   },
   {
    "id": "-tKelIWHYwM",
    "title": "Deep Work Sprint Vol. 4 — 2 Hours of Warm Rhodes & Muted Guitar (No Vocals) | Morntide",
-   "views": 14,
+   "views": 17,
    "duration": 7318,
    "live": null
   },
@@ -64,7 +64,7 @@
   {
    "id": "Zite4mNEgIc",
    "title": "Deep Focus Instrumental Music — 1 Hour Coastal Morning Flow for Work & Study | Morntide",
-   "views": 42,
+   "views": 43,
    "duration": 3624,
    "live": null
   },
@@ -494,7 +494,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-11)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-12)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

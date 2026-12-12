@@ -1,14 +1,24 @@
 {
  "range": {
-  "start": "2026-11-13",
-  "end": "2026-12-10"
+  "start": "2026-11-14",
+  "end": "2026-12-11"
  },
  "djchezerecta_outbound": {
   "status": "CURRENT",
   "property": "558598980",
-  "clicks_28d": 0,
-  "daily": [],
-  "by_utm_source": [],
+  "clicks_28d": 1,
+  "daily": [
+   {
+    "day": "2026-12-11",
+    "clicks": 1
+   }
+  ],
+  "by_utm_source": [
+   {
+    "source": "(none)",
+    "clicks": 1
+   }
+  ],
   "note": "GA4 outbound-click events on djchezerecta.com whose link goes to the La Libreta Play listing. Counts started 2026-12-11 when the callout went live."
  },
  "gsc": {

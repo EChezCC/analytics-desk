@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-13",
-  "end": "2026-12-10"
+  "start": "2026-11-14",
+  "end": "2026-12-11"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 1542,
-  "sessions": 1545,
-  "pageviews": 1589,
+  "users": 1427,
+  "sessions": 1431,
+  "pageviews": 1473,
   "daily": [
-   {
-    "day": "2026-11-13",
-    "users": 135,
-    "sessions": 135,
-    "pageviews": 136
-   },
    {
     "day": "2026-11-14",
     "users": 466,
@@ -177,13 +171,19 @@
     "users": 26,
     "sessions": 26,
     "pageviews": 27
+   },
+   {
+    "day": "2026-12-11",
+    "users": 20,
+    "sessions": 20,
+    "pageviews": 20
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 31,
-    "users": 30
+    "views": 32,
+    "users": 31
    },
    {
     "page": "/radar/",
@@ -194,6 +194,11 @@
     "page": "/tides/",
     "views": 8,
     "users": 8
+   },
+   {
+    "page": "/guides/florida-channel-markers-icw",
+    "views": 7,
+    "users": 7
    },
    {
     "page": "/map/",
@@ -211,11 +216,6 @@
     "users": 2
    },
    {
-    "page": "/guides/florida-channel-markers-icw",
-    "views": 5,
-    "users": 5
-   },
-   {
     "page": "/plan/",
     "views": 5,
     "users": 5
@@ -226,45 +226,45 @@
     "users": 5
    },
    {
-    "page": "/ramps/broward/coxs-landing-15th-street-boat-ramp",
-    "views": 5,
-    "users": 5
+    "page": "/destinations/",
+    "views": 4,
+    "users": 4
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 1463
+    "sessions": 1350
    },
    {
     "channel": "Organic Search",
-    "sessions": 77
+    "sessions": 76
    },
    {
     "channel": "AI Assistant",
-    "sessions": 3
-   },
-   {
-    "channel": "Organic Social",
-    "sessions": 1
+    "sessions": 2
    },
    {
     "channel": "Referral",
+    "sessions": 2
+   },
+   {
+    "channel": "Organic Social",
     "sessions": 1
    }
   ]
  },
  "ga4_raw": {
-  "users": 1625,
-  "sessions": 1630,
-  "pageviews": 1680
+  "users": 1504,
+  "sessions": 1511,
+  "pageviews": 1558
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 1,
-  "impressions": 147,
+  "impressions": 153,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
