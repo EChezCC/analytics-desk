@@ -1,14 +1,14 @@
 {
- "fetched": "2026-12-12T05:52-05:00",
+ "fetched": "2026-12-13T06:07-05:00",
  "subs_public": 502,
- "studio_day": "2026-12-12",
+ "studio_day": "2026-12-13",
  "subs_studio": 502,
- "earn": 980,
+ "earn": 983,
  "uploads": [
   {
    "id": "o4vARY2ObyQ",
    "title": "Two Hours of Calm Focus — Warm Felt Piano & Coastal Pads (No Vocals) | Morntide",
-   "views": 18,
+   "views": 19,
    "duration": 7291,
    "live": null
   },
@@ -494,7 +494,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-12)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-13)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

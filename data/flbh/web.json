@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-14",
-  "end": "2026-12-11"
+  "start": "2026-11-15",
+  "end": "2026-12-12"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 1427,
-  "sessions": 1431,
-  "pageviews": 1473,
+  "users": 969,
+  "sessions": 973,
+  "pageviews": 1015,
   "daily": [
-   {
-    "day": "2026-11-14",
-    "users": 466,
-    "sessions": 466,
-    "pageviews": 466
-   },
    {
     "day": "2026-11-15",
     "users": 164,
@@ -177,13 +171,19 @@
     "users": 20,
     "sessions": 20,
     "pageviews": 20
+   },
+   {
+    "day": "2026-12-12",
+    "users": 8,
+    "sessions": 8,
+    "pageviews": 8
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 32,
-    "users": 31
+    "views": 31,
+    "users": 30
    },
    {
     "page": "/radar/",
@@ -234,11 +234,11 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 1350
+    "sessions": 891
    },
    {
     "channel": "Organic Search",
-    "sessions": 76
+    "sessions": 77
    },
    {
     "channel": "AI Assistant",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 1504,
-  "sessions": 1511,
-  "pageviews": 1558
+  "users": 1022,
+  "sessions": 1028,
+  "pageviews": 1076
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 1,
-  "impressions": 153,
+  "impressions": 150,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",

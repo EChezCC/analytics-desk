@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-14",
-  "end": "2026-12-11"
+  "start": "2026-11-15",
+  "end": "2026-12-12"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 99,
-  "sessions": 128,
-  "pageviews": 171,
+  "users": 123,
+  "sessions": 152,
+  "pageviews": 195,
   "daily": [
-   {
-    "day": "2026-11-14",
-    "users": 2,
-    "sessions": 2,
-    "pageviews": 2
-   },
    {
     "day": "2026-11-15",
     "users": 8,
@@ -177,13 +171,19 @@
     "users": 15,
     "sessions": 16,
     "pageviews": 22
+   },
+   {
+    "day": "2026-12-12",
+    "users": 26,
+    "sessions": 26,
+    "pageviews": 26
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 49,
-    "users": 41
+    "views": 75,
+    "users": 67
    },
    {
     "page": "/es/",
@@ -206,13 +206,13 @@
     "users": 3
    },
    {
-    "page": "/es/releases/bachata-mix-2026/",
-    "views": 5,
-    "users": 4
-   },
-   {
     "page": "/es/releases/cumbia-mix-2026/",
     "views": 5,
+    "users": 3
+   },
+   {
+    "page": "/es/releases/bachata-mix-2026/",
+    "views": 4,
     "users": 3
    },
    {
@@ -234,7 +234,7 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 61
+    "sessions": 87
    },
    {
     "channel": "Organic Video",
@@ -242,7 +242,7 @@
    },
    {
     "channel": "Organic Search",
-    "sessions": 26
+    "sessions": 24
    },
    {
     "channel": "Organic Social",
@@ -251,16 +251,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 103,
-  "sessions": 132,
-  "pageviews": 175
+  "users": 128,
+  "sessions": 157,
+  "pageviews": 200
  },
  "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (607 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 9,
-  "impressions": 411,
+  "clicks": 10,
+  "impressions": 422,
   "top_queries": [
    {
     "query": "bachata 2000",
@@ -301,20 +301,20 @@
    {
     "query": "lyrics mix merengue de oro eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1\u00f3n y m\u00e1s# reggaeton retro flow",
     "clicks": 0,
-    "impressions": 3,
+    "impressions": 1,
     "position": 16
    },
    {
     "query": "lyrics olga ta\u00f1on, juan luis guerra, elvis crespo mix merengue",
     "clicks": 0,
-    "impressions": 5,
+    "impressions": 6,
     "position": 15.8
    },
    {
     "query": "lyrics rubby p\u00e9rez mix 2025 | best of rubby p\u00e9rez in loving memory dj elijah",
     "clicks": 0,
-    "impressions": 2,
-    "position": 16
+    "impressions": 3,
+    "position": 15
    },
    {
     "query": "merengue 2026",
