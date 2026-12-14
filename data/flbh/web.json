@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-15",
-  "end": "2026-12-12"
+  "start": "2026-11-16",
+  "end": "2026-12-13"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 969,
-  "sessions": 973,
-  "pageviews": 1015,
+  "users": 813,
+  "sessions": 817,
+  "pageviews": 858,
   "daily": [
-   {
-    "day": "2026-11-15",
-    "users": 164,
-    "sessions": 165,
-    "pageviews": 165
-   },
    {
     "day": "2026-11-16",
     "users": 221,
@@ -177,13 +171,19 @@
     "users": 8,
     "sessions": 8,
     "pageviews": 8
+   },
+   {
+    "day": "2026-12-13",
+    "users": 8,
+    "sessions": 8,
+    "pageviews": 8
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 31,
-    "users": 30
+    "views": 29,
+    "users": 28
    },
    {
     "page": "/radar/",
@@ -191,14 +191,9 @@
     "users": 13
    },
    {
-    "page": "/tides/",
+    "page": "/guides/florida-channel-markers-icw",
     "views": 8,
     "users": 8
-   },
-   {
-    "page": "/guides/florida-channel-markers-icw",
-    "views": 7,
-    "users": 7
    },
    {
     "page": "/map/",
@@ -211,22 +206,27 @@
     "users": 7
    },
    {
+    "page": "/tides/",
+    "views": 7,
+    "users": 7
+   },
+   {
     "page": "/ramps/franklin/",
     "views": 6,
     "users": 2
    },
    {
+    "page": "/destinations/",
+    "views": 4,
+    "users": 4
+   },
+   {
     "page": "/plan/",
-    "views": 5,
-    "users": 5
+    "views": 4,
+    "users": 4
    },
    {
     "page": "/ramps/",
-    "views": 5,
-    "users": 5
-   },
-   {
-    "page": "/destinations/",
     "views": 4,
     "users": 4
    }
@@ -234,11 +234,11 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 891
+    "sessions": 737
    },
    {
     "channel": "Organic Search",
-    "sessions": 77
+    "sessions": 75
    },
    {
     "channel": "AI Assistant",
@@ -255,9 +255,9 @@
   ]
  },
  "ga4_raw": {
-  "users": 1022,
-  "sessions": 1028,
-  "pageviews": 1076
+  "users": 854,
+  "sessions": 860,
+  "pageviews": 907
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],

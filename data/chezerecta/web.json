@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-15",
-  "end": "2026-12-12"
+  "start": "2026-11-16",
+  "end": "2026-12-13"
  },
  "ga4_property": "558598980",
  "ga4": {
   "users": 123,
-  "sessions": 152,
-  "pageviews": 195,
+  "sessions": 153,
+  "pageviews": 194,
   "daily": [
-   {
-    "day": "2026-11-15",
-    "users": 8,
-    "sessions": 9,
-    "pageviews": 12
-   },
    {
     "day": "2026-11-16",
     "users": 3,
@@ -177,18 +171,24 @@
     "users": 26,
     "sessions": 26,
     "pageviews": 26
+   },
+   {
+    "day": "2026-12-13",
+    "users": 8,
+    "sessions": 10,
+    "pageviews": 11
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 75,
-    "users": 67
+    "views": 74,
+    "users": 68
    },
    {
     "page": "/es/",
-    "views": 46,
-    "users": 33
+    "views": 47,
+    "users": 31
    },
    {
     "page": "/es/player/",
@@ -226,19 +226,19 @@
     "users": 1
    },
    {
-    "page": "/merch/",
-    "views": 4,
+    "page": "/releases/",
+    "views": 3,
     "users": 3
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 87
+    "sessions": 84
    },
    {
     "channel": "Organic Video",
-    "sessions": 32
+    "sessions": 36
    },
    {
     "channel": "Organic Search",
@@ -252,15 +252,15 @@
  },
  "ga4_raw": {
   "users": 128,
-  "sessions": 157,
-  "pageviews": 200
+  "sessions": 158,
+  "pageviews": 199
  },
- "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (607 paths)",
+ "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (611 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 10,
-  "impressions": 422,
+  "clicks": 9,
+  "impressions": 436,
   "top_queries": [
    {
     "query": "bachata 2000",
@@ -271,8 +271,8 @@
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 1,
-    "position": 34
+    "impressions": 2,
+    "position": 32
    },
    {
     "query": "bachatas de los 90 y 2000",
@@ -299,12 +299,6 @@
     "position": 19
    },
    {
-    "query": "lyrics mix merengue de oro eddy herrera, juan luis guerra, proyecto uno, elvis crespo, olga ta\u00f1\u00f3n y m\u00e1s# reggaeton retro flow",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 16
-   },
-   {
     "query": "lyrics olga ta\u00f1on, juan luis guerra, elvis crespo mix merengue",
     "clicks": 0,
     "impressions": 6,
@@ -321,6 +315,12 @@
     "clicks": 0,
     "impressions": 1,
     "position": 7
+   },
+   {
+    "query": "merengue de los 2000",
+    "clicks": 0,
+    "impressions": 2,
+    "position": 9.5
    }
   ]
  }

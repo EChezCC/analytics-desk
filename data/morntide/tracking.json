@@ -1,14 +1,21 @@
 {
- "fetched": "2026-12-13T06:07-05:00",
- "subs_public": 502,
- "studio_day": "2026-12-13",
- "subs_studio": 502,
+ "fetched": "2026-12-14T05:46-05:00",
+ "subs_public": null,
+ "studio_day": "2026-12-14",
+ "subs_studio": 503,
  "earn": 983,
  "uploads": [
   {
+   "id": "rcabBKPVGmI",
+   "title": "Sunday Reset — Warm Rhodes & Acoustic Harmonics for Deep Planning (2 Hours)",
+   "views": 2,
+   "duration": 7318,
+   "live": null
+  },
+  {
    "id": "o4vARY2ObyQ",
    "title": "Two Hours of Calm Focus — Warm Felt Piano & Coastal Pads (No Vocals) | Morntide",
-   "views": 19,
+   "views": 21,
    "duration": 7291,
    "live": null
   },
@@ -494,7 +501,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-13)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-14)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
