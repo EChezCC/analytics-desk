@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-16",
-  "end": "2026-12-13"
+  "start": "2026-11-17",
+  "end": "2026-12-14"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 813,
-  "sessions": 817,
-  "pageviews": 858,
+  "users": 604,
+  "sessions": 608,
+  "pageviews": 649,
   "daily": [
-   {
-    "day": "2026-11-16",
-    "users": 221,
-    "sessions": 220,
-    "pageviews": 221
-   },
    {
     "day": "2026-11-17",
     "users": 98,
@@ -177,13 +171,19 @@
     "users": 8,
     "sessions": 8,
     "pageviews": 8
+   },
+   {
+    "day": "2026-12-14",
+    "users": 12,
+    "sessions": 12,
+    "pageviews": 12
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 29,
-    "users": 28
+    "views": 28,
+    "users": 27
    },
    {
     "page": "/radar/",
@@ -192,8 +192,8 @@
    },
    {
     "page": "/guides/florida-channel-markers-icw",
-    "views": 8,
-    "users": 8
+    "views": 9,
+    "users": 9
    },
    {
     "page": "/map/",
@@ -206,14 +206,14 @@
     "users": 7
    },
    {
-    "page": "/tides/",
-    "views": 7,
-    "users": 7
-   },
-   {
     "page": "/ramps/franklin/",
     "views": 6,
     "users": 2
+   },
+   {
+    "page": "/tides/",
+    "views": 6,
+    "users": 6
    },
    {
     "page": "/destinations/",
@@ -222,23 +222,23 @@
    },
    {
     "page": "/plan/",
-    "views": 4,
-    "users": 4
+    "views": 3,
+    "users": 3
    },
    {
     "page": "/ramps/",
-    "views": 4,
-    "users": 4
+    "views": 3,
+    "users": 3
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 737
+    "sessions": 530
    },
    {
     "channel": "Organic Search",
-    "sessions": 75
+    "sessions": 74
    },
    {
     "channel": "AI Assistant",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 854,
-  "sessions": 860,
-  "pageviews": 907
+  "users": 630,
+  "sessions": 637,
+  "pageviews": 683
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 1,
-  "impressions": 150,
+  "impressions": 153,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",

@@ -218,12 +218,16 @@
     {
      "day": "2026-12-14",
      "value": 503
+    },
+    {
+     "day": "2026-12-15",
+     "value": 503
     }
    ],
-   "rate_per_day": 0.066,
-   "window": "2026-10-14 to 2026-12-14 (61 days)",
+   "rate_per_day": 0.065,
+   "window": "2026-10-14 to 2026-12-15 (62 days)",
    "last": 503,
-   "projected": "2047-09-14",
+   "projected": "2048-01-18",
    "status": "projected"
   },
   {
@@ -430,12 +434,16 @@
     {
      "day": "2026-12-09",
      "value": 983
+    },
+    {
+     "day": "2026-12-10",
+     "value": 991
     }
    ],
-   "rate_per_day": 0.934,
-   "window": "2026-10-09 to 2026-12-09 (61 days)",
-   "last": 983,
-   "projected": "2035-10-12",
+   "rate_per_day": 1.048,
+   "window": "2026-10-09 to 2026-12-10 (62 days)",
+   "last": 991,
+   "projected": "2034-10-19",
    "status": "projected"
   }
  ]

@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-14T05:46-05:00",
- "subs_public": null,
- "studio_day": "2026-12-14",
+ "fetched": "2026-12-15T05:43-05:00",
+ "subs_public": 503,
+ "studio_day": "2026-12-15",
  "subs_studio": 503,
- "earn": 983,
+ "earn": 991,
  "uploads": [
   {
    "id": "rcabBKPVGmI",
@@ -29,7 +29,7 @@
   {
    "id": "r9khqe4S4Ug",
    "title": "Restrained Guitar & Warm Analog Pads for Deep Writing and Long Drafts (2 Hours)",
-   "views": 33,
+   "views": 34,
    "duration": 7191,
    "live": null
   },
@@ -155,7 +155,7 @@
   {
    "id": "-CZW0rGHg5o",
    "title": "8 Hours of Ocean Waves | The Perfect Night for Deep Sleep",
-   "views": 38,
+   "views": 39,
    "duration": 29101,
    "live": null
   },
@@ -231,6 +231,14 @@
   }
  ],
  "streams": [
+  {
+   "id": "1zuwziVv4jc",
+   "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
+   "views": null,
+   "duration": null,
+   "live": "is_upcoming",
+   "tag": null
+  },
   {
    "id": "T3PdwzdwnwE",
    "title": "Can't Get Into Deep Work? Play This for Focus",
@@ -501,7 +509,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-14)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-15)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
