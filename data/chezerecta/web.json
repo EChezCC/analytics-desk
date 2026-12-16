@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-17",
-  "end": "2026-12-14"
+  "start": "2026-11-18",
+  "end": "2026-12-15"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 128,
-  "sessions": 157,
+  "users": 131,
+  "sessions": 160,
   "pageviews": 194,
   "daily": [
-   {
-    "day": "2026-11-17",
-    "users": 5,
-    "sessions": 5,
-    "pageviews": 9
-   },
    {
     "day": "2026-11-18",
     "users": 5,
@@ -177,6 +171,12 @@
     "users": 7,
     "sessions": 7,
     "pageviews": 7
+   },
+   {
+    "day": "2026-12-15",
+    "users": 8,
+    "sessions": 8,
+    "pageviews": 9
    }
   ],
   "top_pages": [
@@ -187,12 +187,17 @@
    },
    {
     "page": "/es/",
-    "views": 47,
-    "users": 31
+    "views": 48,
+    "users": 32
    },
    {
     "page": "/es/player/",
     "views": 10,
+    "users": 6
+   },
+   {
+    "page": "/es/releases/cumbia-originals-mix-2026/",
+    "views": 8,
     "users": 6
    },
    {
@@ -201,23 +206,8 @@
     "users": 5
    },
    {
-    "page": "/es/releases/cumbia-originals-mix-2026/",
-    "views": 6,
-    "users": 5
-   },
-   {
     "page": "/es/historia-de-la-musica/",
     "views": 5,
-    "users": 3
-   },
-   {
-    "page": "/es/releases/bachata-mix-2026/",
-    "views": 4,
-    "users": 3
-   },
-   {
-    "page": "/es/releases/merengues-de-los-anos-dorados-de-los-80s-mix-clasico-dominicano/",
-    "views": 4,
     "users": 3
    },
    {
@@ -229,20 +219,30 @@
     "page": "/es/mixes/",
     "views": 2,
     "users": 2
+   },
+   {
+    "page": "/es/playlists/",
+    "views": 2,
+    "users": 2
+   },
+   {
+    "page": "/es/releases/bachata-mix-2026/",
+    "views": 2,
+    "users": 2
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 85
+    "sessions": 88
    },
    {
     "channel": "Organic Video",
-    "sessions": 36
+    "sessions": 37
    },
    {
     "channel": "Organic Search",
-    "sessions": 27
+    "sessions": 26
    },
    {
     "channel": "Organic Social",
@@ -251,16 +251,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 133,
-  "sessions": 162,
+  "users": 136,
+  "sessions": 165,
   "pageviews": 199
  },
- "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (615 paths)",
+ "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (619 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 9,
-  "impressions": 457,
+  "clicks": 12,
+  "impressions": 477,
   "top_queries": [
    {
     "query": "bachata 2000",
@@ -271,8 +271,8 @@
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 6,
-    "position": 31
+    "impressions": 9,
+    "position": 31.7
    },
    {
     "query": "bachatas de los 90 y 2000",

@@ -1,10 +1,17 @@
 {
- "fetched": "2026-12-15T05:43-05:00",
- "subs_public": 503,
- "studio_day": "2026-12-15",
- "subs_studio": 503,
- "earn": 991,
+ "fetched": "2026-12-16T05:50-05:00",
+ "subs_public": 504,
+ "studio_day": "2026-12-16",
+ "subs_studio": 504,
+ "earn": 992,
  "uploads": [
+  {
+   "id": "Ck_eiuKiiAY",
+   "title": "Snowfall Study Desk — Warm Electric Piano & Restrained Guitar (2 Hours)",
+   "views": 26,
+   "duration": 7320,
+   "live": null
+  },
   {
    "id": "rcabBKPVGmI",
    "title": "Sunday Reset — Warm Rhodes & Acoustic Harmonics for Deep Planning (2 Hours)",
@@ -29,7 +36,7 @@
   {
    "id": "r9khqe4S4Ug",
    "title": "Restrained Guitar & Warm Analog Pads for Deep Writing and Long Drafts (2 Hours)",
-   "views": 34,
+   "views": 35,
    "duration": 7191,
    "live": null
   },
@@ -234,9 +241,9 @@
   {
    "id": "1zuwziVv4jc",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": null,
-   "duration": null,
-   "live": "is_upcoming",
+   "views": 11,
+   "duration": 35099,
+   "live": "was_live",
    "tag": null
   },
   {
@@ -509,7 +516,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-15)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-16)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
