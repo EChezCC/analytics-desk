@@ -1,6 +1,6 @@
 {
   "day": "2026-12-16",
-  "generated_at": "2026-12-16T05:52:00-05:00",
+  "generated_at": "2026-12-16T11:03:14-05:00",
   "lane": "ericchez-ai",
   "channel": "@ericchez",
   "channel_name_seen": "Eric Chez — AI Workflows",
@@ -8,7 +8,7 @@
   "identity": {
     "check": "PASS",
     "method": "Data API channels.list(mine=true) id == UCapWr118A30WV240rJzaELw",
-    "at": "2026-12-16T05:52:00-05:00"
+    "at": "2026-12-16T11:03:14-05:00"
   },
   "kpis": {
     "subs": 54,
@@ -51,7 +51,7 @@
     "subs_api_rounded": {
       "value": 54,
       "status": "CURRENT",
-      "source": "Data API channels.list 2026-12-16T05:52-05:00",
+      "source": "Data API channels.list 2026-12-16T11:03-05:00",
       "note": "Rounded; never used as the exact count."
     },
     "watch_hours_target": {
@@ -87,7 +87,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "public_at": {
         "value": "2026-12-07T11:00-05:00",
@@ -95,9 +95,9 @@
         "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
       },
       "views": {
-        "value": 56,
+        "value": 57,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "likes": {
         "value": 1,
@@ -151,7 +151,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "public_at": {
         "value": "2026-12-07T12:00-05:00",
@@ -161,7 +161,7 @@
       "views": {
         "value": 34,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "likes": {
         "value": 0,
@@ -215,7 +215,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "public_at": {
         "value": "2026-12-08T11:00-05:00",
@@ -225,7 +225,7 @@
       "views": {
         "value": 13,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "likes": {
         "value": 0,
@@ -279,7 +279,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "public_at": {
         "value": "2026-12-10T11:00-05:00",
@@ -287,9 +287,9 @@
         "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
       },
       "views": {
-        "value": 67,
+        "value": 72,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "likes": {
         "value": 0,
@@ -343,7 +343,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "public_at": {
         "value": "2026-12-10T12:00-05:00",
@@ -351,9 +351,9 @@
         "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
       },
       "views": {
-        "value": 72,
+        "value": 73,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "likes": {
         "value": 0,
@@ -407,7 +407,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "public_at": {
         "value": "2026-12-12T11:00-05:00",
@@ -415,9 +415,9 @@
         "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
       },
       "views": {
-        "value": 85,
+        "value": 86,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "likes": {
         "value": 3,
@@ -471,7 +471,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "public_at": {
         "value": "2026-12-14T11:00-05:00",
@@ -481,7 +481,7 @@
       "views": {
         "value": 2,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "likes": {
         "value": 0,
@@ -490,10 +490,10 @@
       },
       "ctr_48h_due": "2026-12-16T11:00-05:00",
       "ctr_48h_pct": {
-        "value": null,
-        "status": "MISSING",
-        "source": "Studio only (Analytics API v2 has no impressions/CTR)",
-        "note": "48h window not closed; closes 2026-12-16 11:00 ET."
+        "value": 0.0,
+        "status": "CURRENT",
+        "source": "Studio eyes-on (daily routine)",
+        "note": "impressions 21 (Studio Video insights Reach, Since published, 2026-12-16 11:01-11:02 AM ET). Sample too small (<100 impressions) for the 5.0% thumb_b swap gate; no swap, call left to Gemini."
       },
       "watch_hours": {
         "value": null,
@@ -516,8 +516,8 @@
       "retention_30s_pct": {
         "value": null,
         "status": "MISSING",
-        "source": "YouTube Analytics API (video==ID; data through 2026-12-13)",
-        "note": "No Analytics rows yet (published 2026-12-14; API channel data ends 2026-12-13)."
+        "source": "Studio eyes-on 2026-12-16 11:02 AM ET (Video insights Engagement)",
+        "note": "Studio: \"Audience retention isn't ready yet. Processing can take up to 2 days.\" Average view duration 0:31."
       }
     },
     {
@@ -529,7 +529,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "public_at": {
         "value": "2026-12-14T12:00-05:00",
@@ -539,7 +539,7 @@
       "views": {
         "value": 140,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-16T05:52-05:00"
+        "source": "Data API videos.list 2026-12-16T11:03-05:00"
       },
       "likes": {
         "value": 1,
@@ -587,7 +587,7 @@
       "action": "Title/Thumb Option B swap (YCM) + GD audit",
       "state": "TRIGGERED",
       "label_status": "LAST-KNOWN",
-      "note": "1 of 1 measured videos under 5.0%: Ep 2 long Ns-2rJ8NAaM 48h CTR 1.5% on 274 impressions (Studio 2026-12-12 11:15 ET, LAST-KNOWN; not re-read on 2026-12-13, 2026-12-14, 2026-12-15 or 2026-12-16). Swap to staged thumb_a_gd.png is on HOLD pending Gemini (YCM 2026-12-12 11:40 ET: thumb shows LIVE LLM)."
+      "note": "1 of 1 measured videos under 5.0%: Ep 2 long Ns-2rJ8NAaM 48h CTR 1.5% on 274 impressions (Studio 2026-12-12 11:15 ET, LAST-KNOWN; not re-read on 2026-12-13, 2026-12-14, 2026-12-15 or 2026-12-16). Swap to staged thumb_a_gd.png is on HOLD pending Gemini (YCM 2026-12-12 11:40 ET: thumb shows LIVE LLM). Ep 3 long 0A8gERAJP68 48h (2026-12-16 11:02 AM ET): 0.0% CTR on 21 impressions, sample too small (<100), no thumb_b swap; call left to Gemini."
     },
     {
       "key": "retention_30s",
@@ -618,27 +618,27 @@
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-15"
+      "as_of": "2026-12-16"
     },
     "adsense_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "note": "Analytics token has no yt-analytics-monetary scope; estimatedRevenue returns 401. Channel is pre-YPP."
     },
     "affiliates_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "note": "Affiliate payout dashboards (Awin, Railway, ElevenLabs) are Eric-owned and not readable here."
     },
     "packs_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "note": "Gumroad workflow-pack-ep01 is an unpublished draft (not for sale) per Projects/ericchez-ai/monetization-links.md."
     }
   },
@@ -651,8 +651,8 @@
       "value": 11.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard",
-      "as_of": "2026-12-15",
-      "note": "ElevenLabs Creator logged 2026-12-15; no separate spend ledger exists for @ericchez in the vault (Projects/ledger-and-ruin/spend-tracker.md covers L&R only)."
+      "as_of": "2026-12-16",
+      "note": "ElevenLabs Creator logged 2026-12-16; no separate spend ledger exists for @ericchez in the vault (Projects/ledger-and-ruin/spend-tracker.md covers L&R only)."
     },
     "state": "OK, under $42 flag"
   },
@@ -670,7 +670,7 @@
     {
       "id": "JuR220Ap__k",
       "title": "How to Connect Gemini + Grok Bot Into One Automated AI Team (Git Handoff Setup)",
-      "views": 56
+      "views": 57
     },
     {
       "id": "386-QgZBaUo",
@@ -685,17 +685,17 @@
     {
       "id": "Ns-2rJ8NAaM",
       "title": "Antigravity vs Grok Bot: Speed and Automation on 3 Logged Repo Tasks",
-      "views": 67
+      "views": 72
     },
     {
       "id": "cpQQCQ_kXgc",
       "title": "Cursor Is Now Grok Build. Antigravity vs a Grok Bot Script, Timed.",
-      "views": 72
+      "views": 73
     },
     {
       "id": "5BiAg3nPdY8",
       "title": "What Happens When Antigravity and a Grok Bot Script Run Unattended?",
-      "views": 85
+      "views": 86
     },
     {
       "id": "0A8gERAJP68",
