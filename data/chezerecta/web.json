@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-18",
-  "end": "2026-12-15"
+  "start": "2026-11-19",
+  "end": "2026-12-16"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 131,
-  "sessions": 160,
-  "pageviews": 194,
+  "users": 128,
+  "sessions": 154,
+  "pageviews": 188,
   "daily": [
-   {
-    "day": "2026-11-18",
-    "users": 5,
-    "sessions": 7,
-    "pageviews": 8
-   },
    {
     "day": "2026-11-19",
     "users": 1,
@@ -177,18 +171,24 @@
     "users": 8,
     "sessions": 8,
     "pageviews": 9
+   },
+   {
+    "day": "2026-12-16",
+    "users": 1,
+    "sessions": 1,
+    "pageviews": 2
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 74,
-    "users": 69
+    "views": 72,
+    "users": 67
    },
    {
     "page": "/es/",
-    "views": 48,
-    "users": 32
+    "views": 44,
+    "users": 30
    },
    {
     "page": "/es/player/",
@@ -216,9 +216,9 @@
     "users": 1
    },
    {
-    "page": "/es/mixes/",
-    "views": 2,
-    "users": 2
+    "page": "/es/releases/salsa-baul/",
+    "views": 3,
+    "users": 3
    },
    {
     "page": "/es/playlists/",
@@ -234,33 +234,37 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 88
+    "sessions": 86
    },
    {
     "channel": "Organic Video",
-    "sessions": 37
+    "sessions": 34
    },
    {
     "channel": "Organic Search",
-    "sessions": 26
+    "sessions": 25
    },
    {
     "channel": "Organic Social",
     "sessions": 9
+   },
+   {
+    "channel": "Unassigned",
+    "sessions": 1
    }
   ]
  },
  "ga4_raw": {
-  "users": 136,
-  "sessions": 165,
-  "pageviews": 199
+  "users": 133,
+  "sessions": 159,
+  "pageviews": 193
  },
  "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (619 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 12,
-  "impressions": 477,
+  "clicks": 11,
+  "impressions": 491,
   "top_queries": [
    {
     "query": "bachata 2000",
@@ -271,8 +275,8 @@
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 9,
-    "position": 31.7
+    "impressions": 13,
+    "position": 30.3
    },
    {
     "query": "bachatas de los 90 y 2000",
@@ -317,10 +321,10 @@
     "position": 15
    },
    {
-    "query": "merengue 2026",
+    "query": "lyrics salsa brava la mejor selecci\u00f3n para bailar dj anfrony el virtual salsa brava la mejor selecci\u00f3n para bailar dj anfrony el virtual",
     "clicks": 0,
     "impressions": 1,
-    "position": 7
+    "position": 17
    }
   ]
  }

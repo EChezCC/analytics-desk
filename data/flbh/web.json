@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-18",
-  "end": "2026-12-15"
+  "start": "2026-11-19",
+  "end": "2026-12-16"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 517,
-  "sessions": 521,
-  "pageviews": 563,
+  "users": 509,
+  "sessions": 511,
+  "pageviews": 535,
   "daily": [
-   {
-    "day": "2026-11-18",
-    "users": 44,
-    "sessions": 45,
-    "pageviews": 63
-   },
    {
     "day": "2026-11-19",
     "users": 15,
@@ -177,6 +171,12 @@
     "users": 11,
     "sessions": 12,
     "pageviews": 12
+   },
+   {
+    "day": "2026-12-16",
+    "users": 34,
+    "sessions": 34,
+    "pageviews": 35
    }
   ],
   "top_pages": [
@@ -187,8 +187,8 @@
    },
    {
     "page": "/radar/",
-    "views": 13,
-    "users": 13
+    "views": 17,
+    "users": 17
    },
    {
     "page": "/guides/florida-channel-markers-icw",
@@ -201,22 +201,22 @@
     "users": 6
    },
    {
-    "page": "/species/tarpon",
-    "views": 7,
-    "users": 7
-   },
-   {
     "page": "/tides/",
     "views": 6,
     "users": 6
    },
    {
-    "page": "/ramps/franklin/",
+    "page": "/destinations/",
     "views": 5,
-    "users": 1
+    "users": 5
    },
    {
-    "page": "/destinations/",
+    "page": "/species/tarpon",
+    "views": 5,
+    "users": 5
+   },
+   {
+    "page": "/ramps/",
     "views": 4,
     "users": 4
    },
@@ -226,7 +226,7 @@
     "users": 3
    },
    {
-    "page": "/ramps/",
+    "page": "/ramps/broward/coxs-landing-15th-street-boat-ramp",
     "views": 3,
     "users": 3
    }
@@ -234,15 +234,15 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 439
+    "sessions": 434
    },
    {
     "channel": "Organic Search",
-    "sessions": 77
+    "sessions": 71
    },
    {
     "channel": "AI Assistant",
-    "sessions": 2
+    "sessions": 3
    },
    {
     "channel": "Organic Social",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 543,
-  "sessions": 549,
-  "pageviews": 597
+  "users": 530,
+  "sessions": 534,
+  "pageviews": 564
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 1,
-  "impressions": 156,
+  "impressions": 159,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
@@ -283,6 +283,12 @@
     "clicks": 0,
     "impressions": 1,
     "position": 74
+   },
+   {
+    "query": "boating",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 1
    },
    {
     "query": "boating regs",
@@ -319,12 +325,6 @@
     "clicks": 0,
     "impressions": 1,
     "position": 96
-   },
-   {
-    "query": "florida law states that a boater under 21",
-    "clicks": 0,
-    "impressions": 4,
-    "position": 86.2
    }
   ]
  }
