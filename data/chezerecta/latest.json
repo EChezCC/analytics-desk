@@ -1,94 +1,94 @@
 {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "channel": "@DJChezerecta",
   "channel_id": "UC9HS14jsqdRpXw9tGBPckeg",
   "kpis": {
-    "subs": 7863,
+    "subs": 7945,
     "earn": null,
-    "an7": 65932.8,
-    "views7": 284657,
-    "an28": 426331.3,
-    "views28": 1688931,
+    "an7": 71340.5,
+    "views7": 302963,
+    "an28": 419505.1,
+    "views28": 1669991,
     "shorts90": null,
-    "channel_views": 2276287,
-    "video_count": 351,
-    "subs_api_rounded": 7860,
-    "subs_note": "Studio exact from realtime_subs (Studio dashboard) 7,863 and NOTES.md; no e['subscribers'] field in REPORT; Earn meters were not in today's REPORT",
+    "channel_views": 2325868,
+    "video_count": 355,
+    "subs_api_rounded": 7940,
+    "subs_note": "Studio exact from realtime_subs (Studio dashboard) 7,945 and NOTES.md; no e['subscribers'] field in REPORT; Earn meters were not in today's REPORT",
     "subs_error": null,
     "earn_status": "MISSING (Earn meters not in REPORT; earnings from Revenue tab — see kpis.earnings)",
     "earn_last_known": 3304,
     "earn_last_known_as_of": "2026-10-23",
     "shorts90_status": "MISSING",
-    "day_watch_hours": 10912.9,
-    "watch_hours_7d": 65932.8,
-    "watch_hours_28d": 426331.3,
+    "day_watch_hours": 14729.7,
+    "watch_hours_7d": 71340.5,
+    "watch_hours_28d": 419505.1,
     "earnings": {
-      "est_revenue_7d_usd": 4.38,
-      "est_revenue_28d_usd": 29.17,
+      "est_revenue_7d_usd": 4.36,
+      "est_revenue_28d_usd": 29.35,
       "rpm_7d_usd": 0.03,
       "rpm_28d_usd": 0.03,
-      "cpm_28d_usd": 3.1,
-      "monetized_playbacks_7d": 362,
-      "monetized_playbacks_28d": 3771,
+      "cpm_28d_usd": 3.01,
+      "monetized_playbacks_7d": 412,
+      "monetized_playbacks_28d": 3755,
       "revenue_by_source_28d": {
-        "watch_page_ads": 7.74,
-        "shorts_feed_ads": 20.18,
+        "watch_page_ads": 7.48,
+        "shorts_feed_ads": null,
         "memberships": null,
         "supers": null
       },
       "day_est_revenue_usd": null,
-      "revenue_as_of": "2026-12-15",
-      "range_7d": "Dec 10 - Dec 16, 2026",
-      "range_28d": "Nov 19 - Dec 16, 2026",
+      "revenue_as_of": "2026-12-16",
+      "range_7d": "Dec 11 - Dec 17, 2026",
+      "range_28d": "Nov 20 - Dec 17, 2026",
       "top_earning_videos_28d": [
         {
           "video_id": "2YRTJ1LjYUI",
           "title": "Merengues Dorados de los 80s 🇩🇴🔥 Volveré · Wilfrido Vargas & Rubby Pérez | DJ Chezerecta #Shorts",
-          "revenue_usd": 12.69,
-          "views": 309739,
-          "watch_hours": 5996.5
+          "revenue_usd": 12.86,
+          "views": 313417,
+          "watch_hours": 6106.0
         },
         {
           "video_id": "sxvVxfeqT8s",
           "title": "Ese Merengue de 1995 Todavía Prende la Pista 🔥🎺 Merengue 90s (La Morena) | DJ Chezerecta #Shorts",
-          "revenue_usd": 3.27,
-          "views": 112545,
-          "watch_hours": 2626.5
+          "revenue_usd": 3.41,
+          "views": 118701,
+          "watch_hours": 2783.8
         },
         {
           "video_id": "FDPdUwG8qxE",
           "title": "El Merengue de los 80s Que Enciende Toda la Fiesta 🇩🇴🎺 con Letra | DJ Chezerecta #Shorts",
-          "revenue_usd": 2.27,
-          "views": 61131,
-          "watch_hours": 971.4
+          "revenue_usd": 2.39,
+          "views": 66429,
+          "watch_hours": 1042.4
         },
         {
           "video_id": "sRMAtMQO4K0",
           "title": "Only the Best: 90s Freestyle Classics (Locked Play Order) 🕺",
           "revenue_usd": 2.02,
-          "views": 641,
-          "watch_hours": 88.3
+          "views": 644,
+          "watch_hours": 89.0
         },
         {
           "video_id": "CpWq4tZVsO0",
           "title": "Lo mejor de la Salsa Romántica 2026: 16 temas que no has escuchado",
           "revenue_usd": 1.54,
-          "views": 17022,
-          "watch_hours": 720.8
+          "views": 17026,
+          "watch_hours": 721.1
         },
         {
           "video_id": null,
           "title": "Happy Thanksgiving / Feliz Día de Acción de Gracias 🦃 Llegó el Pavo – Silvio Mora | DJ Chezerecta",
           "revenue_usd": 1.37,
-          "views": 6551,
+          "views": 6571,
           "watch_hours": 24.5
         },
         {
           "video_id": "X9j7lvl1lGg",
           "title": "Salsa, Dembow y más: DJ Chezerecta en vivo (Official Mix)",
-          "revenue_usd": 1.26,
-          "views": 348,
-          "watch_hours": 16.2
+          "revenue_usd": 1.09,
+          "views": 333,
+          "watch_hours": 15.1
         },
         {
           "video_id": "VhWJrM9CfcI",
@@ -96,28 +96,42 @@
           "revenue_usd": 0.75,
           "views": 508,
           "watch_hours": 19.3
+        },
+        {
+          "video_id": "EETQe6P-Y0w",
+          "title": "Merengue de Salón 2026 🎷 16 Temas para bailar toda la noche",
+          "revenue_usd": 0.45,
+          "views": 188,
+          "watch_hours": 11.2
+        },
+        {
+          "video_id": null,
+          "title": "Can You Dance Through This Entire Latin Mix?",
+          "revenue_usd": 0.39,
+          "views": 3124,
+          "watch_hours": 122.6
         }
       ],
       "status": "CURRENT",
       "revenue_by_source_7d": {
-        "watch_page_ads": 0.79,
-        "shorts_feed_ads": 3.44,
+        "watch_page_ads": 0.82,
+        "shorts_feed_ads": null,
         "memberships": null,
         "supers": null
       },
-      "youtube_premium_28d_usd": 1.25,
-      "youtube_premium_7d_usd": 0.15,
-      "revenue_data_as_of": "2026-12-15",
-      "day_revenue_note": "2026-12-16 day_est_revenue is null (—). Latest numeric day 2026-12-15=$0.84 (not used for day_est). revenue_as_of 2026-12-15. 28d by source from REPORT (hub Ways of earning if Advanced was blocked, else Advanced Revenue source table) (WP $7.74 + Shorts Feed $20.18 + Premium $1.25). Premium omitted from the 4-key contract object and recorded as youtube_premium_28d_usd / youtube_premium_7d_usd. Memberships/supers null (rows absent). 7d by source visible this write (Advanced): WP $0.79 + SF $3.44 + Premium $0.15. RPM 7d $0.03 / 28d $0.03. CPM 28d $3.1. CPM 7d $3.03 is in REPORT only, not a contract field. monetized playbacks 7d 362 / 28d 3,771. Dec 16 revenue em-dash (processing); latest numeric day Dec 15 = $0.84. Advanced Revenue source preferred over hub. Hub Ways of earning 28d: Shorts Feed ads $21.07, Watch Page ads $8.10 (differ from Advanced). RPM/CPM/Playback-based CPM/monetized playbacks from Revenue Advanced (Report Content) Total row via Metrics selector; chart said 'Data is still processing'. Hub 28d Content earnings card: $7.53 on 744.7K engaged views, RPM per 1K engaged $0.01. Monthly: Dec (ongoing) $11.32, Nov $21.52. Playback-based CPM 28d $3.74 / 7d $3.95 (REPORT keys playback_cpm_28d / playback_cpm_7d).",
-      "top_earning_videos_note": "All-content revenue-sorted 28d table from Studio (8 rows in REPORT); video_id kept as in REPORT (IDs not invented). Views/watch_hours as reported."
+      "youtube_premium_28d_usd": 1.24,
+      "youtube_premium_7d_usd": 0.16,
+      "revenue_data_as_of": "2026-12-16",
+      "day_revenue_note": "2026-12-17 day_est_revenue is null (—). Latest numeric day 2026-12-16=$0.64 (not used for day_est). revenue_as_of 2026-12-16. 28d by source from REPORT (hub Ways of earning if Advanced was blocked, else Advanced Revenue source table) (WP $7.48 + Shorts Feed null + Premium $1.24). Premium omitted from the 4-key contract object and recorded as youtube_premium_28d_usd / youtube_premium_7d_usd. Memberships/supers null (rows absent). 7d by source visible this write (Advanced): WP $0.82 + SF null + Premium $0.16. RPM 7d $0.03 / 28d $0.03. CPM 28d $3.01. CPM 7d $2.82 is in REPORT only, not a contract field. monetized playbacks 7d 412 / 28d 3,755. Dec 17 revenue em-dash (processing); latest numeric day Dec 16 = $0.64 (7d Date breakdown). RPM/CPM/Playback CPM/monetized playbacks/Watch Page ads/YouTube Premium from Revenue Advanced (Report Content) Total row via Metrics selector. No Revenue-source dimension breakdown was read; shorts_feed_ads/memberships/supers not shown there (null). Hub Ways of earning 28d: Shorts Feed ads $21.53, Watch Page ads $7.81 (hub differs from Advanced). Hub Content earnings 28d: $7.28 on 723.3K engaged views, RPM $0.01. Monthly: Dec (ongoing) $11.96, Nov $21.52. Playback-based CPM 28d $3.64 / 7d $3.61 (REPORT keys playback_cpm_28d / playback_cpm_7d).",
+      "top_earning_videos_note": "All-content revenue-sorted 28d table from Studio (10 rows in REPORT); video_id kept as in REPORT (IDs not invented). Views/watch_hours as reported."
     }
   },
-  "content_source": "YouTube Data API CURRENT 2026-12-17 5:41 AM ET @DJChezerecta / UC9HS14jsqdRpXw9tGBPckeg (proof /workspace/desk-studio-pull/20261217/chezerecta-api.json): subs = Studio exact 7,863 from realtime_subs (Studio dashboard); API rounded subscriberCount 7,860 stored separately as subs_api_rounded; video_count 351, channel_views 2,276,287. Content board = lifetime viewCount, Data API merged with prior board (higher count kept; board IDs re-fetched 2026-12-17; curated board rows were not expanded, so _fHb1TAWwZo is not added). Desk Studio eyes-on Dec 17 ~5:45 AM ET (identity_ok True; URL CID + seen DJ Chezerecta / @DJChezerecta). 7d/28d/yesterday CURRENT; earnings CURRENT from Revenue tab; Earn meters/shorts90 MISSING. Yesterday (day block date 2026-12-16): 43,018 views / 10912.9 watch hours.",
+  "content_source": "YouTube Data API CURRENT 2026-12-18 5:41 AM ET @DJChezerecta / UC9HS14jsqdRpXw9tGBPckeg (proof /workspace/desk-studio-pull/20261218/chezerecta-api.json): subs = Studio exact 7,945 from realtime_subs (Studio dashboard); API rounded subscriberCount 7,940 stored separately as subs_api_rounded; video_count 355, channel_views 2,325,868. Content board = lifetime viewCount, Data API merged with prior board (higher count kept; board IDs re-fetched 2026-12-18; curated board rows were not expanded, so _fHb1TAWwZo is not added). Desk Studio eyes-on Dec 18 ~5:44 AM ET (identity_ok True; URL CID + seen DJ Chezerecta / @DJChezerecta). 7d/28d/yesterday CURRENT; earnings CURRENT from Revenue tab; Earn meters/shorts90 MISSING. Yesterday (day block date 2026-12-17): 53,987 views / 14729.7 watch hours.",
   "content": [
     {
       "title": "Latin Mix",
       "kind": "long mix",
-      "views": 22888,
+      "views": 22898,
       "id": "X9j7lvl1lGg"
     },
     {
@@ -171,7 +185,7 @@
     {
       "title": "Aunque Duela",
       "kind": "short",
-      "views": 49781,
+      "views": 49782,
       "id": "xFZKi7tDTm8"
     },
     {
@@ -194,11 +208,11 @@
     }
   ],
   "recs": [
-    "Earnings CURRENT: 7d est revenue $4.38 / 28d $29.17 (ranges Dec 10 - Dec 16, 2026 / Nov 19 - Dec 16, 2026). day_est_revenue_usd null (2026-12-16 em-dash / still processing; revenue_as_of 2026-12-15; latest numeric 2026-12-15 $0.84). RPM 7d $0.03 / 28d $0.03; CPM 28d $3.1 (standard CPM; playback-based CPM 28d $3.74). monetized playbacks 7d 362 / 28d 3,771. 28d by source (Advanced): Watch Page $7.74, Shorts Feed $20.18, Premium $1.25; memberships/supers null; Premium omitted from the 4-key contract object (stored as youtube_premium_28d_usd / youtube_premium_7d_usd); 7d by source visible: WP $0.79, SF $3.44, Premium $0.15.",
+    "Earnings CURRENT: 7d est revenue $4.36 / 28d $29.35 (ranges Dec 11 - Dec 17, 2026 / Nov 20 - Dec 17, 2026). day_est_revenue_usd null (2026-12-17 em-dash / still processing; revenue_as_of 2026-12-16; latest numeric 2026-12-16 $0.64). RPM 7d $0.03 / 28d $0.03; CPM 28d $3.01 (standard CPM; playback-based CPM 28d $3.64). monetized playbacks 7d 412 / 28d 3,755. 28d by source (Advanced): Watch Page $7.48, Shorts Feed null, Premium $1.24; memberships/supers null; Premium omitted from the 4-key contract object (stored as youtube_premium_28d_usd / youtube_premium_7d_usd); 7d by source visible: WP $0.82, SF null, Premium $0.16.",
     "Earn meters MISSING (Earn meters not in today's REPORT (earn is null); Revenue tab / hub used for earnings (no YPP); pull status OK). LAST-KNOWN qualified public hours 3,304 as of 2026-10-23. shorts90 MISSING. No YPP pace/projection (frozen).",
-    "subs CURRENT 7,863 (Studio exact, realtime_subs (Studio dashboard) + NOTES.md); Data API rounded 7,860 stored as subs_api_rounded.",
-    "Data API lifetime #1 long is Así sonaba la República Dominicana en los 80s | Mix Clásico (_fHb1TAWwZo) at 687,369 views; it is not on the curated board (board not expanded). Board Short jXYgugUiUc0 is at 118,067 lifetime; Salsa, Dembow y más / Latin Mix X9j7lvl1lGg at 22,888 lifetime (Data API). 28d top (Studio Advanced Content breakdown, exact views/hours): 'Así sonaba la República Dominicana en los 80s | Mix Clásico' 631,167 views / 202,481.3 h, 'Merengues Dorados de los 80s 🇩🇴🔥 Volveré · Wilfrido Vargas & Rubby Pérez | DJ Chezerecta #Shorts' 309,739 views / 5,996.5 h; '¡Solo Éxitos! Merengue de los 90: La Mejor Selección para tu Fiesta 💃🔥' 184,444 views / 84,974.9 h.",
-    "Analytics CURRENT 7d 65,932.8 h / 284,657 views (Dec 10 - Dec 16, 2026), subs +462, 2,234,919 impressions, CTR 5.6%; previous desk 7d 63,155.6 h / 272,212 as of 2026-12-16. 28d 426,331.3 h / 1,688,931 views (Nov 19 - Dec 16, 2026), +2815 subs; 28d impressions 11,991,652, CTR 6.0%. Day 2026-12-16: 43,018 views / 10912.9 h.",
-    "video_count CURRENT 351 (+2 from 349 on 2026-12-16) / channel_views CURRENT 2,276,287 (+41,653 from 2,234,634 on 2026-12-16, Data API)."
+    "subs CURRENT 7,945 (Studio exact, realtime_subs (Studio dashboard) + NOTES.md); Data API rounded 7,940 stored as subs_api_rounded.",
+    "Data API lifetime #1 long is Así sonaba la República Dominicana en los 80s | Mix Clásico (_fHb1TAWwZo) at 707,003 views; it is not on the curated board (board not expanded). Board Short jXYgugUiUc0 is at 118,067 lifetime; Salsa, Dembow y más / Latin Mix X9j7lvl1lGg at 22,898 lifetime (Data API). 28d top (Studio Advanced Content breakdown, exact views/hours): 'Así sonaba la República Dominicana en los 80s | Mix Clásico' 581,393 views / 188,817.6 h, 'Merengues Dorados de los 80s 🇩🇴🔥 Volveré · Wilfrido Vargas & Rubby Pérez | DJ Chezerecta #Shorts' 313,417 views / 6,106.0 h; '¡Solo Éxitos! Merengue de los 90: La Mejor Selección para tu Fiesta 💃🔥' 188,670 views / 86,951.5 h.",
+    "Analytics CURRENT 7d 71,340.5 h / 302,963 views (Dec 11 - Dec 17, 2026), subs +500, 2,369,960 impressions, CTR 5.6%; previous desk 7d 65,932.8 h / 284,657 as of 2026-12-17. 28d 419,505.1 h / 1,669,991 views (Nov 20 - Dec 17, 2026), +2707 subs; 28d impressions 12,035,494, CTR 5.9%. Day 2026-12-17: 53,987 views / 14729.7 h.",
+    "video_count CURRENT 355 (+4 from 351 on 2026-12-17) / channel_views CURRENT 2,325,868 (+49,581 from 2,276,287 on 2026-12-17, Data API)."
   ]
 }
