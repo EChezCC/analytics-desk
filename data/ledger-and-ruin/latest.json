@@ -1,38 +1,38 @@
 {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "channel": "@FilingZero",
   "channel_name_seen": "Filing Zero",
   "lane": "ledger-and-ruin",
   "channel_id": "UCS-6nTe2OvY-DCUWZW2yCog",
   "kpis": {
-    "subs": 1409,
+    "subs": 1408,
     "subs_api_rounded": 1400,
     "subs_status": "CURRENT",
-    "subs_note": "Studio exact Current subscribers 1,409 on Filing Zero dashboard (eyes-on 2026-12-17, REPORT realtime_subs). Data API rounded 1400 stored separately as subs_api_rounded.",
+    "subs_note": "Studio exact Current subscribers 1,408 on Filing Zero dashboard (eyes-on 2026-12-18, REPORT realtime_subs). Data API rounded 1400 stored separately as subs_api_rounded.",
     "earn": 0,
-    "earn_as_of": "2026-12-12",
+    "earn_as_of": "2026-12-13",
     "earn_status": "CURRENT",
     "earn_target_shown_early": 3000,
     "earn_ads_tier_target_shown": 4000,
-    "earn_note": "Studio Earn eyes-on 2026-12-17 identity PASS Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog. Eligibility meter visibly shows 0 qualified watch hours (last 365 days) and 248 qualified Shorts views, as of Dec 12, 2026. Not blank. Prior desk 2026-12-16 recorded Earn 0 as of Dec 11, 2026. Early-access watch-hour bar shown 3,000; ads tier 4,000. Not an 8,000h bar.",
-    "shorts90": 248,
-    "an7": 2.6,
-    "views7": 2191,
+    "earn_note": "Studio Earn eyes-on 2026-12-18 identity PASS Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog. Eligibility meter visibly shows 0 qualified watch hours (last 365 days) and 251 qualified Shorts views, as of Dec 13, 2026. Not blank. Prior desk 2026-12-17 recorded Earn 0 as of Dec 12, 2026. Early-access watch-hour bar shown 3,000; ads tier 4,000. Not an 8,000h bar.",
+    "shorts90": 251,
+    "an7": 2.3,
+    "views7": 2115,
     "an28": 4.0,
-    "views28": 2277,
-    "an7_range": "Dec 10 - Dec 16, 2026",
-    "an28_range": "Nov 19 - Dec 16, 2026",
+    "views28": 2280,
+    "an7_range": "Dec 11 - Dec 17, 2026",
+    "an28_range": "Nov 20 - Dec 17, 2026",
     "analytics_status": "CURRENT",
-    "day_views": 12,
-    "day_watch_hours": 0.3,
-    "day_date": "2026-12-16",
+    "day_views": 7,
+    "day_watch_hours": 0.0,
+    "day_date": "2026-12-17",
     "day_status": "CURRENT",
-    "day_note": "Studio single-day Dec 16, 2026: 12 views / 0.3 h, as recorded in today's REPORT.json (verified on ledger_day.png Dec 16, 2026 row).",
-    "channel_views": 2253,
+    "day_note": "Studio single-day Dec 17, 2026: 7 views / 0.0 h, as recorded in today's REPORT.json (verified on ledger_day.png Dec 17, 2026 row).",
+    "channel_views": 2267,
     "video_count": 8,
     "ctr_48h": null,
     "ctr_48h_status": "MISSING",
-    "ctr_48h_note": "Studio shows no first-48h window (eyes-on 2026-12-17); ctr_48h MISSING. Window-labeled Last-28-days Content-table CTR recorded separately in kpis.episodes_ctr_28d_window (not 48h). 3gZUiqM2nU4: 1.1% on 284 impressions; vX0sdZTLaRI: 0.0% on 22 impressions; LmdDvONPUaI: 0.0% on 70 impressions; 11pgKeCR2QE: 0.0% on 39 impressions; W3r_9ZILk_o: 0.0% on 11 impressions; 1cZkXgG458Y: None% on impressions not shown (null); Wcs_8EzGQk8: None% on impressions not shown (null); nbMiJk9uIrw: None% on impressions not shown (null); KEQ5mD7f2SM: None% on impressions not shown (null); J0RS8FcqP1s: None% on impressions not shown (null); CHWpRKP4EYc: None% on impressions not shown (null); WsD8wpU6AVU: None% on impressions not shown (null); Analytics hub redirected to the artist-channel analytics UI ('Total reach', Official Artist Channel + Other channels toggles on).",
+    "ctr_48h_note": "Studio 48h impressions CTR not read (eyes-on 2026-12-18; REPORT status PARTIAL; episodes_48h_ctr empty) -> ctr_48h MISSING. Prior desk per-episode rows carried LAST-KNOWN in kpis.episodes_ctr_28d_window (28d-window CTR, not 48h; no Studio 48h CTR has been recorded by the desk).",
     "retention_30s": null,
     "avd_pct": null,
     "retention_status": "UNVERIFIED",
@@ -41,7 +41,7 @@
       "week": 2,
       "pivot_start": "2026-12-07",
       "week5_under_1500h": false,
-      "note": "Week 2 of the pivot (started 2026-12-07; week = days since start // 7 + 1). Week-5 collapse-pillar trigger not applicable (not yet Week 5). Earn meter visibly 0 qualified public watch hours as of Dec 12, 2026."
+      "note": "Week 2 of the pivot (started 2026-12-07; week = days since start // 7 + 1). Week-5 collapse-pillar trigger not applicable (not yet Week 5). Earn meter visibly 0 qualified public watch hours as of Dec 13, 2026."
     },
     "monetization": {
       "beehiiv": "Newsletter moved to dedicated MailerLite account 2856073 (The Filing Zero Dossier); beehiiv unused. Subscriber/click/revenue counts not in vault files: UNVERIFIED.",
@@ -67,7 +67,8 @@
         "ctr_window_parse_note": "28d period impressions/CTR parsed from REPORT label text",
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "MISSING (48h old; 28d period: 284 impr, CTR 1.1%)",
-        "video_id_note": "video_id as read on screen; Data API title matches"
+        "video_id_note": "video_id as read on screen; Data API title matches",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "vX0sdZTLaRI",
@@ -81,7 +82,8 @@
         "ctr_window_parse_note": "28d period impressions/CTR parsed from REPORT label text",
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "MISSING (48h old; 28d period: 22 impr, CTR 0%)",
-        "video_id_note": "video_id filled as vX0sdZTLaRI: exactly one Data API upload title matches this title (id not read on screen)"
+        "video_id_note": "video_id filled as vX0sdZTLaRI: exactly one Data API upload title matches this title (id not read on screen)",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "LmdDvONPUaI",
@@ -95,7 +97,8 @@
         "ctr_window_parse_note": "28d period impressions/CTR parsed from REPORT label text",
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "MISSING (48h old; 28d period: 70 impr, CTR 0%)",
-        "video_id_note": "video_id as read on screen; Data API title matches"
+        "video_id_note": "video_id as read on screen; Data API title matches",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "11pgKeCR2QE",
@@ -109,7 +112,8 @@
         "ctr_window_parse_note": "28d period impressions/CTR parsed from REPORT label text",
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "MISSING (48h old; 28d period: 39 impr, CTR 0%)",
-        "video_id_note": "video_id filled as 11pgKeCR2QE: exactly one Data API upload title matches this title (id not read on screen)"
+        "video_id_note": "video_id filled as 11pgKeCR2QE: exactly one Data API upload title matches this title (id not read on screen)",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "W3r_9ZILk_o",
@@ -123,7 +127,8 @@
         "ctr_window_parse_note": "28d period impressions/CTR parsed from REPORT label text",
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "MISSING (48h old; 28d period: 11 impr, CTR 0%)",
-        "video_id_note": "video_id filled as W3r_9ZILk_o: exactly one Data API upload title matches this title (id not read on screen)"
+        "video_id_note": "video_id filled as W3r_9ZILk_o: exactly one Data API upload title matches this title (id not read on screen)",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "1cZkXgG458Y",
@@ -137,7 +142,8 @@
         "ctr_window_parse_note": null,
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "Unlisted; 28d period 0 impr, CTR —",
-        "video_id_note": "video_id filled as 1cZkXgG458Y: exactly one Data API upload title matches this title (id not read on screen)"
+        "video_id_note": "video_id filled as 1cZkXgG458Y: exactly one Data API upload title matches this title (id not read on screen)",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "Wcs_8EzGQk8",
@@ -151,7 +157,8 @@
         "ctr_window_parse_note": null,
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "not 48h old",
-        "video_id_note": "video_id as read on screen; Data API title matches"
+        "video_id_note": "video_id as read on screen; Data API title matches",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "nbMiJk9uIrw",
@@ -165,7 +172,8 @@
         "ctr_window_parse_note": null,
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "not 48h old",
-        "video_id_note": "video_id filled as nbMiJk9uIrw: exactly one Data API upload title matches this title (id not read on screen)"
+        "video_id_note": "video_id filled as nbMiJk9uIrw: exactly one Data API upload title matches this title (id not read on screen)",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "KEQ5mD7f2SM",
@@ -179,7 +187,8 @@
         "ctr_window_parse_note": null,
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "not 48h old",
-        "video_id_note": "video_id filled as KEQ5mD7f2SM: exactly one Data API upload title matches this title (id not read on screen)"
+        "video_id_note": "video_id filled as KEQ5mD7f2SM: exactly one Data API upload title matches this title (id not read on screen)",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "J0RS8FcqP1s",
@@ -193,7 +202,8 @@
         "ctr_window_parse_note": null,
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "scheduled, not public",
-        "video_id_note": "video_id as read on screen; Data API title matches"
+        "video_id_note": "video_id as read on screen; Data API title matches",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "CHWpRKP4EYc",
@@ -207,7 +217,8 @@
         "ctr_window_parse_note": null,
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "scheduled, not public",
-        "video_id_note": "video_id filled as CHWpRKP4EYc: exactly one Data API upload title matches this title (id not read on screen)"
+        "video_id_note": "video_id filled as CHWpRKP4EYc: exactly one Data API upload title matches this title (id not read on screen)",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       },
       {
         "video_id": "WsD8wpU6AVU",
@@ -221,7 +232,8 @@
         "ctr_window_parse_note": null,
         "window": "Last 28 days Advanced Content table (Nov 19 - Dec 16, 2026); NOT a first-48h window",
         "label": "scheduled, not public",
-        "video_id_note": "video_id filled as WsD8wpU6AVU: exactly one Data API upload title matches this title (id not read on screen)"
+        "video_id_note": "video_id filled as WsD8wpU6AVU: exactly one Data API upload title matches this title (id not read on screen)",
+        "carried_status": "LAST-KNOWN (carried unchanged via the 2026-12-17 desk; originally from the 2026-12-17 desk; not re-read today)"
       }
     ],
     "retention_by_episode": [
@@ -236,7 +248,7 @@
         "retention_points": 100,
         "retention_30s_pct": 106.67,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-01..2026-12-17 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-02..2026-12-18 (UNVERIFIED vs Studio)",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.75 (30s of 40s = 0.750) x 100"
       },
       {
@@ -250,7 +262,7 @@
         "retention_points": 100,
         "retention_30s_pct": 24.11,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-01..2026-12-17 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-02..2026-12-18 (UNVERIFIED vs Studio)",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.81 (30s of 37s = 0.811) x 100"
       },
       {
@@ -264,7 +276,7 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-01..2026-12-17 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-02..2026-12-18 (UNVERIFIED vs Studio)",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
       {
@@ -278,7 +290,7 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-01..2026-12-17 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-02..2026-12-18 (UNVERIFIED vs Studio)",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
       {
@@ -292,7 +304,7 @@
         "retention_points": 100,
         "retention_30s_pct": 46.81,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-01..2026-12-17 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-02..2026-12-18 (UNVERIFIED vs Studio)",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.75 (30s of 40s = 0.750) x 100"
       },
       {
@@ -306,28 +318,28 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-01..2026-12-17 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-02..2026-12-18 (UNVERIFIED vs Studio)",
         "retention_30s_note": "no retention curve returned (0 points)"
       }
     ],
-    "episodes_ctr_28d_window_status": "CURRENT (re-read 2026-12-17 from Studio REPORT; 28d-window CTR, not 48h)"
+    "episodes_ctr_28d_window_status": "LAST-KNOWN (from 2026-12-17 desk)"
   },
-  "content_source": "Studio eyes-on 2026-12-17 ~5:47-5:49 AM ET (REPORT/NOTES on disk ~5:49 AM ET; screenshots ~5:47-5:48 AM ET; REPORT read_at as written 2026-12-17T05:48:51-05:00) Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog identity PASS + Data API CURRENT. Analytics API UNVERIFIED vs Studio. Analytics hub redirected to the artist-channel analytics UI (studio.youtube.com/artist/a_ummHMotfite/...) with 'Total reach' (Official Artist Channel + Other channels toggles both on); 7d/28d/day figures are as displayed there.",
+  "content_source": "Studio eyes-on 2026-12-18 ~5:47-5:49 AM ET (REPORT/NOTES on disk ~5:49 AM ET; screenshots ~5:47-5:48 AM ET; REPORT read_at as written 2026-12-18T06:12:00-05:00) Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog identity PASS + Data API CURRENT. Analytics API UNVERIFIED vs Studio. Analytics hub redirected to the artist-channel analytics UI (studio.youtube.com/artist/a_ummHMotfite/...) with 'Total reach' (Official Artist Channel + Other channels toggles both on); 7d/28d/day figures are as displayed there.",
   "content": [],
   "recs": [],
   "seeded": false,
   "analytics_api_unverified": {
     "7d": {
-      "range": "2026-12-10..2026-12-16",
-      "views": 2164,
-      "watch_hours": 2.18,
-      "subs_net": -1
+      "range": "2026-12-11..2026-12-17",
+      "views": 2099,
+      "watch_hours": 1.9,
+      "subs_net": -2
     },
     "28d": {
-      "range": "2026-11-19..2026-12-16",
-      "views": 2248,
-      "watch_hours": 3.6,
-      "subs_net": -4
+      "range": "2026-11-20..2026-12-17",
+      "views": 2263,
+      "watch_hours": 3.63,
+      "subs_net": -5
     },
     "note": "Analytics API, UNVERIFIED vs Studio; not used for KPIs"
   }
