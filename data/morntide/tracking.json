@@ -1,15 +1,262 @@
 {
- "fetched": "2026-12-17T05:53-05:00",
+ "fetched": "2026-12-18T05:50-05:00",
  "subs_public": null,
- "studio_day": "2026-12-17",
+ "studio_day": "2026-12-18",
  "subs_studio": 505,
  "earn": 992,
- "uploads": [],
+ "uploads": [
+  {
+   "id": "GrIhjz2Opgc",
+   "title": "Rainy Window Study Desk — Soft Felt Piano & Warm Analog Pads (2 Hours)",
+   "views": 10,
+   "duration": 7147,
+   "live": null
+  },
+  {
+   "id": "Ck_eiuKiiAY",
+   "title": "Snowfall Study Desk — Warm Electric Piano & Restrained Guitar (2 Hours)",
+   "views": 46,
+   "duration": 7320,
+   "live": null
+  },
+  {
+   "id": "rcabBKPVGmI",
+   "title": "Sunday Reset — Warm Rhodes & Acoustic Harmonics for Deep Planning (2 Hours)",
+   "views": 2,
+   "duration": 7318,
+   "live": null
+  },
+  {
+   "id": "o4vARY2ObyQ",
+   "title": "Two Hours of Calm Focus — Warm Felt Piano & Coastal Pads (No Vocals) | Morntide",
+   "views": 22,
+   "duration": 7291,
+   "live": null
+  },
+  {
+   "id": "-tKelIWHYwM",
+   "title": "Deep Work Sprint Vol. 4 — 2 Hours of Warm Rhodes & Muted Guitar (No Vocals) | Morntide",
+   "views": 17,
+   "duration": 7318,
+   "live": null
+  },
+  {
+   "id": "r9khqe4S4Ug",
+   "title": "Restrained Guitar & Warm Analog Pads for Deep Writing and Long Drafts (2 Hours)",
+   "views": 38,
+   "duration": 7191,
+   "live": null
+  },
+  {
+   "id": "hCEfCBbnQvo",
+   "title": "Felt Piano & Muted Rhodes for Two Hours of Morning Coding and Study",
+   "views": 43,
+   "duration": 7270,
+   "live": null
+  },
+  {
+   "id": "lTUfTkXYYAE",
+   "title": "Electric Piano & Restrained Guitar — 2 Hours of Deep Work Focus Music (No Vocals) | Morntide",
+   "views": 46,
+   "duration": 7216,
+   "live": null
+  },
+  {
+   "id": "JecIfJ19IgA",
+   "title": "Why You Procrastinate Even When You Care (And 4 Ways to Break the Loop) | Morntide Focus Lab",
+   "views": 17,
+   "duration": 506,
+   "live": null
+  },
+  {
+   "id": "2TQeCPvbjLI",
+   "title": "Why Your Brain Chooses Distraction Over Deep Work (The Dopamine Loop) | Morntide Focus Lab",
+   "views": 7,
+   "duration": 501,
+   "live": null
+  },
+  {
+   "id": "v77LXIspISY",
+   "title": "Why Your Brain Won't Focus (And 5 Science-Backed Ways to Fix It) | Morntide Focus Lab",
+   "views": 3,
+   "duration": 506,
+   "live": null
+  },
+  {
+   "id": "Zite4mNEgIc",
+   "title": "Deep Focus Instrumental Music — 1 Hour Coastal Morning Flow for Work & Study | Morntide",
+   "views": 43,
+   "duration": 3624,
+   "live": null
+  },
+  {
+   "id": "jzd0_1nZw1o",
+   "title": "Can't Focus Today? Try This Birdsong & Piano Session",
+   "views": 6,
+   "duration": 3067,
+   "live": null
+  },
+  {
+   "id": "FNnV17v2EWc",
+   "title": "Can't Stay Focused? Study With This Felt Piano Hour",
+   "views": 1,
+   "duration": 4255,
+   "live": null
+  },
+  {
+   "id": "I16A-_kPbvY",
+   "title": "Can Bachata Lo-Fi Make Your Night Feel Like Santo Domingo?",
+   "views": 2,
+   "duration": 1659,
+   "live": null
+  },
+  {
+   "id": "9WnStgjc3bQ",
+   "title": "Can Merengue Lo-Fi Actually Help You Focus?",
+   "views": 26,
+   "duration": 915,
+   "live": null
+  },
+  {
+   "id": "R2rgrxRU0ro",
+   "title": "Late-Night Coding Flow: 3 Hours of Soft Electronic Ambient, No Lyrics",
+   "views": 14,
+   "duration": 10801,
+   "live": null
+  },
+  {
+   "id": "ZMyAJdQBQSs",
+   "title": "Get Work Done  Cozy Autumn Lofi for Deep Focus",
+   "views": 5,
+   "duration": 3688,
+   "live": null
+  },
+  {
+   "id": "tkMY70rFDqA",
+   "title": "Autumn Cabin Piano Ambience for Deep Concentration (2 Hours)",
+   "views": 42,
+   "duration": 7567,
+   "live": null
+  },
+  {
+   "id": "s-IjylbAUDY",
+   "title": "Deep Work Ambience: 2 Hours of Ocean Waves on a Rocky Cliff | Morntide",
+   "views": 51,
+   "duration": 7201,
+   "live": null
+  },
+  {
+   "id": "uHdbPDJkfGs",
+   "title": "An 8-Hour Workday of Calm Ambient Pads (Pink Noise Underneath)",
+   "views": 3,
+   "duration": 28801,
+   "live": null
+  },
+  {
+   "id": "DnELf6IoANQ",
+   "title": "Lost in the Rainforest: 8 Hours of Nighttime Rain Sounds",
+   "views": 35,
+   "duration": 28801,
+   "live": null
+  },
+  {
+   "id": "U78G7IYZ51o",
+   "title": "The Spa Room: 8 Hours of Ambient Singing Bowls for Stress Relief",
+   "views": 33,
+   "duration": 29101,
+   "live": null
+  },
+  {
+   "id": "-CZW0rGHg5o",
+   "title": "8 Hours of Ocean Waves | The Perfect Night for Deep Sleep",
+   "views": 39,
+   "duration": 29101,
+   "live": null
+  },
+  {
+   "id": "c72ld4iNns8",
+   "title": "Music to Work In — A 3-Hour Instrumental Block for Coding & Study",
+   "views": 34,
+   "duration": 10801,
+   "live": null
+  },
+  {
+   "id": "FDCP-FRQ_GU",
+   "title": "One Hour of Quiet Focus: First Light Sessions",
+   "views": 94,
+   "duration": 3655,
+   "live": null
+  },
+  {
+   "id": "M_ZMGE9oTjE",
+   "title": "Deep Channel — Calm Pads and a Gentle Pulse for an Hour of Coding",
+   "views": 15,
+   "duration": 3546,
+   "live": null
+  },
+  {
+   "id": "ZiRfM8u5-oA",
+   "title": "Still Tide: Ambient Beds for Reading, Problem Sets and Long Drafts (1 Hr)",
+   "views": 126,
+   "duration": 3851,
+   "live": null
+  },
+  {
+   "id": "GDv_AyRAm78",
+   "title": "Night Calm | 1 Hour 53 Minutes Deep Sleep Ambient | Morntide",
+   "views": 75,
+   "duration": 6817,
+   "live": null
+  },
+  {
+   "id": "hSRa7ejUPRM",
+   "title": "1 Hour of Morning Piano | Pure Focus for Your Best Work",
+   "views": 56,
+   "duration": 3504,
+   "live": null
+  },
+  {
+   "id": "64tyeo8LkDM",
+   "title": "Quiet Pool: 53 Minutes of Ambient Sleep Music",
+   "views": 171,
+   "duration": 3200,
+   "live": null
+  },
+  {
+   "id": "uPqitC0mm4g",
+   "title": "Rise and Focus | 2 Hours of Warm Morning Music for Deep Work",
+   "views": 377,
+   "duration": 7928,
+   "live": null
+  },
+  {
+   "id": "L11Hc6Jc1SA",
+   "title": "Morntide Sessions | 2 Hours of Deep Work Focus Music",
+   "views": 1100,
+   "duration": 6715,
+   "live": null
+  },
+  {
+   "id": "MPDy0P-CVc0",
+   "title": "Electric Piano & Restrained Guitar for One Uninterrupted Work Hour",
+   "views": 9300,
+   "duration": 3997,
+   "live": null
+  }
+ ],
  "streams": [
+  {
+   "id": "BnGnBqsXgS4",
+   "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
+   "views": 24,
+   "duration": 35099,
+   "live": "was_live",
+   "tag": null
+  },
   {
    "id": "uHEwmw5RGkg",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 8,
+   "views": 12,
    "duration": 35098,
    "live": "was_live",
    "tag": null
@@ -17,7 +264,7 @@
   {
    "id": "1zuwziVv4jc",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 17,
+   "views": 19,
    "duration": 35099,
    "live": "was_live",
    "tag": null
@@ -76,7 +323,7 @@
     "Tidal": "https://tidal.com/browse/album/575200310",
     "Deezer": "https://www.deezer.com/album/1136456621"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 1. Opening Bowls",
@@ -91,7 +338,7 @@
     "Deezer": "https://www.deezer.com/album/1113080482",
     "HyperFollow": "https://distrokid.com/hyperfollow/morntide/spa-bowls"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 2. Warm Light",
@@ -105,7 +352,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 3. Deep Stillness",
@@ -119,7 +366,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 4. Morning Garden",
@@ -133,7 +380,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 5. Cedar Room",
@@ -147,7 +394,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 6. Open Sky",
@@ -161,7 +408,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 7. Evening Stone",
@@ -175,7 +422,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 8. Floating",
@@ -189,7 +436,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 9. Golden Hour",
@@ -203,7 +450,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Spa Bowls (album) - 10. Closing Circle",
@@ -217,7 +464,7 @@
     "Tidal": "https://listen.tidal.com/album/566955765",
     "Deezer": "https://www.deezer.com/album/1113080482"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Deep Focus Coding",
@@ -232,7 +479,7 @@
     "Tidal": "https://listen.tidal.com/album/571569019",
     "Deezer": "https://www.deezer.com/album/1126317411"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Deep Channel",
@@ -246,7 +493,7 @@
     "Tidal": "https://tidal.com/browse/track/564226408",
     "Deezer": "https://www.deezer.com/album/1106728412"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Deep Work",
@@ -260,7 +507,7 @@
     "Tidal": "https://tidal.com/browse/track/564226044",
     "Deezer": "https://www.deezer.com/album/1106728822"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "First Light on the Water",
@@ -274,7 +521,7 @@
     "Tidal": "https://tidal.com/browse/track/564226050",
     "Deezer": "https://www.deezer.com/album/1106729192"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   },
   {
    "title": "Music for Coding",
@@ -287,12 +534,12 @@
     "Amazon": "https://music.amazon.com/albums/B0HL4V9HSV?trackAsin=B0HL4SN7G3",
     "Deezer": "https://www.deezer.com/album/1107412192"
    },
-   "checked": "2026-12-10 09:55 ET"
+   "checked": "2026-12-17 09:50 ET"
   }
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-17)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-18)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
