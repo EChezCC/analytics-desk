@@ -1,14 +1,14 @@
 {
- "fetched": "2026-12-18T05:50-05:00",
+ "fetched": "2026-12-19T05:47-05:00",
  "subs_public": null,
- "studio_day": "2026-12-18",
- "subs_studio": 505,
- "earn": 992,
+ "studio_day": "2026-12-19",
+ "subs_studio": 506,
+ "earn": 994,
  "uploads": [
   {
    "id": "GrIhjz2Opgc",
    "title": "Rainy Window Study Desk — Soft Felt Piano & Warm Analog Pads (2 Hours)",
-   "views": 10,
+   "views": 17,
    "duration": 7147,
    "live": null
   },
@@ -50,7 +50,7 @@
   {
    "id": "hCEfCBbnQvo",
    "title": "Felt Piano & Muted Rhodes for Two Hours of Morning Coding and Study",
-   "views": 43,
+   "views": 44,
    "duration": 7270,
    "live": null
   },
@@ -246,9 +246,17 @@
  ],
  "streams": [
   {
+   "id": "t9ozLCRD_94",
+   "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
+   "views": 25,
+   "duration": 35095,
+   "live": "was_live",
+   "tag": null
+  },
+  {
    "id": "BnGnBqsXgS4",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 24,
+   "views": 26,
    "duration": 35099,
    "live": "was_live",
    "tag": null
@@ -256,7 +264,7 @@
   {
    "id": "uHEwmw5RGkg",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 12,
+   "views": 13,
    "duration": 35098,
    "live": "was_live",
    "tag": null
@@ -539,7 +547,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-18)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-19)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

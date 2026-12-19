@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-20",
-  "end": "2026-12-17"
+  "start": "2026-11-21",
+  "end": "2026-12-18"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 128,
-  "sessions": 154,
-  "pageviews": 188,
+  "users": 131,
+  "sessions": 158,
+  "pageviews": 196,
   "daily": [
-   {
-    "day": "2026-11-20",
-    "users": 2,
-    "sessions": 2,
-    "pageviews": 2
-   },
    {
     "day": "2026-11-21",
     "users": 5,
@@ -177,18 +171,24 @@
     "users": 1,
     "sessions": 1,
     "pageviews": 1
+   },
+   {
+    "day": "2026-12-18",
+    "users": 5,
+    "sessions": 6,
+    "pageviews": 10
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 72,
-    "users": 67
+    "views": 71,
+    "users": 66
    },
    {
     "page": "/es/",
-    "views": 44,
-    "users": 30
+    "views": 50,
+    "users": 34
    },
    {
     "page": "/es/player/",
@@ -211,19 +211,19 @@
     "users": 3
    },
    {
+    "page": "/es/releases/salsa-baul/",
+    "views": 4,
+    "users": 4
+   },
+   {
     "page": "/historia-de-la-musica/",
     "views": 4,
     "users": 1
    },
    {
-    "page": "/es/releases/salsa-baul/",
+    "page": "/es/playlists/",
     "views": 3,
     "users": 3
-   },
-   {
-    "page": "/es/playlists/",
-    "views": 2,
-    "users": 2
    },
    {
     "page": "/es/releases/rubby-perez-en-mix/",
@@ -234,15 +234,15 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 86
+    "sessions": 88
    },
    {
     "channel": "Organic Video",
-    "sessions": 34
+    "sessions": 37
    },
    {
     "channel": "Organic Search",
-    "sessions": 25
+    "sessions": 24
    },
    {
     "channel": "Organic Social",
@@ -251,22 +251,28 @@
   ]
  },
  "ga4_raw": {
-  "users": 133,
-  "sessions": 159,
-  "pageviews": 193
+  "users": 136,
+  "sessions": 163,
+  "pageviews": 201
  },
- "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (623 paths)",
+ "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (627 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 11,
-  "impressions": 529,
+  "clicks": 12,
+  "impressions": 553,
   "top_queries": [
+   {
+    "query": "2000 bachata",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 17
+   },
    {
     "query": "bachata 1999",
     "clicks": 0,
-    "impressions": 1,
-    "position": 19
+    "impressions": 2,
+    "position": 17.5
    },
    {
     "query": "bachata 2000",
@@ -277,8 +283,14 @@
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 15,
-    "position": 28.6
+    "impressions": 16,
+    "position": 28.1
+   },
+   {
+    "query": "bachatas de los 90",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 10
    },
    {
     "query": "bachatas de los 90 y 2000",
@@ -309,18 +321,6 @@
     "clicks": 0,
     "impressions": 1,
     "position": 4
-   },
-   {
-    "query": "heavy mambo",
-    "clicks": 0,
-    "impressions": 2,
-    "position": 9.5
-   },
-   {
-    "query": "lyrics clasicos del merengue de los 80 y 90 video mix - walter dj project walter dj project",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 16
    }
   ]
  }

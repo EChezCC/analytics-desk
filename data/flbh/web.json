@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-20",
-  "end": "2026-12-17"
+  "start": "2026-11-21",
+  "end": "2026-12-18"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 506,
-  "sessions": 506,
-  "pageviews": 531,
+  "users": 518,
+  "sessions": 520,
+  "pageviews": 546,
   "daily": [
-   {
-    "day": "2026-11-20",
-    "users": 19,
-    "sessions": 19,
-    "pageviews": 19
-   },
    {
     "day": "2026-11-21",
     "users": 17,
@@ -177,13 +171,19 @@
     "users": 12,
     "sessions": 12,
     "pageviews": 12
+   },
+   {
+    "day": "2026-12-18",
+    "users": 31,
+    "sessions": 32,
+    "pageviews": 34
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 28,
-    "users": 27
+    "views": 29,
+    "users": 28
    },
    {
     "page": "/radar/",
@@ -202,11 +202,16 @@
    },
    {
     "page": "/tides/",
-    "views": 6,
-    "users": 6
+    "views": 7,
+    "users": 7
    },
    {
     "page": "/destinations/",
+    "views": 5,
+    "users": 5
+   },
+   {
+    "page": "/plan/",
     "views": 5,
     "users": 5
    },
@@ -221,11 +226,6 @@
     "users": 4
    },
    {
-    "page": "/plan/",
-    "views": 3,
-    "users": 3
-   },
-   {
     "page": "/ramps/broward/coxs-landing-15th-street-boat-ramp",
     "views": 3,
     "users": 3
@@ -234,11 +234,11 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 428
+    "sessions": 444
    },
    {
     "channel": "Organic Search",
-    "sessions": 72
+    "sessions": 70
    },
    {
     "channel": "AI Assistant",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 527,
-  "sessions": 529,
-  "pageviews": 560
+  "users": 539,
+  "sessions": 543,
+  "pageviews": 575
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 1,
-  "impressions": 161,
+  "impressions": 166,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
