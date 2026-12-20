@@ -1,8 +1,8 @@
 {
  "domain": "morntidemusic.com",
  "range": {
-  "start": "2026-11-21",
-  "end": "2026-12-18"
+  "start": "2026-11-22",
+  "end": "2026-12-19"
  },
  "ga4_note": "Admin API lookup unavailable (Admin API 403); using seo-api configured ID 558780885 (name not verified)",
  "ga4_property": "558780885",
@@ -75,14 +75,14 @@
    {
     "query": "morningtide music happy alarm clock",
     "clicks": 0,
-    "impressions": 5,
-    "position": 8
+    "impressions": 4,
+    "position": 7.5
    },
    {
     "query": "morntide",
     "clicks": 0,
-    "impressions": 15,
-    "position": 1.7
+    "impressions": 17,
+    "position": 1.6
    },
    {
     "query": "spa bowls",

@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-21",
-  "end": "2026-12-18"
+  "start": "2026-11-22",
+  "end": "2026-12-19"
  },
  "ga4_property": "558598980",
  "ga4": {
   "users": 131,
-  "sessions": 158,
-  "pageviews": 196,
+  "sessions": 159,
+  "pageviews": 197,
   "daily": [
-   {
-    "day": "2026-11-21",
-    "users": 5,
-    "sessions": 5,
-    "pageviews": 5
-   },
    {
     "day": "2026-11-22",
     "users": 2,
@@ -177,6 +171,12 @@
     "users": 5,
     "sessions": 6,
     "pageviews": 10
+   },
+   {
+    "day": "2026-12-19",
+    "users": 5,
+    "sessions": 6,
+    "pageviews": 6
    }
   ],
   "top_pages": [
@@ -187,8 +187,8 @@
    },
    {
     "page": "/es/",
-    "views": 50,
-    "users": 34
+    "views": 53,
+    "users": 36
    },
    {
     "page": "/es/player/",
@@ -202,8 +202,8 @@
    },
    {
     "page": "/es/releases/cumbia-mix-2026/",
-    "views": 7,
-    "users": 5
+    "views": 6,
+    "users": 4
    },
    {
     "page": "/es/historia-de-la-musica/",
@@ -227,52 +227,52 @@
    },
    {
     "page": "/es/releases/rubby-perez-en-mix/",
-    "views": 2,
-    "users": 2
+    "views": 3,
+    "users": 3
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 88
+    "sessions": 87
    },
    {
     "channel": "Organic Video",
-    "sessions": 37
+    "sessions": 39
    },
    {
     "channel": "Organic Search",
-    "sessions": 24
+    "sessions": 23
    },
    {
     "channel": "Organic Social",
-    "sessions": 9
+    "sessions": 10
    }
   ]
  },
  "ga4_raw": {
   "users": 136,
-  "sessions": 163,
-  "pageviews": 201
+  "sessions": 164,
+  "pageviews": 202
  },
- "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (627 paths)",
+ "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (639 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 12,
-  "impressions": 553,
+  "clicks": 11,
+  "impressions": 581,
   "top_queries": [
    {
     "query": "2000 bachata",
     "clicks": 0,
-    "impressions": 1,
-    "position": 17
+    "impressions": 2,
+    "position": 16
    },
    {
     "query": "bachata 1999",
     "clicks": 0,
-    "impressions": 2,
-    "position": 17.5
+    "impressions": 3,
+    "position": 16.3
    },
    {
     "query": "bachata 2000",
@@ -283,8 +283,14 @@
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 16,
-    "position": 28.1
+    "impressions": 18,
+    "position": 27.3
+   },
+   {
+    "query": "bachata moderna",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 9
    },
    {
     "query": "bachatas de los 90",
@@ -313,14 +319,8 @@
    {
     "query": "cumbia mix 2026",
     "clicks": 0,
-    "impressions": 2,
-    "position": 10
-   },
-   {
-    "query": "dj chez",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 4
+    "impressions": 3,
+    "position": 9.7
    }
   ]
  }
