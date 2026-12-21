@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-22",
-  "end": "2026-12-19"
+  "start": "2026-11-23",
+  "end": "2026-12-20"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 520,
-  "sessions": 522,
-  "pageviews": 544,
+  "users": 526,
+  "sessions": 531,
+  "pageviews": 551,
   "daily": [
-   {
-    "day": "2026-11-22",
-    "users": 14,
-    "sessions": 14,
-    "pageviews": 16
-   },
    {
     "day": "2026-11-23",
     "users": 23,
@@ -177,6 +171,12 @@
     "users": 19,
     "sessions": 19,
     "pageviews": 19
+   },
+   {
+    "day": "2026-12-20",
+    "users": 20,
+    "sessions": 23,
+    "pageviews": 23
    }
   ],
   "top_pages": [
@@ -192,7 +192,7 @@
    },
    {
     "page": "/guides/florida-channel-markers-icw",
-    "views": 10,
+    "views": 12,
     "users": 9
    },
    {
@@ -216,6 +216,11 @@
     "users": 5
    },
    {
+    "page": "/ramps/hernando/mountain-lake-public-boat-ramp",
+    "views": 5,
+    "users": 4
+   },
+   {
     "page": "/species/tarpon",
     "views": 5,
     "users": 5
@@ -224,21 +229,16 @@
     "page": "/ramps/",
     "views": 4,
     "users": 4
-   },
-   {
-    "page": "/ramps/broward/coxs-landing-15th-street-boat-ramp",
-    "views": 3,
-    "users": 3
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 451
+    "sessions": 462
    },
    {
     "channel": "Organic Search",
-    "sessions": 67
+    "sessions": 65
    },
    {
     "channel": "AI Assistant",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 545,
-  "sessions": 549,
-  "pageviews": 577
+  "users": 551,
+  "sessions": 558,
+  "pageviews": 584
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 1,
-  "impressions": 163,
+  "impressions": 167,
   "top_queries": [
    {
     "query": "10th street boat ramp sarasota",
@@ -321,10 +321,10 @@
     "position": 63.7
    },
    {
-    "query": "florida jet ski laws",
+    "query": "florida barge canal map",
     "clicks": 0,
-    "impressions": 1,
-    "position": 96
+    "impressions": 2,
+    "position": 65.5
    }
   ]
  }

@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-22",
-  "end": "2026-12-19"
+  "start": "2026-11-23",
+  "end": "2026-12-20"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 131,
-  "sessions": 159,
-  "pageviews": 197,
+  "users": 136,
+  "sessions": 163,
+  "pageviews": 201,
   "daily": [
-   {
-    "day": "2026-11-22",
-    "users": 2,
-    "sessions": 2,
-    "pageviews": 3
-   },
    {
     "day": "2026-11-23",
     "users": 2,
@@ -177,17 +171,23 @@
     "users": 5,
     "sessions": 6,
     "pageviews": 6
+   },
+   {
+    "day": "2026-12-20",
+    "users": 6,
+    "sessions": 6,
+    "pageviews": 7
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 71,
-    "users": 66
+    "views": 75,
+    "users": 70
    },
    {
     "page": "/es/",
-    "views": 53,
+    "views": 52,
     "users": 36
    },
    {
@@ -234,93 +234,93 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 87
+    "sessions": 86
    },
    {
     "channel": "Organic Video",
-    "sessions": 39
+    "sessions": 40
    },
    {
     "channel": "Organic Search",
-    "sessions": 23
+    "sessions": 25
    },
    {
     "channel": "Organic Social",
-    "sessions": 10
+    "sessions": 12
    }
   ]
  },
  "ga4_raw": {
-  "users": 136,
-  "sessions": 164,
-  "pageviews": 202
+  "users": 141,
+  "sessions": 168,
+  "pageviews": 206
  },
  "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (639 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 11,
-  "impressions": 581,
+  "clicks": 14,
+  "impressions": 652,
   "top_queries": [
    {
     "query": "2000 bachata",
     "clicks": 0,
-    "impressions": 2,
-    "position": 16
+    "impressions": 4,
+    "position": 15
    },
    {
     "query": "bachata 1999",
     "clicks": 0,
-    "impressions": 3,
-    "position": 16.3
+    "impressions": 4,
+    "position": 15.8
    },
    {
     "query": "bachata 2000",
     "clicks": 0,
-    "impressions": 1,
-    "position": 35
+    "impressions": 3,
+    "position": 21.7
    },
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 18,
-    "position": 27.3
+    "impressions": 19,
+    "position": 26.8
+   },
+   {
+    "query": "bachata de los 2000",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 6
+   },
+   {
+    "query": "bachata de los 90",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 8
    },
    {
     "query": "bachata moderna",
     "clicks": 0,
-    "impressions": 1,
-    "position": 9
+    "impressions": 3,
+    "position": 9.7
    },
    {
     "query": "bachatas de los 90",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 2,
     "position": 10
    },
    {
     "query": "bachatas de los 90 y 2000",
     "clicks": 0,
-    "impressions": 3,
-    "position": 14.3
+    "impressions": 7,
+    "position": 11.3
    },
    {
-    "query": "cl\u00e1sico de los 90",
+    "query": "bachatas viejas de los 90",
     "clicks": 0,
     "impressions": 1,
-    "position": 1
-   },
-   {
-    "query": "combo tezeta",
-    "clicks": 0,
-    "impressions": 3,
-    "position": 61.7
-   },
-   {
-    "query": "cumbia mix 2026",
-    "clicks": 0,
-    "impressions": 3,
-    "position": 9.7
+    "position": 8
    }
   ]
  }
