@@ -1,5 +1,28 @@
 [
  {
+  "day": "2026-12-22",
+  "subs": 507,
+  "subs_api_rounded": 507,
+  "earn": 1023,
+  "an7": 88.2,
+  "an28": 131.8,
+  "views7": 898,
+  "views28": 2412,
+  "channel_views": 24435,
+  "video_count": 100,
+  "channel": "@morntidemusic",
+  "channel_id": "UCjIlIYsKiIyUOVsHpItKOWA",
+  "source": "Studio eyes-on 2026-12-22 ~5:40-5:41 AM ET @morntidemusic / UCjIlIYsKiIyUOVsHpItKOWA (URL channel id + account menu; subs exact from Earn + dashboard Current subscribers (realtime_subs 507; live-count not opened); Earn, shorts90, 7d views/hours/CTR/impressions/subs_change, 28d, 28d CTR/impressions, yesterday, content top CURRENT; pull status OK) + Data API CURRENT ~5:37 AM ET",
+  "notes": "Subs 507 CURRENT Studio exact (API 507; live-count not opened). Earn 1023 CURRENT (as of Dec 17, 2026; up from 1005 as of 2026-12-16). video_count 100 CURRENT Data API (was 98). shorts90 643 CURRENT. uploads_90d 3/3 CURRENT. 7d 88.2h/898 CURRENT (Dec 15 – Dec 21, 2026, +4). 28d 131.8h/2412 CURRENT (Nov 24 – Dec 21, 2026, +7). day_views/day_watch_hours = Studio single-day for 2026-12-21 (141 / 35.6h as displayed). CTR/impressions 28d CURRENT 0.8% / 40476. 7d CTR/impressions CURRENT 0.8% / 21674. Analytics API 2026-12-14..2026-12-20 7d 45.6h/664 views, 28d 2026-11-23..2026-12-20 87.9h/2154 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). No snapshots backfilled for Nov 14–20.",
+  "shorts90": 643,
+  "ctr28": 0.8,
+  "impr28": 40476,
+  "day_views": 141,
+  "day_watch_hours": 35.6,
+  "day_date": "2026-12-21",
+  "note": "All Studio figures CURRENT 2026-12-22 (eyes-on; pull status OK); subs 507 Studio exact; Earn 1023 as of Dec 17, 2026 (up from 1005); yesterday bars for 2026-12-21"
+ },
+ {
   "day": "2026-12-21",
   "subs": 507,
   "subs_api_rounded": 507,
