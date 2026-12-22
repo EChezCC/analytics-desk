@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-23",
-  "end": "2026-12-20"
+  "start": "2026-11-24",
+  "end": "2026-12-21"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 526,
-  "sessions": 531,
-  "pageviews": 551,
+  "users": 517,
+  "sessions": 522,
+  "pageviews": 558,
   "daily": [
-   {
-    "day": "2026-11-23",
-    "users": 23,
-    "sessions": 23,
-    "pageviews": 23
-   },
    {
     "day": "2026-11-24",
     "users": 22,
@@ -177,43 +171,49 @@
     "users": 20,
     "sessions": 23,
     "pageviews": 23
+   },
+   {
+    "day": "2026-12-21",
+    "users": 14,
+    "sessions": 14,
+    "pageviews": 30
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 26,
-    "users": 26
+    "views": 28,
+    "users": 27
    },
    {
     "page": "/radar/",
-    "views": 17,
-    "users": 17
+    "views": 19,
+    "users": 18
    },
    {
     "page": "/guides/florida-channel-markers-icw",
-    "views": 12,
-    "users": 9
-   },
-   {
-    "page": "/map/",
-    "views": 7,
-    "users": 6
-   },
-   {
-    "page": "/tides/",
-    "views": 7,
-    "users": 7
+    "views": 13,
+    "users": 10
    },
    {
     "page": "/destinations/",
-    "views": 5,
-    "users": 5
+    "views": 8,
+    "users": 6
+   },
+   {
+    "page": "/map/",
+    "views": 8,
+    "users": 7
+   },
+   {
+    "page": "/tides/",
+    "views": 8,
+    "users": 8
    },
    {
     "page": "/plan/",
-    "views": 5,
-    "users": 5
+    "views": 6,
+    "users": 6
    },
    {
     "page": "/ramps/hernando/mountain-lake-public-boat-ramp",
@@ -234,18 +234,18 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 462
+    "sessions": 450
    },
    {
     "channel": "Organic Search",
-    "sessions": 65
-   },
-   {
-    "channel": "AI Assistant",
-    "sessions": 2
+    "sessions": 67
    },
    {
     "channel": "Referral",
+    "sessions": 3
+   },
+   {
+    "channel": "AI Assistant",
     "sessions": 2
    },
    {
@@ -255,17 +255,23 @@
   ]
  },
  "ga4_raw": {
-  "users": 551,
-  "sessions": 558,
-  "pageviews": 584
+  "users": 542,
+  "sessions": 549,
+  "pageviews": 591
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 1,
-  "impressions": 167,
+  "impressions": 174,
   "top_queries": [
+   {
+    "query": "1.b 2.b",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 3
+   },
    {
     "query": "10th street boat ramp sarasota",
     "clicks": 0,
@@ -319,12 +325,6 @@
     "clicks": 0,
     "impressions": 3,
     "position": 63.7
-   },
-   {
-    "query": "florida barge canal map",
-    "clicks": 0,
-    "impressions": 2,
-    "position": 65.5
    }
   ]
  }
