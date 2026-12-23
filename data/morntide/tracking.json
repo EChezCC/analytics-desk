@@ -1,14 +1,21 @@
 {
- "fetched": "2026-12-22T05:47-05:00",
+ "fetched": "2026-12-23T05:45-05:00",
  "subs_public": null,
- "studio_day": "2026-12-22",
- "subs_studio": 507,
- "earn": 1023,
+ "studio_day": "2026-12-23",
+ "subs_studio": 508,
+ "earn": 1028,
  "uploads": [
+  {
+   "id": "Ei5sEtMMuds",
+   "title": "50/10 Pomodoro Timer with Music — 2 Hours Deep Work & Study (Gentle Chimes, No Vocals)",
+   "views": 9,
+   "duration": 7266,
+   "live": null
+  },
   {
    "id": "rnM0VoOyQqg",
    "title": "Quiet Horizon — Restrained Guitar & Electric Piano for Deep Work Vol. 9 (2 Hours)",
-   "views": 19,
+   "views": 21,
    "duration": 7319,
    "live": null
   },
@@ -253,7 +260,7 @@
  ],
  "streams": [
   {
-   "id": "UxiauEpYr14",
+   "id": "HLunRTJ5s7A",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
    "views": 22,
    "duration": 35096,
@@ -261,9 +268,17 @@
    "tag": null
   },
   {
+   "id": "UxiauEpYr14",
+   "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
+   "views": 26,
+   "duration": 35096,
+   "live": "was_live",
+   "tag": null
+  },
+  {
    "id": "msj9qYn0Rjc",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 75,
+   "views": 83,
    "duration": 13036,
    "live": "was_live",
    "tag": null
@@ -271,7 +286,7 @@
   {
    "id": "RbezgkOtVf8",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 32,
+   "views": 38,
    "duration": 35098,
    "live": "was_live",
    "tag": null
@@ -279,7 +294,7 @@
   {
    "id": "t9ozLCRD_94",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 52,
+   "views": 53,
    "duration": 35095,
    "live": "was_live",
    "tag": null
@@ -578,7 +593,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-22)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-23)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-24",
-  "end": "2026-12-21"
+  "start": "2026-11-25",
+  "end": "2026-12-22"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 517,
-  "sessions": 522,
-  "pageviews": 558,
+  "users": 503,
+  "sessions": 508,
+  "pageviews": 545,
   "daily": [
-   {
-    "day": "2026-11-24",
-    "users": 22,
-    "sessions": 22,
-    "pageviews": 22
-   },
    {
     "day": "2026-11-25",
     "users": 5,
@@ -177,13 +171,19 @@
     "users": 14,
     "sessions": 14,
     "pageviews": 30
+   },
+   {
+    "day": "2026-12-22",
+    "users": 8,
+    "sessions": 8,
+    "pageviews": 9
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 28,
-    "users": 27
+    "views": 24,
+    "users": 23
    },
    {
     "page": "/radar/",
@@ -192,8 +192,8 @@
    },
    {
     "page": "/guides/florida-channel-markers-icw",
-    "views": 13,
-    "users": 10
+    "views": 14,
+    "users": 11
    },
    {
     "page": "/destinations/",
@@ -234,7 +234,7 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 450
+    "sessions": 436
    },
    {
     "channel": "Organic Search",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 542,
-  "sessions": 549,
-  "pageviews": 591
+  "users": 527,
+  "sessions": 534,
+  "pageviews": 577
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
-  "clicks": 1,
-  "impressions": 174,
+  "clicks": 2,
+  "impressions": 177,
   "top_queries": [
    {
     "query": "1.b 2.b",
