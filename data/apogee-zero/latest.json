@@ -1,0 +1,94 @@
+{
+  "day": null,
+  "generated_at": null,
+  "lane": "apogee-zero",
+  "channel": "@ApogeeZero",
+  "channel_name_seen": null,
+  "channel_url": "https://www.youtube.com/@ApogeeZero",
+  "channel_id": null,
+  "status": "pending_channel_id",
+  "identity": {
+    "check": "PENDING",
+    "method": "channel_id pending YCM confirmation of the FloridaBoatingHub channel ID after rebrand to @ApogeeZero",
+    "at": null
+  },
+  "kpis": {
+    "subs": null,
+    "subs_api_rounded": null,
+    "subs_status": "PENDING",
+    "subs_note": "No Studio or Data API reading yet. channel_id is null pending YCM confirmation; do not invent a subscriber count.",
+    "subs_last_known": null,
+    "subs_last_known_as_of": null,
+    "earn": null,
+    "earn_status": "PENDING",
+    "earn_last_known": null,
+    "earn_last_known_as_of": null,
+    "earn_target": 4000,
+    "earn_as_of": null,
+    "earn_note": "Valid 365-day public watch hours come from Studio Earn only, never the Analytics API. No reading until YCM confirms channel_id and runs the daily pull.",
+    "an7": null,
+    "views7": null,
+    "an28": null,
+    "views28": null,
+    "an7_range": null,
+    "an28_range": null,
+    "analytics_status": "PENDING",
+    "analytics_note": "No Analytics API pull until channel_id is confirmed.",
+    "day_views": null,
+    "day_watch_hours": null,
+    "day_date": null,
+    "day_status": "PENDING",
+    "channel_views": null,
+    "video_count": null,
+    "ctr_48h": null,
+    "ctr_48h_status": "PENDING",
+    "ctr_48h_note": "48h CTR is Studio-only. No reading until the first YCM daily pull after channel_id confirmation.",
+    "retention_30s": null,
+    "avd_seconds": null,
+    "avd_pct": null,
+    "retention_status": "PENDING",
+    "retention_note": "30s retention and AVD (average view duration) have no reading yet. Leave null until YCM records Studio or Analytics figures."
+  },
+  "ypp": {
+    "subs_target": 1000,
+    "subs_exact": {
+      "value": null,
+      "status": "PENDING",
+      "source": "Studio exact count (not read; channel_id pending YCM confirmation)"
+    },
+    "subs_api_rounded": {
+      "value": null,
+      "status": "PENDING",
+      "source": "Data API channels.list",
+      "note": "Rounded; never used as the exact count. No pull until channel_id is confirmed."
+    },
+    "watch_hours_target": {
+      "value": 4000,
+      "status": "PENDING",
+      "source": "Full YPP ads-tier target (1,000 subs / 4,000 valid 365-day public watch hours)"
+    },
+    "valid_public_hours": {
+      "value": null,
+      "status": "PENDING",
+      "source": "Studio Earn qualified public watch hours (365d)",
+      "as_of": null,
+      "note": "Hours = Studio Earn qualified public watch hours (365d) only, never API."
+    }
+  },
+  "revenue": {
+    "target_usd": null,
+    "target_note": "Cumulative revenue target is configurable and left null; the source brief had a stripped dollar figure, so no target is guessed.",
+    "cumulative_usd": {
+      "value": null,
+      "status": "PENDING",
+      "source": "Studio / YCM daily pull (not read; channel_id pending)",
+      "as_of": null
+    }
+  },
+  "videos": [],
+  "content_source": "Placeholder scaffold 2026-12-23. No YCM Studio pull yet. Handle @ApogeeZero, URL https://www.youtube.com/@ApogeeZero, channel_id null, status pending_channel_id.",
+  "content": [],
+  "recs": [],
+  "seeded": true,
+  "seed_note": "First files for the apogee-zero lane, scaffolded 2026-12-23 so YCM can ingest the daily YouTube pull once channel_id is confirmed. Metrics are null; no invented figures. tracking.json is omitted until channel_id is confirmed (tools/update.py skips lanes with no channel_id)."
+}
