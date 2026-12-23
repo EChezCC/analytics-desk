@@ -1,0 +1,23 @@
+{
+ "fetched": null,
+ "channel": "@ApogeeZero",
+ "handle": "@ApogeeZero",
+ "channel_id": "UCGMU27eYC8bXvGFJScRfgAA",
+ "status": "pending_oauth",
+ "subs_public": null,
+ "studio_day": null,
+ "subs_studio": null,
+ "earn": null,
+ "ypp_subs_target": 1000,
+ "ypp_watch_hours_target": 4000,
+ "revenue_target_usd": null,
+ "uploads": [],
+ "streams": [],
+ "releases": [],
+ "sources": {
+  "youtube": "pending OAuth: YouTube Data/Analytics token apogee_zero.json does not exist yet; Eric has to grant it. Public yt-dlp refresh is also skipped while this lane is absent from channels.json.",
+  "hours": "YouTube Studio Earn reading in data/apogee-zero/latest.json (no reading yet)",
+  "releases": "DistroKid Streaming Link Registry CSV"
+ },
+ "note": "Placeholder tracking.json. Known: handle @ApogeeZero, channel_id UCGMU27eYC8bXvGFJScRfgAA (YCM Studio 2026-12-22 10:07 PM ET), YPP targets 1,000 subs / 4,000 watch hours, revenue target null. Measured values left null."
+}
