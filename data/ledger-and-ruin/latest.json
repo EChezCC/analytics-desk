@@ -1,47 +1,47 @@
 {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "channel": "@FilingZero",
   "channel_name_seen": "Filing Zero",
   "lane": "ledger-and-ruin",
   "channel_id": "UCS-6nTe2OvY-DCUWZW2yCog",
   "kpis": {
-    "subs": 1407,
+    "subs": 1406,
     "subs_api_rounded": 1400,
     "subs_status": "CURRENT",
-    "subs_note": "Studio exact Current subscribers 1,407 on Filing Zero dashboard (eyes-on 2026-12-22, REPORT realtime_subs). Data API rounded 1400 stored separately as subs_api_rounded.",
+    "subs_note": "Studio exact Current subscribers 1,406 on Filing Zero dashboard (eyes-on 2026-12-23, REPORT realtime_subs). Data API rounded 1400 stored separately as subs_api_rounded.",
     "earn": 1,
-    "earn_as_of": "Dec 17, 2026",
+    "earn_as_of": "Dec 18, 2026",
     "earn_status": "CURRENT",
     "earn_target_shown_early": 3000,
     "earn_ads_tier_target_shown": 4000,
-    "earn_note": "Studio Earn eyes-on 2026-12-22 identity PASS Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog. Eligibility meter visibly shows 1 qualified watch hours (last 365 days) and 255 qualified Shorts views, as of Dec 17, 2026. Not blank. Prior desk 2026-12-21 recorded Earn 1 as of Dec 16, 2026. Early-access watch-hour bar shown 3,000; ads tier 4,000. Not an 8,000h bar.",
-    "shorts90": 255,
-    "an7": 1.1,
-    "views7": 379,
-    "an28": 4.7,
-    "views28": "2.6K",
-    "an7_range": "Dec 15 – 21, 2026",
-    "an28_range": "Nov 24 – Dec 21, 2026",
+    "earn_note": "Studio Earn eyes-on 2026-12-23 identity PASS Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog. Eligibility meter visibly shows 1 qualified watch hours (last 365 days) and 349 qualified Shorts views, as of Dec 18, 2026. Not blank. Prior desk 2026-12-22 recorded Earn 1 as of Dec 17, 2026. Early-access watch-hour bar shown 3,000; ads tier 4,000. Not an 8,000h bar.",
+    "shorts90": 349,
+    "an7": 1.2,
+    "views7": 427,
+    "an28": 4.8,
+    "views28": "2.7K",
+    "an7_range": "Dec 16 – 22, 2026",
+    "an28_range": "Nov 25 – Dec 22, 2026",
     "analytics_status": "CURRENT",
-    "day_views": 3,
-    "day_watch_hours": 0.0,
-    "day_date": "2026-12-21",
+    "day_views": 63,
+    "day_watch_hours": 0.1,
+    "day_date": "2026-12-22",
     "day_status": "CURRENT",
-    "day_note": "Studio single-day Dec 21, 2026: 3 views / 0.0 h, as recorded in today's REPORT.json (verified on ledger_day.png Dec 21, 2026 row).",
+    "day_note": "Studio single-day Dec 22, 2026: 63 views / 0.1 h, as recorded in today's REPORT.json (verified on ledger_day.png Dec 22, 2026 row).",
     "channel_views": 2610,
-    "video_count": 11,
+    "video_count": 13,
     "ctr_48h": null,
     "ctr_48h_status": "MISSING",
-    "ctr_48h_note": "Studio shows no first-48h window (eyes-on 2026-12-22); ctr_48h MISSING. Per-episode 'since uploaded (lifetime)' Reach CTR recorded in kpis.episodes_ctr_28d_window[].ctr_lifetime_pct (not 48h): 3gZUiqM2nU4: 1.0% on 289 impressions; LmdDvONPUaI: CTR not shown (impressions 73); Wcs_8EzGQk8: 1.4% on 74 impressions; J0RS8FcqP1s: 0.8% on 128 impressions; KBd0cLlWiuc: skipped (Private)",
+    "ctr_48h_note": "Studio shows no first-48h window (eyes-on 2026-12-23); ctr_48h MISSING. Per-episode 'since published (lifetime)' Reach CTR recorded in kpis.episodes_ctr_28d_window[].ctr_lifetime_pct (not 48h): 3gZUiqM2nU4: 1.0% on 289 impressions; LmdDvONPUaI: CTR not shown (impressions 76); Wcs_8EzGQk8: 1.3% on 77 impressions; J0RS8FcqP1s: 0.8% on 133 impressions; KBd0cLlWiuc: not 48h old; 8Xlbvg5HBdU: not 48h old;",
     "retention_30s": null,
     "avd_pct": null,
     "retention_status": "UNVERIFIED",
-    "retention_note": "Per-episode values in kpis.retention_by_episode (Analytics API, UNVERIFIED vs Studio). 30s retention available only for W3r_9ZILk_o 106.67%, WsD8wpU6AVU 5.0%, CHWpRKP4EYc 24.04%, 11pgKeCR2QE 24.11%, vX0sdZTLaRI 46.81%; other episodes returned 0 retention points. Channel-level retention_30s / avd_pct left null. Not treated as a retention or AVD trip.",
+    "retention_note": "Per-episode values in kpis.retention_by_episode (Analytics API, UNVERIFIED vs Studio). 30s retention available only for W3r_9ZILk_o 106.67%, WsD8wpU6AVU 5.0%, CHWpRKP4EYc 24.76%, 11pgKeCR2QE 24.11%, vX0sdZTLaRI 46.94%; other episodes returned 0 retention points. Channel-level retention_30s / avd_pct left null. Not treated as a retention or AVD trip.",
     "pivot": {
       "week": 3,
       "pivot_start": "2026-12-07",
       "week5_under_1500h": false,
-      "note": "Week 3 of the pivot (started 2026-12-07; week = days since start // 7 + 1). Week-5 collapse-pillar trigger not applicable (not yet Week 5). Earn meter visibly 1 qualified public watch hours as of Dec 17, 2026."
+      "note": "Week 3 of the pivot (started 2026-12-07; week = days since start // 7 + 1). Week-5 collapse-pillar trigger not applicable (not yet Week 5). Earn meter visibly 1 qualified public watch hours as of Dec 18, 2026."
     },
     "monetization": {
       "beehiiv": "Newsletter moved to dedicated MailerLite account 2856073 (The Filing Zero Dossier); beehiiv unused. Subscriber/click/revenue counts not in vault files: UNVERIFIED.",
@@ -65,8 +65,8 @@
         "ctr_28d_window_pct": null,
         "impressions_28d_window": null,
         "ctr_window_parse_note": null,
-        "window": "Since uploaded (lifetime) Dec 8–21, 2026; 48h window not separately shown",
-        "label": "Since uploaded (lifetime) Dec 8–21, 2026; 48h window not separately shown",
+        "window": "Since published (lifetime) Dec 9–22, 2026; 48h window not separately shown",
+        "label": "Since published (lifetime) Dec 9–22, 2026; 48h window not separately shown",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": 1.0,
         "impressions_lifetime": 289
@@ -81,11 +81,11 @@
         "ctr_28d_window_pct": null,
         "impressions_28d_window": null,
         "ctr_window_parse_note": null,
-        "window": "MISSING — Studio shows CTR '—' (lifetime)",
-        "label": "MISSING — Studio shows CTR '—' (lifetime)",
+        "window": "MISSING — Studio shows CTR '—' (Since published)",
+        "label": "MISSING — Studio shows CTR '—' (Since published)",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": 73
+        "impressions_lifetime": 76
       },
       {
         "video_id": "Wcs_8EzGQk8",
@@ -97,11 +97,11 @@
         "ctr_28d_window_pct": null,
         "impressions_28d_window": null,
         "ctr_window_parse_note": null,
-        "window": "Since uploaded (lifetime) Dec 10–21, 2026; 48h window not separately shown",
-        "label": "Since uploaded (lifetime) Dec 10–21, 2026; 48h window not separately shown",
+        "window": "Since published (lifetime) Dec 15–22, 2026; 48h window not separately shown",
+        "label": "Since published (lifetime) Dec 15–22, 2026; 48h window not separately shown",
         "video_id_note": "video_id as read on screen; Data API title matches",
-        "ctr_lifetime_pct": 1.4,
-        "impressions_lifetime": 74
+        "ctr_lifetime_pct": 1.3,
+        "impressions_lifetime": 77
       },
       {
         "video_id": "J0RS8FcqP1s",
@@ -113,25 +113,41 @@
         "ctr_28d_window_pct": null,
         "impressions_28d_window": null,
         "ctr_window_parse_note": null,
-        "window": "Since uploaded (lifetime) Dec 15–21, 2026; 48h window not separately shown",
-        "label": "Since uploaded (lifetime) Dec 15–21, 2026; 48h window not separately shown",
+        "window": "Since published (lifetime) Dec 18–22, 2026; 48h window not separately shown",
+        "label": "Since published (lifetime) Dec 18–22, 2026; 48h window not separately shown",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": 0.8,
-        "impressions_lifetime": 128
+        "impressions_lifetime": 133
       },
       {
         "video_id": "KBd0cLlWiuc",
-        "title": "Bed Bath & Beyond",
-        "published_at": "2026-12-20T14:27:19Z",
-        "published_at_note": "published_at from Data API publishedAt (UTC)",
+        "title": "The Last 10-K Bed Bath & Beyond Filed Reports $11.7 Billion in Buybacks and a Going-Concern Warning",
+        "published_at": "2026-12-22",
+        "published_at_note": "published_at as in REPORT (date only)",
         "ctr_48h": null,
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": null,
         "impressions_28d_window": null,
         "ctr_window_parse_note": null,
-        "window": "SKIPPED — Private per brief",
-        "label": "SKIPPED — Private per brief",
-        "video_id_note": "video_id as read on screen; Data API title differs ('The Last 10-K Bed Bath & Beyond Filed Reports $11.7 Billion in Buybacks and a Going-Concern Warning')",
+        "window": "not 48h old (Public Dec 22; 6 views on Content tab)",
+        "label": "not 48h old (Public Dec 22; 6 views on Content tab)",
+        "video_id_note": "video_id as read on screen; Data API title matches",
+        "ctr_lifetime_pct": null,
+        "impressions_lifetime": null
+      },
+      {
+        "video_id": "8Xlbvg5HBdU",
+        "title": "Bed Bath & Beyond's Last 10-K Reports $11.731 Billion in Buybacks #shorts",
+        "published_at": "2026-12-22",
+        "published_at_note": "published_at as in REPORT (date only)",
+        "ctr_48h": null,
+        "ctr_48h_status": "MISSING",
+        "ctr_28d_window_pct": null,
+        "impressions_28d_window": null,
+        "ctr_window_parse_note": null,
+        "window": "not 48h old",
+        "label": "not 48h old",
+        "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null
       }
@@ -148,7 +164,7 @@
         "retention_points": 100,
         "retention_30s_pct": 106.67,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.75 (30s of 40s = 0.750) x 100"
       },
       {
@@ -162,7 +178,7 @@
         "retention_points": 100,
         "retention_30s_pct": 5.0,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.68 (30s of 44s = 0.682) x 100"
       },
       {
@@ -170,13 +186,13 @@
         "title": "Starbucks Card Breakage: About $222 Million in FY2026, Per Its 10-K #shorts",
         "privacy": "public",
         "duration_sec": 40,
-        "analytics_api_views": 208,
-        "avd_pct": 45.87,
+        "analytics_api_views": 210,
+        "avd_pct": 46.29,
         "avd_status": "UNVERIFIED",
         "retention_points": 100,
-        "retention_30s_pct": 24.04,
+        "retention_30s_pct": 24.76,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.75 (30s of 40s = 0.750) x 100"
       },
       {
@@ -184,13 +200,13 @@
         "title": "Starbucks' $1.7 Billion Prepaid Balance and the Rule That Moved Breakage",
         "privacy": "public",
         "duration_sec": 803,
-        "analytics_api_views": 2,
-        "avd_pct": 2.07,
+        "analytics_api_views": 3,
+        "avd_pct": 1.94,
         "avd_status": "UNVERIFIED",
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
       {
@@ -204,7 +220,7 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
       {
@@ -218,7 +234,7 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
       {
@@ -226,13 +242,13 @@
         "title": "Costco Sold $297 Billion of Goods. Its Fee Line Is About Half of Operating Income",
         "privacy": "public",
         "duration_sec": 599,
-        "analytics_api_views": 5,
-        "avd_pct": 42.21,
+        "analytics_api_views": 6,
+        "avd_pct": 35.43,
         "avd_status": "UNVERIFIED",
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
       {
@@ -246,7 +262,7 @@
         "retention_points": 100,
         "retention_30s_pct": 24.11,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.81 (30s of 37s = 0.811) x 100"
       },
       {
@@ -260,7 +276,7 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
       {
@@ -274,7 +290,7 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
       {
@@ -282,13 +298,13 @@
         "title": "Delta's Mile Liability Is Bigger Than Its Ticket Liability #shorts",
         "privacy": "public",
         "duration_sec": 40,
-        "analytics_api_views": 820,
-        "avd_pct": 67.21,
+        "analytics_api_views": 822,
+        "avd_pct": 66.41,
         "avd_status": "UNVERIFIED",
         "retention_points": 100,
-        "retention_30s_pct": 46.81,
+        "retention_30s_pct": 46.94,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.75 (30s of 40s = 0.750) x 100"
       },
       {
@@ -302,27 +318,27 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-06..2026-12-22 (UNVERIFIED vs Studio)",
+        "source": "Analytics API ledger-retention.json range 2026-12-07..2026-12-23 (UNVERIFIED vs Studio)",
         "retention_30s_note": "no retention curve returned (0 points)"
       }
     ],
-    "episodes_ctr_28d_window_status": "CURRENT (re-read 2026-12-22 from Studio REPORT; Studio 'since uploaded (lifetime)' Reach CTR, NOT a first-48h window)"
+    "episodes_ctr_28d_window_status": "CURRENT (re-read 2026-12-23 from Studio REPORT; Studio 'since published (lifetime)' Reach CTR, NOT a first-48h window)"
   },
-  "content_source": "Studio eyes-on 2026-12-22 ~5:42-5:43 AM ET (REPORT/NOTES on disk ~5:43 AM ET; screenshots ~5:42-5:43 AM ET; REPORT read_at as written 2026-12-22T05:55:00-05:00) Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog identity PASS + Data API CURRENT. Analytics API UNVERIFIED vs Studio. Analytics hub redirected to the artist-channel analytics UI (studio.youtube.com/artist/a_ummHMotfite/...) with 'Total reach' (Official Artist Channel + Other channels toggles both on); 7d/28d/day figures are as displayed there.",
+  "content_source": "Studio eyes-on 2026-12-23 ~5:42-5:43 AM ET (REPORT/NOTES on disk ~5:43 AM ET; screenshots ~5:42-5:43 AM ET; REPORT read_at as written 2026-12-23T05:43:01-05:00) Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog identity PASS + Data API CURRENT. Analytics API UNVERIFIED vs Studio. Analytics hub redirected to the artist-channel analytics UI (studio.youtube.com/artist/a_ummHMotfite/...) with 'Total reach' (Official Artist Channel + Other channels toggles both on); 7d/28d/day figures are as displayed there.",
   "content": [],
   "recs": [],
   "seeded": false,
   "analytics_api_unverified": {
     "7d": {
-      "range": "2026-12-15..2026-12-21",
-      "views": 369,
-      "watch_hours": 1.07,
-      "subs_net": -3
+      "range": "2026-12-16..2026-12-22",
+      "views": 361,
+      "watch_hours": 1.08,
+      "subs_net": -2
     },
     "28d": {
-      "range": "2026-11-24..2026-12-21",
-      "views": 2615,
-      "watch_hours": 4.67,
+      "range": "2026-11-25..2026-12-22",
+      "views": 2621,
+      "watch_hours": 4.72,
       "subs_net": -6
     },
     "note": "Analytics API, UNVERIFIED vs Studio; not used for KPIs"
