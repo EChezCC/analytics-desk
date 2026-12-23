@@ -1,0 +1,95 @@
+{
+  "day": null,
+  "generated_at": null,
+  "lane": "apogee-zero",
+  "channel": "@ApogeeZero",
+  "channel_name_seen": null,
+  "channel_url": "https://www.youtube.com/@ApogeeZero",
+  "channel_id": "UCGMU27eYC8bXvGFJScRfgAA",
+  "status": "pending_oauth",
+  "status_note": "Channel ID confirmed by YCM. YouTube Data/Analytics API pull is pending OAuth: token apogee_zero.json does not exist yet and Eric has to grant it.",
+  "identity": {
+    "check": "PASS",
+    "method": "YCM confirmed @ApogeeZero / UCGMU27eYC8bXvGFJScRfgAA in YouTube Studio 2026-12-22 10:07 PM ET",
+    "at": "2026-12-22T22:07:00-05:00"
+  },
+  "kpis": {
+    "subs": null,
+    "subs_api_rounded": null,
+    "subs_status": "PENDING",
+    "subs_note": "No Studio or Data API reading yet. API pull is pending OAuth (apogee_zero.json missing; Eric has to grant it). Do not invent a subscriber count.",
+    "subs_last_known": null,
+    "subs_last_known_as_of": null,
+    "earn": null,
+    "earn_status": "PENDING",
+    "earn_last_known": null,
+    "earn_last_known_as_of": null,
+    "earn_target": 4000,
+    "earn_as_of": null,
+    "earn_note": "Valid 365-day public watch hours come from Studio Earn only, never the Analytics API. No reading until the first YCM daily pull after OAuth is granted.",
+    "an7": null,
+    "views7": null,
+    "an28": null,
+    "views28": null,
+    "an7_range": null,
+    "an28_range": null,
+    "analytics_status": "PENDING",
+    "analytics_note": "No Analytics API pull yet. Token apogee_zero.json does not exist; Eric has to grant YouTube Data/Analytics OAuth.",
+    "day_views": null,
+    "day_watch_hours": null,
+    "day_date": null,
+    "day_status": "PENDING",
+    "channel_views": null,
+    "video_count": null,
+    "ctr_48h": null,
+    "ctr_48h_status": "PENDING",
+    "ctr_48h_note": "48h CTR is Studio-only. No reading until the first YCM daily pull after OAuth is granted.",
+    "retention_30s": null,
+    "avd_seconds": null,
+    "avd_pct": null,
+    "retention_status": "PENDING",
+    "retention_note": "30s retention and AVD (average view duration) have no reading yet. Leave null until YCM records Studio or Analytics figures."
+  },
+  "ypp": {
+    "subs_target": 1000,
+    "subs_exact": {
+      "value": null,
+      "status": "PENDING",
+      "source": "Studio exact count (not read; API pull pending OAuth)"
+    },
+    "subs_api_rounded": {
+      "value": null,
+      "status": "PENDING",
+      "source": "Data API channels.list",
+      "note": "Rounded; never used as the exact count. No pull until apogee_zero.json OAuth is granted."
+    },
+    "watch_hours_target": {
+      "value": 4000,
+      "status": "PENDING",
+      "source": "Full YPP ads-tier target (1,000 subs / 4,000 valid 365-day public watch hours)"
+    },
+    "valid_public_hours": {
+      "value": null,
+      "status": "PENDING",
+      "source": "Studio Earn qualified public watch hours (365d)",
+      "as_of": null,
+      "note": "Hours = Studio Earn qualified public watch hours (365d) only, never API."
+    }
+  },
+  "revenue": {
+    "target_usd": null,
+    "target_note": "Cumulative revenue target is configurable and left null; the source brief had a stripped dollar figure, so no target is guessed.",
+    "cumulative_usd": {
+      "value": null,
+      "status": "PENDING",
+      "source": "Studio / YCM daily pull (not read; API pull pending OAuth)",
+      "as_of": null
+    }
+  },
+  "videos": [],
+  "content_source": "Channel ID confirmed by YCM 2026-12-22 10:07 PM ET. Handle @ApogeeZero, URL https://www.youtube.com/@ApogeeZero, channel_id UCGMU27eYC8bXvGFJScRfgAA, status pending_oauth. No Data/Analytics API pull yet: apogee_zero.json does not exist and Eric has to grant it.",
+  "content": [],
+  "recs": [],
+  "seeded": true,
+  "seed_note": "apogee-zero lane. Channel ID confirmed. Measured metrics remain null. tracking.json holds the same known identity and YPP targets with measured values null. Lane stays out of channels.json and tools/daily.sh OWN until the OAuth token exists, so tools/update.py does not refresh it."
+}
