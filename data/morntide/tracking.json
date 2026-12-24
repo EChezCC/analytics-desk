@@ -1,34 +1,34 @@
 {
- "fetched": "2026-12-23T05:45-05:00",
+ "fetched": "2026-12-24T05:42-05:00",
  "subs_public": null,
- "studio_day": "2026-12-23",
+ "studio_day": "2026-12-24",
  "subs_studio": 508,
- "earn": 1028,
+ "earn": 1037,
  "uploads": [
   {
    "id": "Ei5sEtMMuds",
    "title": "50/10 Pomodoro Timer with Music — 2 Hours Deep Work & Study (Gentle Chimes, No Vocals)",
-   "views": 9,
+   "views": 12,
    "duration": 7266,
    "live": null
   },
   {
    "id": "rnM0VoOyQqg",
-   "title": "Quiet Horizon — Restrained Guitar & Electric Piano for Deep Work Vol. 9 (2 Hours)",
-   "views": 21,
+   "title": "Deep Focus Music — 2 Hours Restrained Guitar & Electric Piano (No Vocals)",
+   "views": 24,
    "duration": 7319,
    "live": null
   },
   {
    "id": "GrIhjz2Opgc",
-   "title": "Rainy Window Study Desk — Soft Felt Piano & Warm Analog Pads (2 Hours)",
+   "title": "Coding & Study Music — 2 Hours Rainy Window & Soft Felt Piano (No Vocals)",
    "views": 14,
    "duration": 7147,
    "live": null
   },
   {
    "id": "Ck_eiuKiiAY",
-   "title": "Snowfall Study Desk — Warm Electric Piano & Restrained Guitar (2 Hours)",
+   "title": "Deep Work Music — 2 Hours Electric Piano & Guitar in a Snowy Cabin (No Vocals)",
    "views": 46,
    "duration": 7320,
    "live": null
@@ -42,8 +42,8 @@
   },
   {
    "id": "o4vARY2ObyQ",
-   "title": "Two Hours of Calm Focus — Warm Felt Piano & Coastal Pads (No Vocals) | Morntide",
-   "views": 25,
+   "title": "Study Music — 2 Hours Calm Felt Piano for Deep Focus & Reading (No Vocals)",
+   "views": 26,
    "duration": 7291,
    "live": null
   },
@@ -262,7 +262,7 @@
   {
    "id": "HLunRTJ5s7A",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 22,
+   "views": 23,
    "duration": 35096,
    "live": "was_live",
    "tag": null
@@ -270,7 +270,7 @@
   {
    "id": "UxiauEpYr14",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 26,
+   "views": 28,
    "duration": 35096,
    "live": "was_live",
    "tag": null
@@ -278,7 +278,7 @@
   {
    "id": "msj9qYn0Rjc",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 83,
+   "views": 92,
    "duration": 13036,
    "live": "was_live",
    "tag": null
@@ -286,7 +286,7 @@
   {
    "id": "RbezgkOtVf8",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 38,
+   "views": 40,
    "duration": 35098,
    "live": "was_live",
    "tag": null
@@ -302,7 +302,7 @@
   {
    "id": "BnGnBqsXgS4",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 30,
+   "views": 31,
    "duration": 35099,
    "live": "was_live",
    "tag": null
@@ -310,7 +310,7 @@
   {
    "id": "uHEwmw5RGkg",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 14,
+   "views": 15,
    "duration": 35098,
    "live": "was_live",
    "tag": null
@@ -593,7 +593,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-23)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-24)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

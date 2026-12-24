@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-25",
-  "end": "2026-12-22"
+  "start": "2026-11-26",
+  "end": "2026-12-23"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 503,
-  "sessions": 508,
-  "pageviews": 545,
+  "users": 506,
+  "sessions": 511,
+  "pageviews": 548,
   "daily": [
-   {
-    "day": "2026-11-25",
-    "users": 5,
-    "sessions": 5,
-    "pageviews": 5
-   },
    {
     "day": "2026-11-26",
     "users": 12,
@@ -177,13 +171,19 @@
     "users": 8,
     "sessions": 8,
     "pageviews": 9
+   },
+   {
+    "day": "2026-12-23",
+    "users": 8,
+    "sessions": 8,
+    "pageviews": 8
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 24,
-    "users": 23
+    "views": 25,
+    "users": 24
    },
    {
     "page": "/radar/",
@@ -192,8 +192,8 @@
    },
    {
     "page": "/guides/florida-channel-markers-icw",
-    "views": 14,
-    "users": 11
+    "views": 15,
+    "users": 12
    },
    {
     "page": "/destinations/",
@@ -216,11 +216,6 @@
     "users": 6
    },
    {
-    "page": "/ramps/hernando/mountain-lake-public-boat-ramp",
-    "views": 5,
-    "users": 4
-   },
-   {
     "page": "/species/tarpon",
     "views": 5,
     "users": 5
@@ -229,16 +224,21 @@
     "page": "/ramps/",
     "views": 4,
     "users": 4
+   },
+   {
+    "page": "/ramps/hernando/mountain-lake-public-boat-ramp",
+    "views": 4,
+    "users": 3
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 436
+    "sessions": 440
    },
    {
     "channel": "Organic Search",
-    "sessions": 67
+    "sessions": 66
    },
    {
     "channel": "Referral",
@@ -255,9 +255,9 @@
   ]
  },
  "ga4_raw": {
-  "users": 527,
-  "sessions": 534,
-  "pageviews": 577
+  "users": 531,
+  "sessions": 538,
+  "pageviews": 581
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
