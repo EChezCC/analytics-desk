@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-26",
-  "end": "2026-12-23"
+  "start": "2026-11-27",
+  "end": "2026-12-24"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 141,
-  "sessions": 164,
-  "pageviews": 194,
+  "users": 137,
+  "sessions": 155,
+  "pageviews": 186,
   "daily": [
-   {
-    "day": "2026-11-26",
-    "users": 8,
-    "sessions": 14,
-    "pageviews": 14
-   },
    {
     "day": "2026-11-27",
     "users": 7,
@@ -177,18 +171,24 @@
     "users": 4,
     "sessions": 4,
     "pageviews": 5
+   },
+   {
+    "day": "2026-12-24",
+    "users": 4,
+    "sessions": 5,
+    "pageviews": 6
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 70,
-    "users": 68
+    "views": 68,
+    "users": 67
    },
    {
     "page": "/es/",
-    "views": 57,
-    "users": 40
+    "views": 50,
+    "users": 34
    },
    {
     "page": "/es/releases/cumbia-originals-mix-2026/",
@@ -202,8 +202,8 @@
    },
    {
     "page": "/es/releases/cumbia-mix-2026/",
-    "views": 6,
-    "users": 4
+    "views": 7,
+    "users": 5
    },
    {
     "page": "/es/releases/salsa-baul/",
@@ -221,32 +221,36 @@
     "users": 3
    },
    {
-    "page": "/releases/salsa-baul/",
+    "page": "/es/releases/salsa-romantica-mix-2026/",
     "views": 3,
     "users": 3
    },
    {
-    "page": "/es/mixes/",
-    "views": 2,
-    "users": 2
+    "page": "/releases/salsa-baul/",
+    "views": 3,
+    "users": 3
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 85
+    "sessions": 79
    },
    {
     "channel": "Organic Video",
-    "sessions": 40
+    "sessions": 34
    },
    {
     "channel": "Organic Search",
-    "sessions": 28
+    "sessions": 30
    },
    {
     "channel": "Organic Social",
     "sessions": 10
+   },
+   {
+    "channel": "Referral",
+    "sessions": 1
    },
    {
     "channel": "Unassigned",
@@ -255,16 +259,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 146,
-  "sessions": 169,
-  "pageviews": 199
+  "users": 142,
+  "sessions": 160,
+  "pageviews": 191
  },
  "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (647 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
   "clicks": 17,
-  "impressions": 832,
+  "impressions": 891,
   "top_queries": [
    {
     "query": "bachatas de los 90 y 2000",
@@ -273,10 +277,16 @@
     "position": 9
    },
    {
+    "query": "2000",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 4
+   },
+   {
     "query": "2000 bachata",
     "clicks": 0,
-    "impressions": 7,
-    "position": 15
+    "impressions": 8,
+    "position": 14.8
    },
    {
     "query": "all night service",
@@ -287,8 +297,8 @@
    {
     "query": "bachata 1999",
     "clicks": 0,
-    "impressions": 7,
-    "position": 14.4
+    "impressions": 8,
+    "position": 14.6
    },
    {
     "query": "bachata 2000",
@@ -299,8 +309,8 @@
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 25,
-    "position": 24.5
+    "impressions": 27,
+    "position": 23.9
    },
    {
     "query": "bachata 2026 romeo santos",
@@ -317,14 +327,8 @@
    {
     "query": "bachata de los 90",
     "clicks": 0,
-    "impressions": 1,
+    "impressions": 3,
     "position": 8
-   },
-   {
-    "query": "bachata groups 2000",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 18
    }
   ]
  }

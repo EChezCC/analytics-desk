@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-11-26",
-  "end": "2026-12-23"
+  "start": "2026-11-27",
+  "end": "2026-12-24"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 506,
-  "sessions": 511,
-  "pageviews": 548,
+  "users": 501,
+  "sessions": 506,
+  "pageviews": 543,
   "daily": [
-   {
-    "day": "2026-11-26",
-    "users": 12,
-    "sessions": 12,
-    "pageviews": 12
-   },
    {
     "day": "2026-11-27",
     "users": 20,
@@ -177,13 +171,19 @@
     "users": 8,
     "sessions": 8,
     "pageviews": 8
+   },
+   {
+    "day": "2026-12-24",
+    "users": 7,
+    "sessions": 7,
+    "pageviews": 7
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 25,
-    "users": 24
+    "views": 26,
+    "users": 25
    },
    {
     "page": "/radar/",
@@ -196,11 +196,6 @@
     "users": 12
    },
    {
-    "page": "/destinations/",
-    "views": 8,
-    "users": 6
-   },
-   {
     "page": "/map/",
     "views": 8,
     "users": 7
@@ -209,6 +204,11 @@
     "page": "/tides/",
     "views": 8,
     "users": 8
+   },
+   {
+    "page": "/destinations/",
+    "views": 7,
+    "users": 5
    },
    {
     "page": "/plan/",
@@ -234,11 +234,11 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 440
+    "sessions": 434
    },
    {
     "channel": "Organic Search",
-    "sessions": 66
+    "sessions": 67
    },
    {
     "channel": "Referral",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 531,
-  "sessions": 538,
-  "pageviews": 581
+  "users": 526,
+  "sessions": 533,
+  "pageviews": 576
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10531 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 2,
-  "impressions": 177,
+  "impressions": 186,
   "top_queries": [
    {
     "query": "1.b 2.b",
