@@ -1,5 +1,38 @@
 [
   {
+    "day": "2026-12-25",
+    "subs": 55,
+    "subs_api_rounded": 55,
+    "subs_last_known": 55,
+    "subs_last_known_as_of": "2026-12-25",
+    "earn": 1,
+    "earn_last_known": null,
+    "earn_as_of": "Dec 20, 2026",
+    "an7": 53.83,
+    "views7": 12028,
+    "an28": 81.2,
+    "views28": 19461,
+    "day_views": 42,
+    "day_watch_hours": 0.17,
+    "day_date": "2026-12-22",
+    "public_views": {
+      "JuR220Ap__k": 106,
+      "386-QgZBaUo": 35,
+      "ZZjy0XiZJfU": 14,
+      "Ns-2rJ8NAaM": 111,
+      "cpQQCQ_kXgc": 90,
+      "5BiAg3nPdY8": 104,
+      "0A8gERAJP68": 28,
+      "bVi5gXjoCmc": 146
+    },
+    "spend_mtd_usd": 11.0,
+    "cumulative_revenue_usd": 0.0,
+    "channel": "@ericchez",
+    "channel_id": "UCapWr118A30WV240rJzaELw",
+    "lane": "ericchez-ai",
+    "source": "Data API + Analytics API (through 2026-12-22); Studio read; vault scoreboard"
+  },
+  {
     "day": "2026-12-24",
     "subs": 55,
     "subs_api_rounded": 55,
