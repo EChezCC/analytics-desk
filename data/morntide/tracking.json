@@ -1,14 +1,14 @@
 {
- "fetched": "2026-12-25T05:43-05:00",
+ "fetched": "2026-12-26T05:54-05:00",
  "subs_public": null,
- "studio_day": "2026-12-25",
+ "studio_day": "2026-12-26",
  "subs_studio": 508,
- "earn": 1045,
+ "earn": 1081,
  "uploads": [
   {
    "id": "d_d4jokhni8",
    "title": "2 Hours of Electric Piano & Guitar for Deep Work — Cozy Winter Cabin (No Vocals)",
-   "views": 6,
+   "views": 8,
    "duration": 7150,
    "live": null
   },
@@ -267,9 +267,17 @@
  ],
  "streams": [
   {
+   "id": "8vU4nYm0Ccs",
+   "title": "Study With Me Live — 50/10 Pomodoro Timer · Cozy Winter Cabin (Felt Piano, No Talking)",
+   "views": 25,
+   "duration": 40496,
+   "live": "was_live",
+   "tag": null
+  },
+  {
    "id": "5hL3oKJQmxI",
    "title": "ADHD Deep Focus Live — 50/10 Pomodoro Timer · Quiet Felt Piano (No Talking)",
-   "views": 28,
+   "views": 32,
    "duration": 40345,
    "live": "was_live",
    "tag": null
@@ -277,7 +285,7 @@
   {
    "id": "HLunRTJ5s7A",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 23,
+   "views": 25,
    "duration": 35096,
    "live": "was_live",
    "tag": null
@@ -309,7 +317,7 @@
   {
    "id": "t9ozLCRD_94",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 53,
+   "views": 54,
    "duration": 35095,
    "live": "was_live",
    "tag": null
@@ -608,7 +616,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-25)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-26)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
