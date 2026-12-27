@@ -1,9 +1,9 @@
 {
- "fetched": "2026-12-26T05:54-05:00",
+ "fetched": "2026-12-27T05:49-05:00",
  "subs_public": null,
- "studio_day": "2026-12-26",
+ "studio_day": "2026-12-27",
  "subs_studio": 508,
- "earn": 1081,
+ "earn": 1087,
  "uploads": [
   {
    "id": "d_d4jokhni8",
@@ -57,7 +57,7 @@
   {
    "id": "-tKelIWHYwM",
    "title": "Deep Work Sprint Vol. 4 — 2 Hours of Warm Rhodes & Muted Guitar (No Vocals) | Morntide",
-   "views": 18,
+   "views": 20,
    "duration": 7318,
    "live": null
   },
@@ -71,7 +71,7 @@
   {
    "id": "hCEfCBbnQvo",
    "title": "Felt Piano & Muted Rhodes for Two Hours of Morning Coding and Study",
-   "views": 44,
+   "views": 46,
    "duration": 7270,
    "live": null
   },
@@ -99,7 +99,7 @@
   {
    "id": "v77LXIspISY",
    "title": "Why Your Brain Won't Focus (And 5 Science-Backed Ways to Fix It) | Morntide Focus Lab",
-   "views": 4,
+   "views": 5,
    "duration": 506,
    "live": null
   },
@@ -267,9 +267,17 @@
  ],
  "streams": [
   {
+   "id": "zuJsjC2rYO0",
+   "title": "Coding & Study Music Live — 50/10 Pomodoro Timer · Rainy Night Desk (No Vocals)",
+   "views": 20,
+   "duration": 40496,
+   "live": "was_live",
+   "tag": null
+  },
+  {
    "id": "8vU4nYm0Ccs",
    "title": "Study With Me Live — 50/10 Pomodoro Timer · Cozy Winter Cabin (Felt Piano, No Talking)",
-   "views": 25,
+   "views": 32,
    "duration": 40496,
    "live": "was_live",
    "tag": null
@@ -277,7 +285,7 @@
   {
    "id": "5hL3oKJQmxI",
    "title": "ADHD Deep Focus Live — 50/10 Pomodoro Timer · Quiet Felt Piano (No Talking)",
-   "views": 32,
+   "views": 33,
    "duration": 40345,
    "live": "was_live",
    "tag": null
@@ -309,7 +317,7 @@
   {
    "id": "RbezgkOtVf8",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 40,
+   "views": 41,
    "duration": 35098,
    "live": "was_live",
    "tag": null
@@ -616,7 +624,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-26)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-27)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
