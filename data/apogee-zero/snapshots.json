@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "day": "2026-12-27",
+    "kind": "ep01-48h",
+    "checked_at": "2026-12-27T11:10:00-05:00",
+    "subs": 2,
+    "subs_api_rounded": 2,
+    "earn": 2,
+    "earn_as_of": "2026-12-22",
+    "channel_views_api": 1344,
+    "long": {
+      "id": "G-7dg4jbIXE",
+      "views_data_api": 11,
+      "views_studio_since_published": 10,
+      "views_studio_48h": 9,
+      "impressions": 65,
+      "ctr_pct": 3.1,
+      "ctr_period": "Since published",
+      "avd": "2:52",
+      "avd_pct": 34,
+      "retention_30s": null,
+      "retention_status": "NOT_READY"
+    },
+    "short_01": {
+      "id": "wU3g7GU3Cc0",
+      "views_data_api": 1270,
+      "views_studio_since_published": "1.2K",
+      "views_studio_48h": 1080,
+      "likes": 10
+    },
+    "short_02": {
+      "id": "hDvzaTPFgpk",
+      "views_data_api": 67,
+      "views_studio_since_published": 68,
+      "views_studio_48h": 68,
+      "likes": 1,
+      "privacy": "public"
+    },
+    "channel": "@ApogeeZero",
+    "channel_id": "UCGMU27eYC8bXvGFJScRfgAA",
+    "lane": "apogee-zero",
+    "source": "Data API 2026-12-27 11:07 AM ET + Studio eyes-on ~11:08-11:10 AM ET. Analytics API has no rows after 2026-12-24. 30s retention not ready."
+  }
+]

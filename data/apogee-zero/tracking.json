@@ -1,23 +1,46 @@
 {
- "fetched": null,
+ "fetched": "2026-12-27T11:11:00-05:00",
  "channel": "@ApogeeZero",
  "handle": "@ApogeeZero",
  "channel_id": "UCGMU27eYC8bXvGFJScRfgAA",
- "status": "pending_oauth",
- "subs_public": null,
- "studio_day": null,
- "subs_studio": null,
- "earn": null,
+ "status": "ok",
+ "subs_public": 2,
+ "studio_day": "2026-12-27",
+ "subs_studio": 2,
+ "earn": 2,
+ "earn_as_of": "Dec 22, 2026",
  "ypp_subs_target": 1000,
  "ypp_watch_hours_target": 4000,
  "revenue_target_usd": null,
- "uploads": [],
+ "uploads": [
+  {
+   "id": "G-7dg4jbIXE",
+   "kind": "Long",
+   "privacy": "public",
+   "views_data_api": 11,
+   "views_studio_48h": 9
+  },
+  {
+   "id": "wU3g7GU3Cc0",
+   "kind": "Short 01",
+   "privacy": "public",
+   "views_data_api": 1270,
+   "views_studio_48h": 1080
+  },
+  {
+   "id": "hDvzaTPFgpk",
+   "kind": "Short 02",
+   "privacy": "public",
+   "views_data_api": 67,
+   "views_studio_48h": 68
+  }
+ ],
  "streams": [],
  "releases": [],
  "sources": {
-  "youtube": "pending OAuth: YouTube Data/Analytics token apogee_zero.json does not exist yet; Eric has to grant it. Public yt-dlp refresh is also skipped while this lane is absent from channels.json.",
-  "hours": "YouTube Studio Earn reading in data/apogee-zero/latest.json (no reading yet)",
-  "releases": "DistroKid Streaming Link Registry CSV"
+  "youtube": "Data API videos.list / channels.list 2026-12-27 11:07 AM ET; Studio eyes-on ~11:08-11:10 AM ET",
+  "hours": "Studio Earn qualified watch hours = 2, showing data as of Dec 22, 2026",
+  "releases": "n/a"
  },
- "note": "Placeholder tracking.json. Known: handle @ApogeeZero, channel_id UCGMU27eYC8bXvGFJScRfgAA (YCM Studio 2026-12-22 10:07 PM ET), YPP targets 1,000 subs / 4,000 watch hours, revenue target null. Measured values left null."
+ "note": "Ep 01 48h KPI logged 2026-12-27. See latest.json and snapshots.json."
 }
