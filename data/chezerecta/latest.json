@@ -24,14 +24,14 @@
     "watch_hours_28d": 390019.2,
     "earnings": {
       "est_revenue_7d_usd": 6.48,
-      "est_revenue_28d_usd": 23,
-      "rpm_7d_usd": null,
-      "rpm_28d_usd": null,
-      "cpm_28d_usd": null,
-      "monetized_playbacks_7d": null,
-      "monetized_playbacks_28d": null,
+      "est_revenue_28d_usd": 23.0,
+      "rpm_7d_usd": 0.03,
+      "rpm_28d_usd": 0.03,
+      "cpm_28d_usd": 3.12,
+      "monetized_playbacks_7d": 866,
+      "monetized_playbacks_28d": 2273,
       "revenue_by_source_28d": {
-        "watch_page_ads": 5.1,
+        "watch_page_ads": 4.86,
         "shorts_feed_ads": 17.9,
         "memberships": null,
         "supers": null
@@ -77,18 +77,21 @@
           "watch_hours": null
         }
       ],
-      "status": "UNVERIFIED",
+      "status": "CURRENT",
       "revenue_by_source_7d": {
-        "watch_page_ads": null,
+        "watch_page_ads": 1.94,
         "shorts_feed_ads": null,
         "memberships": null,
         "supers": null
       },
-      "youtube_premium_28d_usd": null,
-      "youtube_premium_7d_usd": null,
+      "youtube_premium_28d_usd": 0.98,
+      "youtube_premium_7d_usd": 0.31,
       "revenue_data_as_of": null,
-      "day_revenue_note": "2026-12-26 day_est_revenue is null (em-dash / still processing). 28d by source from REPORT (hub Ways of earning if Advanced was blocked, else Advanced Revenue source table) (WP $5.1 + Shorts Feed $17.9). Memberships/supers null (rows absent). Null/missing from REPORT (not estimated): rpm_7d, rpm_28d, cpm_28d, monetized_playbacks_7d, monetized_playbacks_28d. Hub Revenue tab only. Opening the Advanced revenue report (direct explore URL with RPM/CPM metrics) triggered security/get_web_reauth_url (Verify-it's-you reauth); stopped that path per brief, so RPM/CPM/playback CPM/monetized playbacks/7d sources/daily revenue are null. 28d revenue shown rounded as $23 on hub; YouTube Premium not listed in hub 'Ways of earning' (null). Hub Content earnings 28d (Videos): $4.81, 688.1K engaged views, $0.01 per 1K engaged views.",
-      "top_earning_videos_note": "All-content revenue-sorted 28d table from Studio (5 rows in REPORT); video_id kept as in REPORT (IDs not invented). Views/watch_hours as reported; 2 of 5 rows have views/watch_hours null and were not backfilled."
+      "day_revenue_note": "Backfilled 2026-12-27 10:32 AM ET from Studio Analytics -> Revenue -> Advanced mode on @DJChezerecta (UC9HS14jsqdRpXw9tGBPckeg; no Verify-it's-you prompt via normal UI navigation; proof /workspace/chezerecta-rpm-28d-20261227.png, /workspace/chezerecta-rpm-7d-20261227.png). 28d (Nov 29-Dec 26): $23.00 est. rev, $0.03 RPM, $3.12 CPM, $3.89 playback-based CPM, 2,273 monetized playbacks, Watch Page ads $4.86, Shorts Feed ads $17.90 (Ways of earning card), YouTube Premium $0.98. 7d (Dec 20-26): $6.48 est. rev, $0.03 RPM, $3.41 CPM, $4.07 playback-based CPM, 866 monetized playbacks, Watch Page ads $1.94, YouTube Premium $0.31. Memberships/Supers not listed (null); Dec 26 single-day revenue null.",
+      "top_earning_videos_note": "All-content revenue-sorted 28d table from Studio (5 rows in REPORT); video_id kept as in REPORT (IDs not invented). Views/watch_hours as reported; 2 of 5 rows have views/watch_hours null and were not backfilled.",
+      "playback_based_cpm_28d_usd": 3.89,
+      "cpm_7d_usd": 3.41,
+      "playback_based_cpm_7d_usd": 4.07
     }
   },
   "content_source": "YouTube Data API CURRENT 2026-12-27 5:38 AM ET @DJChezerecta / UC9HS14jsqdRpXw9tGBPckeg (proof /workspace/desk-studio-pull/20261227/chezerecta-api.json): subs = Studio exact 8,844 from realtime_subs (Studio dashboard); API rounded subscriberCount 8,840 stored separately as subs_api_rounded; video_count 381, channel_views 2,995,799. Content board = lifetime viewCount, Data API merged with prior board (higher count kept; board IDs re-fetched 2026-12-27; curated board rows were not expanded, so _fHb1TAWwZo is not added). Desk Studio eyes-on Dec 27 ~5:40 AM ET (identity_ok True; URL CID + seen DJ Chezerecta / @DJChezerecta). 7d/28d/yesterday CURRENT; earnings UNVERIFIED from Revenue tab; Earn meters/shorts90 MISSING. Yesterday (day block date 2026-12-26): 62,330 views / 16518.0 watch hours.",
