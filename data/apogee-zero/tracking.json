@@ -1,46 +1,48 @@
 {
- "fetched": "2026-12-27T11:11:00-05:00",
- "channel": "@ApogeeZero",
- "handle": "@ApogeeZero",
- "channel_id": "UCGMU27eYC8bXvGFJScRfgAA",
- "status": "ok",
- "subs_public": 2,
- "studio_day": "2026-12-27",
- "subs_studio": 2,
- "earn": 2,
- "earn_as_of": "Dec 22, 2026",
- "ypp_subs_target": 1000,
- "ypp_watch_hours_target": 4000,
- "revenue_target_usd": null,
- "uploads": [
-  {
-   "id": "G-7dg4jbIXE",
-   "kind": "Long",
-   "privacy": "public",
-   "views_data_api": 11,
-   "views_studio_48h": 9
+  "fetched": "2026-12-28T09:29:00-05:00",
+  "channel": "@ApogeeZero",
+  "handle": "@ApogeeZero",
+  "channel_id": "UCGMU27eYC8bXvGFJScRfgAA",
+  "status": "ok",
+  "subs_public": 3,
+  "studio_day": "2026-12-28",
+  "subs_studio": 3,
+  "earn": 0,
+  "earn_as_of": "Dec 23, 2026",
+  "ypp_subs_target": 1000,
+  "ypp_watch_hours_target": 4000,
+  "revenue_target_usd": null,
+  "uploads": [
+    {
+      "id": "G-7dg4jbIXE",
+      "kind": "Long",
+      "privacy": "public",
+      "views_data_api": 13,
+      "views_studio_48h": 9,
+      "views_studio_since_published": 12,
+      "title": "SLS vs. Starship: Inside NASA's $93 Billion Artemis Cost Audit"
+    },
+    {
+      "id": "wU3g7GU3Cc0",
+      "kind": "Short 01",
+      "privacy": "public",
+      "views_data_api": 1274,
+      "views_studio_48h": 1080
+    },
+    {
+      "id": "hDvzaTPFgpk",
+      "kind": "Short 02",
+      "privacy": "public",
+      "views_data_api": 80,
+      "views_studio_48h": 68
+    }
+  ],
+  "streams": [],
+  "releases": [],
+  "sources": {
+    "youtube": "Data API videos.list / channels.list 2026-12-28 ~9:31 AM ET; Studio eyes-on 9:27-9:29 AM ET",
+    "hours": "Studio Earn qualified public watch hours = 0, showing data as of Dec 23, 2026",
+    "releases": "n/a"
   },
-  {
-   "id": "wU3g7GU3Cc0",
-   "kind": "Short 01",
-   "privacy": "public",
-   "views_data_api": 1270,
-   "views_studio_48h": 1080
-  },
-  {
-   "id": "hDvzaTPFgpk",
-   "kind": "Short 02",
-   "privacy": "public",
-   "views_data_api": 67,
-   "views_studio_48h": 68
-  }
- ],
- "streams": [],
- "releases": [],
- "sources": {
-  "youtube": "Data API videos.list / channels.list 2026-12-27 11:07 AM ET; Studio eyes-on ~11:08-11:10 AM ET",
-  "hours": "Studio Earn qualified watch hours = 2, showing data as of Dec 22, 2026",
-  "releases": "n/a"
- },
- "note": "Ep 01 48h KPI logged 2026-12-27. See latest.json and snapshots.json."
+  "note": "Ep 01 Option B swap + ~70h check logged 2026-12-28. CTR 4.4% on 68 impressions. 30s retention not enough data. See latest.json and snapshots.json."
 }

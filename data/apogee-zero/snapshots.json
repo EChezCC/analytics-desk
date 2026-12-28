@@ -40,5 +40,51 @@
     "channel_id": "UCGMU27eYC8bXvGFJScRfgAA",
     "lane": "apogee-zero",
     "source": "Data API 2026-12-27 11:07 AM ET + Studio eyes-on ~11:08-11:10 AM ET. Analytics API has no rows after 2026-12-24. 30s retention not ready."
+  },
+  {
+    "day": "2026-12-28",
+    "kind": "ep01-option-b-70h",
+    "checked_at": "2026-12-28T09:29:00-05:00",
+    "subs": 3,
+    "subs_api_rounded": 3,
+    "earn": 0,
+    "earn_as_of": "2026-12-23",
+    "channel_views_api": 1363,
+    "long": {
+      "id": "G-7dg4jbIXE",
+      "title": "SLS vs. Starship: Inside NASA's $93 Billion Artemis Cost Audit",
+      "thumbnail": "Option B thumb_b_v2.jpg",
+      "views_data_api": 13,
+      "views_studio_since_published": 12,
+      "impressions": 68,
+      "ctr_pct": 4.4,
+      "ctr_period": "Since published",
+      "avd": "2:04",
+      "avd_pct": 24,
+      "watch_time_hours": 0.2,
+      "subscribers_gained": 1,
+      "retention_30s": null,
+      "retention_status": "NOT_READY",
+      "retention_note": "Not enough data; Audience retention isn't ready yet",
+      "viewer_comments": 0,
+      "altered": "YES"
+    },
+    "short_01": {
+      "id": "wU3g7GU3Cc0",
+      "views_data_api": 1274,
+      "likes": 10,
+      "related_video": "G-7dg4jbIXE"
+    },
+    "short_02": {
+      "id": "hDvzaTPFgpk",
+      "views_data_api": 80,
+      "likes": 1,
+      "related_video": "G-7dg4jbIXE",
+      "privacy": "public"
+    },
+    "channel": "@ApogeeZero",
+    "channel_id": "UCGMU27eYC8bXvGFJScRfgAA",
+    "lane": "apogee-zero",
+    "source": "Data API + Studio eyes-on 2026-12-28 9:27-9:29 AM ET. 30s retention not available."
   }
 ]
