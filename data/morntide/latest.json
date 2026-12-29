@@ -1,160 +1,270 @@
 {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "channel": "@morntidemusic",
   "channel_id": "UCjIlIYsKiIyUOVsHpItKOWA",
   "kpis": {
-    "subs": 508,
-    "earn": 1087,
-    "an7": 57.7,
-    "views7": 659,
-    "an28": 150.6,
-    "views28": 2710,
-    "channel_views": 24971,
-    "video_count": 117,
-    "shorts90": 700,
-    "subs_api_rounded": 508,
-    "earn_as_of": "2026-12-23"
+    "subs": 507,
+    "earn": 1091,
+    "an7": 44.6,
+    "views7": 637,
+    "an28": 172.3,
+    "views28": 2789,
+    "channel_views": 25056,
+    "video_count": 120,
+    "shorts90": 673,
+    "subs_api_rounded": 507,
+    "earn_as_of": "2026-12-24"
   },
-  "content_source": "Studio eyes-on 2026-12-28 ~5:40-5:41 AM ET (REPORT read_at as written 2026-12-28T05:41:00-05:00; screenshots captured ~05:40-05:41 ET, REPORT/NOTES ~05:41 ET; pull status OK): identity Morntide Music / @Morntidemusic / UCjIlIYsKiIyUOVsHpItKOWA (account menu + URL); proof /workspace/desk-studio-pull/20261228/studio-proof/morntide/REPORT.json (named screenshots present: morntide_advanced_7d.png, morntide_content_top_28d.png, morntide_day_table.png, morntide_earn.png, morntide_earn_ads.png, morntide_identity.png). Figures taken from REPORT.json and verified on morntide_identity.png (account menu Morntide Music / @Morntidemusic; URL channel id UCjIlIYsKiIyUOVsHpItKOWA; dashboard Current subscribers 508; no Verify-it's-you modal per NOTES) / morntide_earn.png / morntide_earn_ads.png (morntide_overview_28d.png hub Overview Last 28 days Nov 30 – Dec 27, 2026 saved; exact 28d from Advanced Content breakdown: 2,710 views / watch hours 150.6 / subscribers +7) / morntide_advanced_7d.png (Advanced table, Last 7 days Dec 21 – Dec 27, 2026: 659 views / 57.7h per REPORT) / morntide_advanced_7d.png Date breakdown (no separate morntide_day_table.png today; Advanced Date table Last 7 days Dec 21 – Dec 27, 2026, including 2026-12-27 row 95 views / 1.5h) / morntide_content_top_28d.png (REPORT listed 11 top rows, all verified on the saved 28d Content breakdown totals 2,710 views / 150.6h / 43,833 impressions / 0.9% CTR). DESK.json and DESK-CARD-morntide.md were not present; not used. /workspace/desk-studio-pull/phase-b-last-known.json not yet refreshed from today's pull (updated_at 2026-12-27T05:49:13-05:00; still prior-day figures) — not used; figures taken from today's REPORT.json and verified on screenshots. NOTES: identity PASS (Morntide Music / @Morntidemusic); analytics from Advanced mode plus hub Overview 28d shot; Earn as-of Dec 23, 2026 (lagged; recorded as shown). Earn figures read this morning but carry Studio's Dec 23, 2026 as-of date. Subs CURRENT 508 = Studio exact (Earn 508/500, ads tier 508/1,000, dashboard Current subscribers 508; REPORT realtime_subs (integer; identity PNG dashboard Current subscribers); live-count not opened); Data API rounded 508 stored as subs_api_rounded. Earn CURRENT 1087 qualified public watch hours (Studio Earn, 365d meter as of Dec 23, 2026; threshold 3,000; ads tier also shows 4,000). shorts90 CURRENT 700 (Studio Earn). uploads_90d CURRENT 3/3. Analytics 7d CURRENT 57.7h / 659 views / +1 (Studio Dec 21 – Dec 27, 2026; CTR 0.9% on 16,789; 659 views / 57.7h verified on the 7d Advanced Content table Total row). Analytics 28d CURRENT 150.6h / 2,710 views / +7 (Studio Nov 30 – Dec 27, 2026; 2,710 views / 150.6h verified on the 28d Content breakdown totals). 28d CTR CURRENT 0.9% on 43,833 impressions (verified on the 28d Content breakdown totals). Yesterday (Studio single-day) day_date 2026-12-27 day_views 95 day_watch_hours 1.5 CURRENT as displayed (2026-12-27 row on the Last 7 days Date table: 95 views / 1.5h as displayed). Analytics API 2026-12-20..2026-12-26 7d 54.5h/574 views, 28d 2026-11-29..2026-12-26 139.7h/2534 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). Data API CURRENT 2026-12-28 ~5:37 AM ET: video_count 117, channel_views 24,971. Content rows = Data API lifetime viewCount (higher kept; board IDs re-fetched 2026-12-28; other rows carried; new titles in the 28d Content table are not added as board rows). Per-video hours/CTR not invented. Board view updates: FDCP-FRQ_GU 96->97, 6dkl1uzGgjA 918->920. EARN CHANGE: Studio Earn meter CURRENT 1087 as of Dec 23, 2026 vs prior desk 1087 as of 2026-12-22 (+0); reported as displayed (meters can revise when as-of date rolls) on both Eligibility tiers (early-access 1087/3,000; ads tier 1087/4,000). Shorts 90d 700 (was 701). Data API public video_count 117 (was 113 on 2026-12-27 desk); channel_views 24,971 (was 24,840) — reported as CURRENT from Data API. 28d views 2,710 (was 2,643) / hours 150.6 (was 149.6) as the Studio window rolled from the prior desk's Nov 26 – Dec 23, 2026 range to Nov 30 – Dec 27, 2026; figures as displayed, not estimated. Do not log Earn 0 from a Memberships card or blank Earn tab.",
+  "content_source": "Studio eyes-on 2026-12-29 ~5:42-5:43 AM ET (REPORT read_at 2026-12-29T05:43:19-05:00; pull status OK): identity Morntide Music / @Morntidemusic / UCjIlIYsKiIyUOVsHpItKOWA (account menu + URL); proof /workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json (named screenshots present: morntide_advanced_7d.png, morntide_content_top_28d.png, morntide_day_table.png, morntide_earn.png, morntide_earn_ads.png, morntide_identity.png). figures as read in REPORT: morntide_identity.png (account menu Morntide Music / @Morntidemusic; URL channel id UCjIlIYsKiIyUOVsHpItKOWA; dashboard Current subscribers 507); morntide_earn.png and morntide_earn_ads.png (Studio Earn public watch-hours meters, not Memberships); morntide_content_top_28d.png (28d Dec 1 – Dec 28, 2026: 2,789 views / 172.3h; REPORT listed 11 top rows); morntide_advanced_7d.png (Last 7 days Dec 22 – Dec 28, 2026); morntide_day_table.png (2026-12-28). DESK.json and DESK-CARD-morntide.md were not present; not used. /workspace/desk-studio-pull/20261229/phase-b-last-known.json MATCH REPORT on identity, Earn, 7d, 28d, and day. Earn as-of Dec 24, 2026 (lagged; recorded as shown). Subs CURRENT 507 = Studio exact realtime_subs (Studio); Earn subscribers 507/500, ads tier 507/1,000. Data API CURRENT 2026-12-29 5:36 AM ET: rounded subscribers 507 stored as subs_api_rounded; video_count 120, channel_views 25,056 (/workspace/desk-studio-pull/20261229/morntide-api.json). Earn CURRENT 1091 qualified public watch hours (Studio Earn, 365d meter as of Dec 24, 2026; threshold 3,000; ads tier also shows 4,000). shorts90 CURRENT 673 (Studio Earn). uploads_90d CURRENT 3/3 (Studio Earn). Analytics 7d CURRENT 44.6h / 637 views / 0 (Studio Dec 22 – Dec 28, 2026; CTR 1.0% on 10,685). Analytics 28d CURRENT 172.3h / 2,789 views / +6 (Studio Dec 1 – Dec 28, 2026; 28d CTR CURRENT 0.9% on 45,759 impressions). Yesterday (Studio single-day) day_date 2026-12-28 day_views 119 day_watch_hours 22.5 CURRENT as displayed. Analytics API 2026-12-21..2026-12-27 7d 56.2h/563 views, 28d 2026-11-30..2026-12-27 149.1h/2614 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). Content rows = Data API CURRENT lifetime viewCount from /workspace/desk-studio-pull/20261229/uploads-inventory.json (higher kept; prior comparison values are LAST-KNOWN from the 2026-12-28 desk; new titles in the 28d Content table are not added as board rows). Per-video hours/CTR not invented. Board view updates: MPDy0P-CVc0 9326->9327, 6dkl1uzGgjA 920->923. EARN CHANGE: Studio Earn meter CURRENT 1091 as of Dec 24, 2026 vs prior desk LAST-KNOWN 1087 as of 2026-12-23 (+4); reported as displayed on both Eligibility tiers (early-access 1091/3,000; ads tier 1091/4,000). Shorts 90d CURRENT 673 (was LAST-KNOWN 700). Data API CURRENT public video_count 120 (was LAST-KNOWN 117 on 2026-12-28 desk); channel_views CURRENT 25,056 (was LAST-KNOWN 24,971). 28d views CURRENT 2,789 (was LAST-KNOWN 2,710) / hours CURRENT 172.3 (was LAST-KNOWN 150.6) as the Studio window rolled from Nov 30 – Dec 27, 2026 to Dec 1 – Dec 28, 2026; figures as displayed, not estimated. Do not log Earn 0 from a Memberships card or blank Earn tab.",
   "content": [
     {
       "title": "Deep Work (1h)",
       "kind": "long",
-      "views": 9326,
-      "id": "MPDy0P-CVc0"
+      "views": 9327,
+      "id": "MPDy0P-CVc0",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "First Light (~2h)",
       "kind": "long",
       "views": 1109,
-      "id": "L11Hc6Jc1SA"
+      "id": "L11Hc6Jc1SA",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Wake Calm",
       "kind": "long",
       "views": 377,
-      "id": "uPqitC0mm4g"
+      "id": "uPqitC0mm4g",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Night Calm (53m)",
       "kind": "long",
       "views": 172,
-      "id": "64tyeo8LkDM"
+      "id": "64tyeo8LkDM",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Still Tide (1h)",
       "kind": "long",
       "views": 126,
-      "id": "ZiRfM8u5-oA"
+      "id": "ZiRfM8u5-oA",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "First Light on the Water (1h)",
       "kind": "long",
       "views": 97,
-      "id": "FDCP-FRQ_GU"
+      "id": "FDCP-FRQ_GU",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Music for Coding (3h)",
       "kind": "long",
       "views": 34,
-      "id": "c72ld4iNns8"
+      "id": "c72ld4iNns8",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Rainforest Rain at Night (8h)",
       "kind": "long",
       "views": 35,
-      "id": "DnELf6IoANQ"
+      "id": "DnELf6IoANQ",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Spa Bowls (8h)",
       "kind": "long",
       "views": 33,
-      "id": "U78G7IYZ51o"
+      "id": "U78G7IYZ51o",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Ocean Night (8h)",
       "kind": "long",
       "views": 39,
-      "id": "-CZW0rGHg5o"
+      "id": "-CZW0rGHg5o",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Deep Work Ambience (2h ocean cliff)",
       "kind": "long",
       "views": 51,
-      "id": "s-IjylbAUDY"
+      "id": "s-IjylbAUDY",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "8 Hours Deep Focus Ambient",
       "kind": "long",
       "views": 3,
-      "id": "uHdbPDJkfGs"
+      "id": "uHdbPDJkfGs",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Morning focus music",
       "kind": "short",
       "views": 4207,
-      "id": "KAgrw-DIIUM"
+      "id": "KAgrw-DIIUM",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Still Tide",
       "kind": "short",
       "views": 1917,
-      "id": "BCJrx7gh-PM"
+      "id": "BCJrx7gh-PM",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Deep Channel",
       "kind": "short",
       "views": 1382,
-      "id": "9nxV-E5x4kM"
+      "id": "9nxV-E5x4kM",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "First Light on the Water",
       "kind": "short",
-      "views": 920,
-      "id": "6dkl1uzGgjA"
+      "views": 923,
+      "id": "6dkl1uzGgjA",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Night ambient music",
       "kind": "short",
       "views": 533,
-      "id": "uX25We2YQgA"
+      "id": "uX25We2YQgA",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "First Light sprint",
       "kind": "short",
       "views": 331,
-      "id": "TZLnPK6nmBs"
+      "id": "TZLnPK6nmBs",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Need to get work done",
       "kind": "short",
       "views": 212,
-      "id": "6UoDC8UFzj0"
+      "id": "6UoDC8UFzj0",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Ocean Night",
       "kind": "short",
       "views": 105,
-      "id": "WqhaduWaToI"
+      "id": "WqhaduWaToI",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Spa Bowls",
       "kind": "short",
       "views": 80,
-      "id": "QI3qG1IEn4s"
+      "id": "QI3qG1IEn4s",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     },
     {
       "title": "Music for Coding",
       "kind": "short",
       "views": 69,
-      "id": "nSjNhQCMzp0"
+      "id": "nSjNhQCMzp0",
+      "views_status": "CURRENT",
+      "views_source": "/workspace/desk-studio-pull/20261229/uploads-inventory.json"
     }
   ],
   "recs": [
-    "Subs 508 (Studio exact, 2026-12-28) is at/above the first Earn tier 500-sub bar (unchanged from 508 on the 2026-12-27 desk); that tier still needs 3,000 hours. Hours 1087 / 3,000 (Studio Earn 2026-12-28, meter as of Dec 23, 2026; unchanged from 1087 as of 2026-12-22). Full YPP still needs 1,000 subs and 4,000 hours. End-screen Subscribe on Deep Work and First Light ~2h.",
-    "Deep Work 1h (9,326) and First Light ~2h (1,109) still carry the catalog. Wake Calm 377 next. Do not lead with Night Calm or the 8h sleep/spa longs.",
-    "8h work-done long is 3 views. Rainforest 35, Spa Bowls 33, Ocean Night 39. HOLD spa/meditation on FOCUS. Keep the daily loop on Deep Work.",
-    "Top 28d (Studio Content breakdown 2026-12-28, Nov 30 – Dec 27, 2026): Stay Locked Into Midweek Work Without Lyrics or Drops 🌧️🎹 #codingmusic #deepwork #Shorts 151 views/0.1h; Sunday Planning & Deep Work — Electric Piano & Guitar (No Vocals) | Morntide #Shorts 140 views/1.4h; Golden Hour Desk Music for Deep Reading & Writing ☀️✒️ #writingmusic #studymusic #Shorts 123 views/0.1h; Restrained Guitar & Warm Rhodes for Friday Writing & Focus (No Vocals) | Morntide #Shorts 106 views/0.1h; Stay With One Long Draft Without Checking Your Phone 📖☕ #writingmusic #Shorts 105 views/0.1h; Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals) 96 views/21.6h; Warm Rhodes & Restrained Guitar for Monday Deep Work (No Vocals) | Morntide #Shorts 87 views/0.1h; Hold Calm Focus Through Every Thursday Deadline 🌊☕ #calmfocus #focusmusic #Shorts 79 views/0.1h; The Calm Desk Soundtrack When You Need Real Focus 💻🌧️ #codingmusic #Shorts 78 views/0.3h; Quiet Syntax Without Lyrics or Drops — Morning Focus Flow ☕💻 #codingmusic #Shorts 73 views/0.0h; Clear Your Head Before You Start Your Hardest Task ☕✨ #focusmusic #Shorts 69 views/0.1h. Lifetime API: Morning focus music 4,207, Still Tide 1,917, Deep Channel 1,382. shorts90 700 (meter as of Dec 23, 2026).",
-    "Studio 28d CURRENT 150.6h / 2,710 views / +7; 7d CURRENT 57.7h / 659 (Dec 21 – Dec 27, 2026, +1). Yesterday 2026-12-27: 95 views / 1.5h CURRENT. CTR 0.9% on 43,833 (28d); 7d CTR 0.9% on 16,789. Analytics API 2026-12-20..2026-12-26 7d 54.5h/574 views, 28d 2026-11-29..2026-12-26 139.7h/2534 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). Identity PASS (Morntide Music / @Morntidemusic). No Verify-it's-you modal (pull status OK). Earn meter 1087 as of Dec 23, 2026, unchanged from 1087 (as of 2026-12-22). Data API video_count 117 / channel_views 24,971 CURRENT. 28d views moved from 2,643 to 2,710 and hours from 149.6 to 150.6 as the window rolled to Nov 30 – Dec 27, 2026 (as displayed, not estimated). Do not log Earn as 0 from a blank Earn tab or Memberships card. No snapshots backfilled for Nov 14–20."
-  ]
+    "CURRENT (Studio eyes-on 2026-12-29; prior values LAST-KNOWN from 2026-12-28 desk): Subs 507 (Studio exact, 2026-12-29) is at/above the first Earn tier 500-sub bar (down from 508 on the 2026-12-28 desk); that tier still needs 3,000 hours. Hours 1091 / 3,000 (Studio Earn 2026-12-29, meter as of Dec 24, 2026; up from 1087 as of 2026-12-23). Full YPP still needs 1,000 subs and 4,000 hours. End-screen Subscribe on Deep Work and First Light ~2h.",
+    "Lifetime views CURRENT (Data API 2026-12-29): Deep Work 1h (9,327) and First Light ~2h (1,109) still carry the catalog. Wake Calm 377 next. Do not lead with Night Calm or the 8h sleep/spa longs.",
+    "Lifetime views CURRENT (Data API 2026-12-29): 8h work-done long is 3 views. Rainforest 35, Spa Bowls 33, Ocean Night 39. HOLD spa/meditation on FOCUS. Keep the daily loop on Deep Work.",
+    "CURRENT (Studio 28d and Data API lifetime, 2026-12-29): Top 28d (Studio Content breakdown 2026-12-29, Dec 1 – Dec 28, 2026): Stay Locked Into Midweek Work Without Lyrics or Drops 🌧️🎹 #codingmusic #deepwork #Shorts 151 views/0.1h; Sunday Planning & Deep Work — Electric Piano & Guitar (No Vocals) | Morntide #Shorts 139 views/1.4h; Golden Hour Desk Music for Deep Reading & Writing ☀️✒️ #writingmusic #studymusic #Shorts 128 views/0.1h; Restrained Guitar & Warm Rhodes for Friday Writing & Focus (No Vocals) | Morntide #Shorts 106 views/0.1h; Stay With One Long Draft Without Checking Your Phone 📖☕ #writingmusic #Shorts 105 views/0.1h; Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals) 97 views/21.6h; Warm Rhodes & Restrained Guitar for Monday Deep Work (No Vocals) | Morntide #Shorts 87 views/0.1h; Hold Calm Focus Through Every Thursday Deadline 🌊☕ #calmfocus #focusmusic #Shorts 79 views/0.1h; The Calm Desk Soundtrack When You Need Real Focus 💻🌧️ #codingmusic #Shorts 78 views/0.3h; Quiet Syntax Without Lyrics or Drops — Morning Focus Flow ☕💻 #codingmusic #Shorts 73 views/0.0h; Clear Your Head Before You Start Your Hardest Task ☕✨ #focusmusic #Shorts 69 views/0.1h. Lifetime API: Morning focus music 4,207, Still Tide 1,917, Deep Channel 1,382. shorts90 673 (meter as of Dec 24, 2026).",
+    "Studio 28d CURRENT 172.3h / 2,789 views / +6; 7d CURRENT 44.6h / 637 (Dec 22 – Dec 28, 2026, 0). Yesterday 2026-12-28: 119 views / 22.5h CURRENT. CTR 0.9% on 45,759 (28d); 7d CTR 1.0% on 10,685. Analytics API 2026-12-21..2026-12-27 7d 56.2h/563 views, 28d 2026-11-30..2026-12-27 149.1h/2614 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). Identity PASS (Morntide Music / @Morntidemusic). No Verify-it's-you modal (pull status OK). Earn meter 1091 as of Dec 24, 2026, up from 1087 (as of 2026-12-23). Data API video_count 120 / channel_views 25,056 CURRENT. 28d views moved from 2,710 to 2,789 and hours from 150.6 to 172.3 as the window rolled to Dec 1 – Dec 28, 2026 (as displayed, not estimated). Do not log Earn as 0 from a blank Earn tab or Memberships card. No snapshots backfilled for Nov 14–20. Sources: Studio /workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json; Data API /workspace/desk-studio-pull/20261229/morntide-api.json; prior figures LAST-KNOWN from 2026-12-28 desk."
+  ],
+  "metric_provenance": {
+    "subs": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "earn": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "shorts90": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "an7": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "views7": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "an28": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "views28": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "subs_api_rounded": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/morntide-api.json"
+    },
+    "video_count": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/morntide-api.json"
+    },
+    "channel_views": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/morntide-api.json"
+    },
+    "ctr28": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "impr28": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "ctr7": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "impr7": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "day_views": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    },
+    "day_watch_hours": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261229/studio-proof/morntide/REPORT.json"
+    }
+  }
 }
