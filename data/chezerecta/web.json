@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-11-30",
-  "end": "2026-12-27"
+  "start": "2026-12-01",
+  "end": "2026-12-28"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 140,
-  "sessions": 166,
-  "pageviews": 256,
+  "users": 143,
+  "sessions": 168,
+  "pageviews": 260,
   "daily": [
-   {
-    "day": "2026-11-30",
-    "users": 2,
-    "sessions": 3,
-    "pageviews": 3
-   },
    {
     "day": "2026-12-01",
     "users": 2,
@@ -177,13 +171,19 @@
     "users": 7,
     "sessions": 9,
     "pageviews": 11
+   },
+   {
+    "day": "2026-12-28",
+    "users": 4,
+    "sessions": 5,
+    "pageviews": 7
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 95,
-    "users": 69
+    "views": 98,
+    "users": 71
    },
    {
     "page": "/es/",
@@ -192,8 +192,8 @@
    },
    {
     "page": "/es/releases/cumbia-originals-mix-2026/",
-    "views": 12,
-    "users": 10
+    "views": 13,
+    "users": 11
    },
    {
     "page": "/player/",
@@ -234,41 +234,41 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 86
-   },
-   {
-    "channel": "Organic Video",
-    "sessions": 35
+    "sessions": 88
    },
    {
     "channel": "Organic Search",
-    "sessions": 34
+    "sessions": 36
+   },
+   {
+    "channel": "Organic Video",
+    "sessions": 33
    },
    {
     "channel": "Organic Social",
     "sessions": 9
    },
    {
-    "channel": "Unassigned",
-    "sessions": 2
+    "channel": "Referral",
+    "sessions": 1
    },
    {
-    "channel": "Referral",
+    "channel": "Unassigned",
     "sessions": 1
    }
   ]
  },
  "ga4_raw": {
-  "users": 145,
-  "sessions": 171,
-  "pageviews": 261
+  "users": 149,
+  "sessions": 174,
+  "pageviews": 266
  },
- "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (689 paths)",
+ "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (697 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 18,
-  "impressions": 1168,
+  "clicks": 20,
+  "impressions": 1242,
   "top_queries": [
    {
     "query": "bachata de los 2000",
@@ -279,7 +279,7 @@
    {
     "query": "bachatas de los 90 y 2000",
     "clicks": 1,
-    "impressions": 29,
+    "impressions": 30,
     "position": 8.1
    },
    {
@@ -291,7 +291,7 @@
    {
     "query": "2000 bachata",
     "clicks": 0,
-    "impressions": 11,
+    "impressions": 12,
     "position": 14.7
    },
    {
@@ -303,8 +303,8 @@
    {
     "query": "bachata 1999",
     "clicks": 0,
-    "impressions": 13,
-    "position": 16.2
+    "impressions": 14,
+    "position": 15.9
    },
    {
     "query": "bachata 2000",
@@ -315,8 +315,8 @@
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 32,
-    "position": 23.3
+    "impressions": 34,
+    "position": 23.1
    },
    {
     "query": "bachata 2026 romeo santos",
