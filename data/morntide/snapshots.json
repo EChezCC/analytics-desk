@@ -1,5 +1,125 @@
 [
  {
+  "day": "2026-12-30",
+  "subs": null,
+  "subs_error": "Studio exact subscriber count missing because the shared Google browser profile was signed out. subs MISSING. Not falling back to Data API rounded subscriberCount.",
+  "subs_api_rounded": 506,
+  "earn": null,
+  "an7": null,
+  "an28": null,
+  "views7": null,
+  "views28": null,
+  "channel_views": 25200,
+  "video_count": 123,
+  "channel": "@morntidemusic",
+  "channel_id": "UCjIlIYsKiIyUOVsHpItKOWA",
+  "source": "Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET. @morntidemusic was not individually opened today; no Studio metrics were read. + Data API CURRENT 5:34 AM ET (/workspace/desk-studio-pull/20261230/morntide-api.json)",
+  "notes": "Subs MISSING. Studio exact subscriber count missing because the shared Google browser profile was signed out. subs MISSING. Not falling back to Data API rounded subscriberCount. subs_api_rounded 506 CURRENT; video_count 123 CURRENT; channel_views 25200 CURRENT (Data API). day_views/day_watch_hours for 2026-12-29 MISSING. LAST-KNOWN Studio values read 2026-12-29T05:43:19-05:00 (/workspace/desk-studio-pull/phase-b-last-known.json (morntide, read 2026-12-29T05:43:19-05:00); matches analytics-desk data/morntide/latest.json (2026-12-29)): exact subs 507; Earn 1091 qualified public watch hours (meter date 2026-12-24); shorts90 673; uploads_90d 3/3; 7d 44.6h / 637 views (Dec 22 – Dec 28, 2026); 28d 172.3h / 2,789 views (Dec 1 – Dec 28, 2026); 28d CTR 0.9% on 45,759 impressions; 7d CTR 1.0% on 10,685 impressions; day 2026-12-28 119 views / 22.5h. Analytics API 2026-12-22..2026-12-28 7d 22.1h/518 views, 28d 2026-12-01..2026-12-28 149.8h/2670 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). No snapshots backfilled for Nov 14–20.",
+  "shorts90": null,
+  "ctr28": null,
+  "impr28": null,
+  "day_views": null,
+  "day_watch_hours": null,
+  "day_date": "2026-12-29",
+  "studio_status": "UNVERIFIED",
+  "note": "Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET. @morntidemusic was not individually opened today; no Studio metrics were read.",
+  "metric_provenance": {
+   "earn": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 1091 in last_known_studio"
+   },
+   "shorts90": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 673 in last_known_studio"
+   },
+   "an7": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 44.6 in last_known_studio"
+   },
+   "views7": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 637 in last_known_studio"
+   },
+   "an28": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 172.3 in last_known_studio"
+   },
+   "views28": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 2789 in last_known_studio"
+   },
+   "earn_as_of": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 2026-12-24 in last_known_studio"
+   },
+   "subs": {
+    "status": "MISSING",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN exact Studio subs 507 in /workspace/desk-studio-pull/phase-b-last-known.json (morntide, read 2026-12-29T05:43:19-05:00); matches analytics-desk data/morntide/latest.json (2026-12-29); not carried into subs"
+   },
+   "subs_api_rounded": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261230/morntide-api.json"
+   },
+   "video_count": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261230/morntide-api.json"
+   },
+   "channel_views": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261230/morntide-api.json"
+   },
+   "ctr28": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 0.9 in last_known_studio"
+   },
+   "impr28": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 45759 in last_known_studio"
+   },
+   "ctr7": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 1.0 in last_known_studio from /workspace/desk-studio-pull/phase-b-last-known.json (morntide, read 2026-12-29T05:43:19-05:00); matches analytics-desk data/morntide/latest.json (2026-12-29)"
+   },
+   "impr7": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; LAST-KNOWN 10685 in last_known_studio from /workspace/desk-studio-pull/phase-b-last-known.json (morntide, read 2026-12-29T05:43:19-05:00); matches analytics-desk data/morntide/latest.json (2026-12-29)"
+   },
+   "day_views": {
+    "status": "MISSING",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; Studio UNVERIFIED; no figure for 2026-12-29"
+   },
+   "day_watch_hours": {
+    "status": "MISSING",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/morntide/REPORT.json; Studio UNVERIFIED; no figure for 2026-12-29"
+   }
+  },
+  "last_known_studio": {
+   "status": "LAST-KNOWN",
+   "source": "/workspace/desk-studio-pull/phase-b-last-known.json (morntide, read 2026-12-29T05:43:19-05:00); matches analytics-desk data/morntide/latest.json (2026-12-29)",
+   "read_at": "2026-12-29T05:43:19-05:00",
+   "range_7d": "Dec 22 – Dec 28, 2026",
+   "range_28d": "Dec 1 – Dec 28, 2026",
+   "values": {
+    "subs": 507,
+    "earn": 1091,
+    "earn_as_of": "2026-12-24",
+    "shorts90": 673,
+    "uploads_90d": 3,
+    "an7": 44.6,
+    "views7": 637,
+    "an28": 172.3,
+    "views28": 2789,
+    "ctr28": 0.9,
+    "impr28": 45759,
+    "ctr7": 1.0,
+    "impr7": 10685,
+    "day_date": "2026-12-28",
+    "day_views": 119,
+    "day_watch_hours": 22.5
+   }
+  }
+ },
+ {
   "day": "2026-12-29",
   "subs": 507,
   "subs_api_rounded": 507,
