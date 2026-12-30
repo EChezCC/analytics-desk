@@ -1,5 +1,103 @@
 [
  {
+  "day": "2026-12-30",
+  "subs": null,
+  "earn": null,
+  "an7": null,
+  "an28": null,
+  "views7": null,
+  "views28": null,
+  "shorts90": null,
+  "channel_views": 3177035,
+  "video_count": 391,
+  "earn_as_of": null,
+  "an7_range": null,
+  "an28_range": null,
+  "day_views": null,
+  "day_watch_hours": null,
+  "day_date": "2026-12-29",
+  "est_revenue_day_usd": null,
+  "rpm_28d_usd": null,
+  "channel": "@DJChezerecta",
+  "channel_id": "UC9HS14jsqdRpXw9tGBPckeg",
+  "source": "YouTube Data API CURRENT 2026-12-30 5:34 AM ET + Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET; no Studio metrics were read today. 7d/28d/yesterday UNVERIFIED; earnings UNVERIFIED; Earn meters/shorts90 MISSING; subs MISSING; pull status UNVERIFIED",
+  "studio_status": "UNVERIFIED",
+  "metric_provenance": {
+   "subs": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "an7": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "views7": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "an28": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "views28": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "day_watch_hours": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "watch_hours_7d": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "watch_hours_28d": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "earnings": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "earn": {
+    "status": "MISSING",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "shorts90": {
+    "status": "MISSING",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "channel_views": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261230/chezerecta-api.json"
+   },
+   "video_count": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261230/chezerecta-api.json"
+   },
+   "subs_api_rounded": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261230/chezerecta-api.json"
+   },
+   "day_views": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "est_revenue_day_usd": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   },
+   "rpm_28d_usd": {
+    "status": "UNVERIFIED",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+   }
+  },
+  "notes": "subs MISSING. Studio subscriber count missing from REPORT.json (no e['subscribers'] and no realtime_subs). Not falling back to Data API rounded subscriberCount. Data API CURRENT rounded 9,120 as subs_api_rounded. Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET; no Studio metrics were read today. Earnings and 7d/28d analytics UNVERIFIED. day_views/day_watch_hours for 2026-12-29 UNVERIFIED (null). Previous Studio figures are LAST-KNOWN from 2026-12-29. No snapshots backfilled for Nov 14–20.",
+  "subs_api_rounded": 9120,
+  "subs_note": "Studio subscriber count missing from REPORT.json (no e['subscribers'] and no realtime_subs). Not falling back to Data API rounded subscriberCount.",
+  "subs_error": "Studio subscriber count missing from REPORT.json (no e['subscribers'] and no realtime_subs). Not falling back to Data API rounded subscriberCount."
+ },
+ {
   "day": "2026-12-29",
   "subs": 9042,
   "earn": null,
