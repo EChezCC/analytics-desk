@@ -119,7 +119,10 @@
       "thumbnail_sha256": "bbb7a5cc4b82f2ebbc5f6ac6066eadd08fafc783efdecdd6386cd2daeef0c16e",
       "altered": "YES",
       "viewer_comments": 0,
-      "pinned_comment": "Pinned by @ApogeeZero"
+      "pinned_comment": "Pinned by @ApogeeZero",
+      "retention_30s_pct": null,
+      "watch_hours": 0.2,
+      "duration_s": 501
     },
     {
       "id": "wU3g7GU3Cc0",
@@ -135,7 +138,12 @@
       "swiped_away_pct": 42.6,
       "likes": 10,
       "subscribers_gained": 0,
-      "related_video": "G-7dg4jbIXE"
+      "related_video": "G-7dg4jbIXE",
+      "avd_pct": 72.68,
+      "retention_30s_pct": 39.24,
+      "retention_30s_note": "nearest point elapsedVideoTimeRatio=0.94 to 30s/32s=0.938 (Analytics API 2026-12-30T11:01:07-05:00)",
+      "watch_hours": 4.9,
+      "duration_s": 32
     },
     {
       "id": "hDvzaTPFgpk",
@@ -151,7 +159,12 @@
       "swiped_away_pct": 58.8,
       "likes": 1,
       "subscribers_gained": 0,
-      "related_video": "G-7dg4jbIXE"
+      "related_video": "G-7dg4jbIXE",
+      "avd_pct": 51.88,
+      "retention_30s_pct": 14.71,
+      "retention_30s_note": "nearest point elapsedVideoTimeRatio=0.94 to 30s/32s=0.938 (Analytics API 2026-12-30T11:01:07-05:00)",
+      "watch_hours": 0.2,
+      "duration_s": 32
     }
   ],
   "content_source": "Mon Dec 28 2026 Ep 01 Option B swap and ~70h Studio check. Data API plus Studio eyes-on 9:27-9:29 AM ET on @ApogeeZero / UCGMU27eYC8bXvGFJScRfgAA. 30s retention still not available.",
