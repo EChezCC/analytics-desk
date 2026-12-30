@@ -1,20 +1,20 @@
 {
-  "day": "2026-12-29",
+  "day": "2026-12-30",
   "channel": "@FilingZero",
   "channel_name_seen": "Filing Zero",
   "lane": "ledger-and-ruin",
   "channel_id": "UCS-6nTe2OvY-DCUWZW2yCog",
   "kpis": {
-    "subs": 1403,
+    "subs": null,
     "subs_api_rounded": 1400,
-    "subs_status": "CURRENT",
-    "subs_note": "Studio exact Current subscribers 1,403 on Filing Zero dashboard (eyes-on 2026-12-29, REPORT realtime_subs). Data API rounded 1400 stored separately as subs_api_rounded.",
+    "subs_status": "MISSING",
+    "subs_note": "Studio exact subscriber count missing because the shared Google browser profile was signed out. Not falling back to Data API rounded subscriberCount. LAST-KNOWN exact Studio subs 1,403 on 2026-12-29. Data API CURRENT rounded 1400 stored separately as subs_api_rounded.",
     "earn": 1,
     "earn_as_of": "Dec 24, 2026",
-    "earn_status": "CURRENT",
+    "earn_status": "LAST-KNOWN",
     "earn_target_shown_early": 3000,
     "earn_ads_tier_target_shown": 4000,
-    "earn_note": "Studio Earn eyes-on 2026-12-29 identity PASS Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog. Eligibility meter visibly shows 1 qualified watch hours (last 365 days) and 394 qualified Shorts views, as of Dec 24, 2026. Not blank. Prior desk 2026-12-28 recorded Earn 1 as of Dec 23, 2026. Early-access watch-hour bar shown 3,000; ads tier 4,000. Not an 8,000h bar.",
+    "earn_note": "Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET. @FilingZero was not individually opened today; no Studio metrics were read. LAST-KNOWN Earn 1 qualified public watch hours (meter date Dec 24, 2026), from EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json.",
     "shorts90": 394,
     "an7": 0.5,
     "views7": 131,
@@ -22,26 +22,26 @@
     "views28": 2753,
     "an7_range": "Dec 22 – Dec 28, 2026",
     "an28_range": "Dec 1 – Dec 28, 2026",
-    "analytics_status": "CURRENT",
-    "day_views": 4,
-    "day_watch_hours": 0.1,
-    "day_date": "2026-12-28",
-    "day_status": "CURRENT",
-    "day_note": "Studio single-day Dec 28, 2026: 4 views / 0.1 h, as recorded in today's REPORT.json (Dec 28, 2026 row saved in ledger_day.png).",
+    "analytics_status": "LAST-KNOWN",
+    "day_views": null,
+    "day_watch_hours": null,
+    "day_date": "2026-12-29",
+    "day_status": "MISSING",
+    "day_note": "Studio single-day 2026-12-29: null. Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET. @FilingZero was not individually opened today; no Studio metrics were read. LAST-KNOWN day 2026-12-28: 4 views / 0.1 h.",
     "channel_views": 2733,
-    "video_count": 14,
+    "video_count": 16,
     "ctr_48h": null,
     "ctr_48h_status": "MISSING",
-    "ctr_48h_note": "Studio shows no first-48h window (eyes-on 2026-12-29); ctr_48h MISSING. Per-episode 'since published (lifetime)' Reach CTR recorded in kpis.episodes_ctr_28d_window[].ctr_lifetime_pct (not 48h): 3gZUiqM2nU4: 1.0% since published on 297 impressions; LmdDvONPUaI: CTR not shown / not read on 82 impressions; Wcs_8EzGQk8: 1.2% since published on 86 impressions; J0RS8FcqP1s: 0.7% since published on 140 impressions; KBd0cLlWiuc: 1.0% since published on 317 impressions; vX0sdZTLaRI: CTR not shown / not read; 11pgKeCR2QE: CTR not shown / not read; W3r_9ZILk_o: CTR not shown / not read; nbMiJk9uIrw: CTR not shown / not read; KEQ5mD7f2SM: CTR not shown / not read; CHWpRKP4EYc: CTR not shown / not read; WsD8wpU6AVU: CTR not shown / not read; 8Xlbvg5HBdU: CTR not shown / not read; _Mr7QmdN6T8: CTR not shown / not read;",
+    "ctr_48h_note": "Studio not read 2026-12-30; ctr_48h MISSING. Prior per-episode since-published CTR carried LAST-KNOWN in kpis.episodes_ctr_28d_window (not 48h).",
     "retention_30s": null,
     "avd_pct": null,
     "retention_status": "UNVERIFIED",
-    "retention_note": "Per-episode values in kpis.retention_by_episode (Analytics API, UNVERIFIED vs Studio). 30s retention available only for WsD8wpU6AVU 5.0%, CHWpRKP4EYc 24.76%, W3r_9ZILk_o 25.84%, 11pgKeCR2QE 24.32%, vX0sdZTLaRI 43.75%; other episodes returned 0 retention points. Window changed today: 14 calendar days starting on publication date in America/Los_Angeles (YouTube Analytics day boundary), capped at today. Do not treat movement from the prior day as a like-for-like change. Channel-level retention_30s / avd_pct left null. Not treated as a retention or AVD trip.",
+    "retention_note": "Per-episode values in kpis.retention_by_episode (Analytics API, UNVERIFIED vs Studio). 30s retention available only for WsD8wpU6AVU 5.0%, CHWpRKP4EYc 24.76%, W3r_9ZILk_o 25.84%, 11pgKeCR2QE 24.32%, vX0sdZTLaRI 43.75%; other episodes returned 0 retention points. Window: 14 calendar days starting on publication date in America/Los_Angeles (YouTube Analytics day boundary), capped at today. AVD % unusable for A5lrCxVj8hg (raw None), fq_AXXjgVBM (raw None), MQFEQsH2PRY (raw None). Channel-level retention_30s / avd_pct left null. Not treated as a retention or AVD trip.",
     "pivot": {
       "week": 4,
       "pivot_start": "2026-12-07",
       "week5_under_1500h": false,
-      "note": "Week 4 of the pivot (started 2026-12-07; week = days since start // 7 + 1). Week-5 collapse-pillar trigger not applicable (not yet Week 5). Earn meter visibly 1 qualified public watch hours as of Dec 24, 2026."
+      "note": "Week 4 of the pivot (started 2026-12-07; week = days since start // 7 + 1). Week-5 collapse-pillar trigger not applicable (not yet Week 5). LAST-KNOWN Earn 1 qualified public watch hours (meter date Dec 24, 2026)."
     },
     "monetization": {
       "beehiiv": "Newsletter moved to dedicated MailerLite account 2856073 (The Filing Zero Dossier); beehiiv unused. Subscriber/click/revenue counts not in vault files: UNVERIFIED.",
@@ -52,8 +52,13 @@
       "spend_cap_usd": 75,
       "spend_flag_usd": 64,
       "spend_status": "OK, under $64 flag",
-      "spend_note": "Projects/ledger-and-ruin/spend-tracker.md 2026-12 (checked Dec 28): $0 verified incremental spend; two $11.00 ElevenLabs charges on Dec 7 remain unattributed (UNVERIFIED), worst case $22.",
-      "spend_worst_case_usd": 22
+      "spend_note": "Projects/ledger-and-ruin/spend-tracker.md 2026-12 (LAST-KNOWN; last checked Dec 28): $0 verified incremental spend; two $11.00 ElevenLabs charges on Dec 7 remain unattributed (UNVERIFIED), worst case $22.",
+      "spend_worst_case_usd": 22,
+      "newsletter_subscribers": null,
+      "newsletter_clicks": null,
+      "newsletter_clicks_status": "UNVERIFIED",
+      "newsletter_subscribers_status": "UNVERIFIED",
+      "source": "Projects/ledger-and-ruin/monetization-links.md; Projects/ledger-and-ruin/spend-tracker.md"
     },
     "episodes_ctr_28d_window": [
       {
@@ -70,7 +75,8 @@
         "label": "Since published (Dec 9, 2026 — Now); no 48h window in Studio",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": 1.0,
-        "impressions_lifetime": 297
+        "impressions_lifetime": 297,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "LmdDvONPUaI",
@@ -86,7 +92,8 @@
         "label": "Since published (Dec 11, 2026 — Now); no 48h window in Studio; CTR — MISSING (28d table: 82 impressions, 0%)",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": 82
+        "impressions_lifetime": 82,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "Wcs_8EzGQk8",
@@ -102,7 +109,8 @@
         "label": "Since published (Dec 15, 2026 — Now); no 48h window in Studio",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": 1.2,
-        "impressions_lifetime": 86
+        "impressions_lifetime": 86,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "J0RS8FcqP1s",
@@ -118,7 +126,8 @@
         "label": "Since published (Dec 18, 2026 — Now); no 48h window in Studio",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": 0.7,
-        "impressions_lifetime": 140
+        "impressions_lifetime": 140,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "KBd0cLlWiuc",
@@ -134,7 +143,8 @@
         "label": "Since published (Dec 22, 2026 — Now); no 48h window in Studio",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": 1.0,
-        "impressions_lifetime": 317
+        "impressions_lifetime": 317,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "vX0sdZTLaRI",
@@ -150,7 +160,8 @@
         "label": "Since published (Dec 9, 2026 — Now); no 48h window in Studio; Short Reach shows no CTR — MISSING; 28d table: 29 impressions, 0%",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": null
+        "impressions_lifetime": null,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "11pgKeCR2QE",
@@ -166,7 +177,8 @@
         "label": "Since published (Dec 11, 2026 — Now); no 48h window in Studio; Short Reach shows no CTR — MISSING; 28d table: 47 impressions, 0%",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": null
+        "impressions_lifetime": null,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "W3r_9ZILk_o",
@@ -182,7 +194,8 @@
         "label": "Since published (Dec 12, 2026 — Now); no 48h window in Studio; Short Reach shows no CTR — MISSING; 28d table: 25 impressions, 0%",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": null
+        "impressions_lifetime": null,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "nbMiJk9uIrw",
@@ -198,7 +211,8 @@
         "label": "Since published (Dec 15, 2026 — Now); no 48h window in Studio; Short Reach shows no CTR — MISSING; 28d table: 40 impressions, 0%",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": null
+        "impressions_lifetime": null,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "KEQ5mD7f2SM",
@@ -214,7 +228,8 @@
         "label": "Since published (Dec 16, 2026 — Now); no 48h window in Studio; Short Reach shows no CTR — MISSING; 28d table: 12 impressions, 0%",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": null
+        "impressions_lifetime": null,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "CHWpRKP4EYc",
@@ -230,7 +245,8 @@
         "label": "Since published (Dec 18, 2026 — Now); no 48h window in Studio; Short Reach shows no CTR — MISSING; 28d table: 20 impressions, 0%",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": null
+        "impressions_lifetime": null,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "WsD8wpU6AVU",
@@ -246,7 +262,8 @@
         "label": "Since published (Dec 19, 2026 — Now); no 48h window in Studio; Short Reach shows no CTR — MISSING; 28d table: 10 impressions, 0%",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": null
+        "impressions_lifetime": null,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "8Xlbvg5HBdU",
@@ -262,7 +279,8 @@
         "label": "Since published (Dec 22, 2026 — Now); no 48h window in Studio; Short Reach shows no CTR — MISSING; 28d table: 31 impressions, 0%",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": null
+        "impressions_lifetime": null,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       },
       {
         "video_id": "_Mr7QmdN6T8",
@@ -278,23 +296,78 @@
         "label": "Since published (Dec 23, 2026 — Now); no 48h window in Studio; Short Reach shows no CTR — MISSING; 28d table: 31 impressions, 0%",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
-        "impressions_lifetime": null
+        "impressions_lifetime": null,
+        "carried_status": "LAST-KNOWN (from the 2026-12-29 desk; not re-read today)"
       }
     ],
     "retention_by_episode": [
+      {
+        "video_id": "A5lrCxVj8hg",
+        "title": "Berkshire's 10-Q: Approximately $178.5B in Insurance Float #shorts",
+        "privacy": "public",
+        "duration_sec": 55,
+        "analytics_api_views": null,
+        "avd_pct": null,
+        "avd_status": "MISSING",
+        "retention_points": 0,
+        "retention_30s_pct": null,
+        "retention_30s_status": "MISSING",
+        "source": "Analytics API ledger-retention.json range 2026-12-29..2026-12-30 (UNVERIFIED vs Studio)",
+        "range": "2026-12-29..2026-12-30",
+        "kind": "short",
+        "avd_raw": null,
+        "avd_note": "averageViewPercentage not usable (implausible value); not recorded",
+        "retention_30s_note": "no retention curve returned (0 points)"
+      },
+      {
+        "video_id": "fq_AXXjgVBM",
+        "title": "Inside Berkshire Hathaway's Insurance Float, 2014 to 2026",
+        "privacy": "public",
+        "duration_sec": 1052,
+        "analytics_api_views": null,
+        "avd_pct": null,
+        "avd_status": "MISSING",
+        "retention_points": 0,
+        "retention_30s_pct": null,
+        "retention_30s_status": "MISSING",
+        "source": "Analytics API ledger-retention.json range 2026-12-29..2026-12-30 (UNVERIFIED vs Studio)",
+        "range": "2026-12-29..2026-12-30",
+        "kind": "long",
+        "avd_raw": null,
+        "avd_note": "averageViewPercentage not usable (implausible value); not recorded",
+        "retention_30s_note": "no retention curve returned (0 points)"
+      },
+      {
+        "video_id": "MQFEQsH2PRY",
+        "title": "Berkshire's Insurance Float: $84B to $176B (2014–2025) & Acquisitions #shorts",
+        "privacy": "private",
+        "duration_sec": 55,
+        "analytics_api_views": null,
+        "avd_pct": null,
+        "avd_status": "MISSING",
+        "retention_points": null,
+        "retention_30s_pct": null,
+        "retention_30s_status": "MISSING",
+        "source": "Analytics API ledger-retention.json range None (UNVERIFIED vs Studio)",
+        "range": null,
+        "kind": "short",
+        "avd_raw": null,
+        "avd_note": "averageViewPercentage not usable (implausible value); not recorded",
+        "retention_30s_note": "no retention curve returned (0 points)"
+      },
       {
         "video_id": "_Mr7QmdN6T8",
         "title": "Bed Bath & Beyond: $1 Billion Buyback Target vs. $968.1 Million Paid #shorts",
         "privacy": "public",
         "duration_sec": 49,
-        "analytics_api_views": 49,
+        "analytics_api_views": 47,
         "avd_pct": 20.03,
         "avd_status": "UNVERIFIED",
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-23..2026-12-29 (UNVERIFIED vs Studio)",
-        "range": "2026-12-23..2026-12-29",
+        "source": "Analytics API ledger-retention.json range 2026-12-23..2026-12-30 (UNVERIFIED vs Studio)",
+        "range": "2026-12-23..2026-12-30",
         "kind": "short",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
@@ -309,8 +382,8 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-22..2026-12-29 (UNVERIFIED vs Studio)",
-        "range": "2026-12-22..2026-12-29",
+        "source": "Analytics API ledger-retention.json range 2026-12-22..2026-12-30 (UNVERIFIED vs Studio)",
+        "range": "2026-12-22..2026-12-30",
         "kind": "short",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
@@ -325,8 +398,8 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-22..2026-12-29 (UNVERIFIED vs Studio)",
-        "range": "2026-12-22..2026-12-29",
+        "source": "Analytics API ledger-retention.json range 2026-12-22..2026-12-30 (UNVERIFIED vs Studio)",
+        "range": "2026-12-22..2026-12-30",
         "kind": "long",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
@@ -341,8 +414,8 @@
         "retention_points": 100,
         "retention_30s_pct": 5.0,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-19..2026-12-29 (UNVERIFIED vs Studio)",
-        "range": "2026-12-19..2026-12-29",
+        "source": "Analytics API ledger-retention.json range 2026-12-19..2026-12-30 (UNVERIFIED vs Studio)",
+        "range": "2026-12-19..2026-12-30",
         "kind": "short",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.68 (30s of 44s = 0.682) x 100"
       },
@@ -357,8 +430,8 @@
         "retention_points": 100,
         "retention_30s_pct": 24.76,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-18..2026-12-29 (UNVERIFIED vs Studio)",
-        "range": "2026-12-18..2026-12-29",
+        "source": "Analytics API ledger-retention.json range 2026-12-18..2026-12-30 (UNVERIFIED vs Studio)",
+        "range": "2026-12-18..2026-12-30",
         "kind": "short",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.75 (30s of 40s = 0.750) x 100"
       },
@@ -373,8 +446,8 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-18..2026-12-29 (UNVERIFIED vs Studio)",
-        "range": "2026-12-18..2026-12-29",
+        "source": "Analytics API ledger-retention.json range 2026-12-18..2026-12-30 (UNVERIFIED vs Studio)",
+        "range": "2026-12-18..2026-12-30",
         "kind": "long",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
@@ -523,25 +596,124 @@
         "retention_30s_note": "no retention curve returned (0 points)"
       }
     ],
-    "episodes_ctr_28d_window_status": "CURRENT (re-read 2026-12-29 from Studio REPORT; Studio 'since published (lifetime)' Reach CTR, NOT a first-48h window)"
+    "episodes_ctr_28d_window_status": "LAST-KNOWN (from 2026-12-29 desk)",
+    "subs_error": "Studio exact subscriber count missing because the shared Google browser profile was signed out. Not falling back to Data API rounded subscriberCount."
   },
-  "content_source": "Studio eyes-on 2026-12-29 ~5:44-5:47 AM ET (REPORT read_at 2026-12-29T05:47:05-05:00) Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog identity PASS + Data API CURRENT. Analytics API UNVERIFIED vs Studio. Switched via Studio Account menu. Newest upload _Mr7QmdN6T8 Public Dec 23; nothing newer. All 14 requested videos Public and >48h. Earn fan tier uses 3,000h; ads tier 4,000h. Analytics total reach includes Official Artist Channel and Other channels. 28d views are from the content breakdown (2,753); the date breakdown showed a total of 2,751. Dashboard: -9 subscribers in last 28 days. Subscriber changes for each period and daily impressions not recorded. Direct analytics URLs redirected to an artist error page; opened Analytics from the dashboard instead. No Verify-it's-you prompt; no changes.",
+  "content_source": "Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET. @FilingZero was not individually opened today; no Studio metrics were read. Data API CURRENT 2026-12-30 (2026-12-30T05:34:27-05:00; /workspace/desk-studio-pull/20261230/ledger-api.json): @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog. Rolling Studio KPIs LAST-KNOWN from 2026-12-29. Analytics API UNVERIFIED vs Studio. New public uploads on 2026-12-29: fq_AXXjgVBM (Berkshire long) and A5lrCxVj8hg (Berkshire Short).",
   "content": [],
   "recs": [],
   "seeded": false,
   "analytics_api_unverified": {
     "7d": {
-      "range": "2026-12-22..2026-12-28",
-      "views": 127,
-      "watch_hours": 0.4,
-      "subs_net": -3
+      "range": "2026-12-23..2026-12-29",
+      "views": 64,
+      "watch_hours": 0.3,
+      "subs_net": -2
     },
     "28d": {
-      "range": "2026-12-01..2026-12-28",
-      "views": 2749,
+      "range": "2026-12-02..2026-12-29",
+      "views": 2747,
       "watch_hours": 5.13,
       "subs_net": -8
     },
     "note": "Analytics API, UNVERIFIED vs Studio; not used for KPIs"
+  },
+  "studio_status": "UNVERIFIED",
+  "studio_error": "Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET. @FilingZero was not individually opened today; no Studio metrics were read.",
+  "last_known_studio": {
+    "status": "LAST-KNOWN",
+    "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json",
+    "day": "2026-12-29",
+    "values": {
+      "subs": 1403,
+      "earn": 1,
+      "earn_as_of": "Dec 24, 2026",
+      "shorts90": 394,
+      "an7": 0.5,
+      "views7": 131,
+      "an28": 5.2,
+      "views28": 2753,
+      "an7_range": "Dec 22 – Dec 28, 2026",
+      "an28_range": "Dec 1 – Dec 28, 2026",
+      "day_views": 4,
+      "day_watch_hours": 0.1,
+      "day_date": "2026-12-28",
+      "earn_target_shown_early": 3000,
+      "earn_ads_tier_target_shown": 4000
+    }
+  },
+  "metric_provenance": {
+    "earn": {
+      "status": "LAST-KNOWN",
+      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json"
+    },
+    "earn_as_of": {
+      "status": "LAST-KNOWN",
+      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json"
+    },
+    "shorts90": {
+      "status": "LAST-KNOWN",
+      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json"
+    },
+    "an7": {
+      "status": "LAST-KNOWN",
+      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json"
+    },
+    "views7": {
+      "status": "LAST-KNOWN",
+      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json"
+    },
+    "an28": {
+      "status": "LAST-KNOWN",
+      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json"
+    },
+    "views28": {
+      "status": "LAST-KNOWN",
+      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json"
+    },
+    "earn_target_shown_early": {
+      "status": "LAST-KNOWN",
+      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json"
+    },
+    "earn_ads_tier_target_shown": {
+      "status": "LAST-KNOWN",
+      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json"
+    },
+    "episodes_ctr_28d_window": {
+      "status": "LAST-KNOWN",
+      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json"
+    },
+    "subs": {
+      "status": "MISSING",
+      "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
+    },
+    "day_views": {
+      "status": "MISSING",
+      "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
+    },
+    "day_watch_hours": {
+      "status": "MISSING",
+      "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
+    },
+    "ctr_48h": {
+      "status": "MISSING",
+      "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
+    },
+    "subs_api_rounded": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261230/ledger-api.json"
+    },
+    "channel_views": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261230/ledger-api.json"
+    },
+    "video_count": {
+      "status": "CURRENT",
+      "source": "/workspace/desk-studio-pull/20261230/ledger-api.json"
+    },
+    "retention_by_episode": {
+      "status": "UNVERIFIED",
+      "source": "/workspace/desk-studio-pull/20261230/ledger-retention.json (Analytics API, UNVERIFIED vs Studio)"
+    }
   }
 }
