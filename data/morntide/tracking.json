@@ -1,14 +1,21 @@
 {
- "fetched": "2026-12-29T05:45-05:00",
+ "fetched": "2026-12-30T05:39-05:00",
  "subs_public": null,
- "studio_day": "2026-12-29",
- "subs_studio": 507,
+ "studio_day": "2026-12-30",
+ "subs_studio": null,
  "earn": 1091,
  "uploads": [
   {
+   "id": "uEiqmb5fkKI",
+   "title": "Coding & Deep Work Music — 50/10 Pomodoro Timer with Rain & Wurlitzer (2 Hours)",
+   "views": 5,
+   "duration": 7133,
+   "live": null
+  },
+  {
    "id": "jnpHZAaD9Kc",
    "title": "ADHD Deep Focus Music — 2 Hours Quiet Felt Piano for Reading & Work (No Lyrics)",
-   "views": 4,
+   "views": 5,
    "duration": 7207,
    "live": null
   },
@@ -22,7 +29,7 @@
   {
    "id": "Ei5sEtMMuds",
    "title": "50/10 Pomodoro Timer with Music — 2 Hours Deep Work & Study (Gentle Chimes, No Vocals)",
-   "views": 13,
+   "views": 14,
    "duration": 7266,
    "live": null
   },
@@ -36,7 +43,7 @@
   {
    "id": "GrIhjz2Opgc",
    "title": "Coding & Study Music — 2 Hours Rainy Window & Soft Felt Piano (No Vocals)",
-   "views": 17,
+   "views": 18,
    "duration": 7147,
    "live": null
   },
@@ -274,9 +281,17 @@
  ],
  "streams": [
   {
+   "id": "3UI5NBlJuf8",
+   "title": "Uninterrupted Work Hours Live — 50/10 Pomodoro Timer · Misty Pine Studio (No Vocals)",
+   "views": 20,
+   "duration": 40499,
+   "live": "was_live",
+   "tag": null
+  },
+  {
    "id": "0TTU4MXrTdI",
    "title": "ADHD Deep Focus Live — 50/10 Pomodoro Timer · Quiet Fireplace Library (No Lyrics)",
-   "views": 27,
+   "views": 33,
    "duration": 40499,
    "live": "was_live",
    "tag": null
@@ -284,7 +299,7 @@
   {
    "id": "ema_AhrnRao",
    "title": "Deep Work Music Live — 50/10 Pomodoro Timer · Coastal Morning Focus (No Vocals)",
-   "views": 13,
+   "views": 15,
    "duration": 40495,
    "live": "was_live",
    "tag": null
@@ -292,7 +307,7 @@
   {
    "id": "zuJsjC2rYO0",
    "title": "Coding & Study Music Live — 50/10 Pomodoro Timer · Rainy Night Desk (No Vocals)",
-   "views": 32,
+   "views": 39,
    "duration": 40496,
    "live": "was_live",
    "tag": null
@@ -308,7 +323,7 @@
   {
    "id": "5hL3oKJQmxI",
    "title": "ADHD Deep Focus Live — 50/10 Pomodoro Timer · Quiet Felt Piano (No Talking)",
-   "views": 33,
+   "views": 36,
    "duration": 40345,
    "live": "was_live",
    "tag": null
@@ -372,7 +387,7 @@
   {
    "id": "1zuwziVv4jc",
    "title": "Deep Work & Study Music Live — 50/10 Pomodoro Timer · Winter Cabin Focus (No Vocals)",
-   "views": 19,
+   "views": 20,
    "duration": 35099,
    "live": "was_live",
    "tag": null
@@ -647,7 +662,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-29)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-30)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

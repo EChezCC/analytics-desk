@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-12-01",
-  "end": "2026-12-28"
+  "start": "2026-12-02",
+  "end": "2026-12-29"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 491,
-  "sessions": 498,
-  "pageviews": 528,
+  "users": 487,
+  "sessions": 496,
+  "pageviews": 525,
   "daily": [
-   {
-    "day": "2026-12-01",
-    "users": 20,
-    "sessions": 20,
-    "pageviews": 21
-   },
    {
     "day": "2026-12-02",
     "users": 10,
@@ -177,13 +171,19 @@
     "users": 11,
     "sessions": 11,
     "pageviews": 11
+   },
+   {
+    "day": "2026-12-29",
+    "users": 16,
+    "sessions": 18,
+    "pageviews": 18
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 23,
-    "users": 22
+    "views": 26,
+    "users": 24
    },
    {
     "page": "/radar/",
@@ -192,8 +192,8 @@
    },
    {
     "page": "/guides/florida-channel-markers-icw",
-    "views": 17,
-    "users": 12
+    "views": 18,
+    "users": 13
    },
    {
     "page": "/tides/",
@@ -206,14 +206,14 @@
     "users": 5
    },
    {
-    "page": "/plan/",
+    "page": "/map/",
     "views": 6,
     "users": 6
    },
    {
-    "page": "/map/",
-    "views": 5,
-    "users": 5
+    "page": "/plan/",
+    "views": 6,
+    "users": 6
    },
    {
     "page": "/species/tarpon",
@@ -234,15 +234,15 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 433
+    "sessions": 426
    },
    {
     "channel": "Organic Search",
-    "sessions": 60
+    "sessions": 64
    },
    {
     "channel": "Referral",
-    "sessions": 3
+    "sessions": 4
    },
    {
     "channel": "AI Assistant",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 518,
-  "sessions": 526,
-  "pageviews": 559
+  "users": 514,
+  "sessions": 524,
+  "pageviews": 557
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10535 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 2,
-  "impressions": 187,
+  "impressions": 182,
   "top_queries": [
    {
     "query": "1.b 2.b",
@@ -291,12 +291,6 @@
     "position": 1
    },
    {
-    "query": "boating regs",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 71
-   },
-   {
     "query": "boating times",
     "clicks": 0,
     "impressions": 1,
@@ -315,16 +309,22 @@
     "position": 84.9
    },
    {
-    "query": "don roehr boat ramp",
-    "clicks": 0,
-    "impressions": 3,
-    "position": 63.7
-   },
-   {
     "query": "florida barge canal map",
     "clicks": 0,
     "impressions": 2,
     "position": 65.5
+   },
+   {
+    "query": "florida jet ski laws",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 96
+   },
+   {
+    "query": "florida law states that a boater under 21",
+    "clicks": 0,
+    "impressions": 4,
+    "position": 86.2
    }
   ]
  }

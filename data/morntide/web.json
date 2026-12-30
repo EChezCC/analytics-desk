@@ -1,8 +1,8 @@
 {
  "domain": "morntidemusic.com",
  "range": {
-  "start": "2026-12-01",
-  "end": "2026-12-28"
+  "start": "2026-12-02",
+  "end": "2026-12-29"
  },
  "ga4_note": "Admin API lookup unavailable (Admin API 403); using seo-api configured ID 558780885 (name not verified)",
  "ga4_property": "558780885",
@@ -110,26 +110,38 @@
  "bot_spikes": [],
  "gsc": {
   "property": "https://morntidemusic.com/",
-  "clicks": 1,
-  "impressions": 64,
+  "clicks": 2,
+  "impressions": 75,
   "top_queries": [
    {
     "query": "morntide",
     "clicks": 1,
-    "impressions": 17,
+    "impressions": 19,
     "position": 1.4
    },
    {
     "query": "brain focus",
     "clicks": 0,
-    "impressions": 13,
-    "position": 66.1
+    "impressions": 12,
+    "position": 65.5
+   },
+   {
+    "query": "coding focus",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 17
    },
    {
     "query": "morningtide music happy alarm clock",
     "clicks": 0,
     "impressions": 1,
     "position": 8
+   },
+   {
+    "query": "music for programming",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 15
    },
    {
     "query": "spa bowls",
