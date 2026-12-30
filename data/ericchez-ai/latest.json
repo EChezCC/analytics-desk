@@ -1,6 +1,6 @@
 {
   "day": "2026-12-30",
-  "generated_at": "2026-12-30T05:41:25-05:00",
+  "generated_at": "2026-12-30T07:42:54-05:00",
   "lane": "ericchez-ai",
   "channel": "@ericchez",
   "channel_name_seen": "Eric Chez — AI Workflows",
@@ -8,21 +8,21 @@
   "identity": {
     "check": "PASS",
     "method": "Data API channels.list(mine=true) id == UCapWr118A30WV240rJzaELw",
-    "at": "2026-12-30T05:41:25-05:00"
+    "at": "2026-12-30T07:42:54-05:00"
   },
   "kpis": {
-    "subs": null,
+    "subs": 55,
     "subs_api_rounded": 55,
-    "subs_status": "MISSING",
-    "subs_note": "Studio exact subs not read this run; Data API rounded 55 stored separately. Last-known Studio 55 as of 2026-12-29.",
+    "subs_status": "CURRENT",
+    "subs_note": "Studio exact count.",
     "subs_last_known": 55,
-    "subs_last_known_as_of": "2026-12-29",
-    "earn": null,
-    "earn_status": "UNVERIFIED",
-    "earn_last_known": 2,
-    "earn_last_known_as_of": "Dec 24, 2026",
+    "subs_last_known_as_of": "2026-12-30",
+    "earn": 2,
+    "earn_status": "CURRENT",
+    "earn_last_known": null,
+    "earn_last_known_as_of": null,
     "earn_target": 3000,
-    "earn_as_of": null,
+    "earn_as_of": "Dec 25, 2026",
     "an7": 0.9,
     "views7": 221,
     "an28": 81.45,
@@ -44,34 +44,27 @@
   "ypp": {
     "subs_target": 500,
     "subs_exact": {
-      "value": null,
-      "status": "MISSING",
-      "source": "Studio exact subscriber count (not available this run)",
-      "note": "Studio not read this run (no browser by design); daily routine passes it via --studio-json. Never falls back to the rounded API value."
-    },
-    "subs_last_known": {
       "value": 55,
-      "status": "LAST-KNOWN",
-      "source": "Studio eyes-on (daily routine)",
-      "as_of": "2026-12-29"
+      "status": "CURRENT",
+      "source": "Studio exact count"
     },
     "subs_api_rounded": {
       "value": 55,
       "status": "CURRENT",
-      "source": "Data API channels.list 2026-12-30T05:41-05:00",
+      "source": "Data API channels.list 2026-12-30T07:42-05:00",
       "note": "Rounded; never used as the exact count."
     },
     "watch_hours_target": {
       "value": 3000,
-      "status": "UNVERIFIED",
-      "source": "Brief/charter (4,000); live Earn meter target to be read by the daily Studio routine"
+      "status": "CURRENT",
+      "source": "Studio Earn meter"
     },
     "valid_public_hours": {
       "value": 2,
-      "status": "LAST-KNOWN",
+      "status": "CURRENT",
       "source": "Studio eyes-on (daily routine)",
-      "as_of": "Dec 24, 2026",
-      "note": "Studio Earn qualified public watch hours. Studio not read this run; Analytics API cannot give the Earn (public-only) figure."
+      "as_of": "Dec 25, 2026",
+      "note": "Studio Earn qualified public watch hours."
     },
     "analytics_365d": {
       "value": {
@@ -94,7 +87,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "public_at": {
         "value": "2026-12-07T11:00-05:00",
@@ -104,7 +97,7 @@
       "views": {
         "value": 130,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "likes": {
         "value": 2,
@@ -113,10 +106,10 @@
       },
       "ctr_48h_due": "2026-12-09T11:00-05:00",
       "ctr_48h_pct": {
-        "value": null,
-        "status": "MISSING",
-        "source": "Studio only (Analytics API v2 has no impressions/CTR)",
-        "note": "Window closed; daily routine must read Studio Reach and pass it via --studio-json."
+        "value": 9.5,
+        "status": "CURRENT",
+        "source": "Studio eyes-on (daily routine)",
+        "note": "impressions 253"
       },
       "analytics_views": {
         "value": 118,
@@ -158,7 +151,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "public_at": {
         "value": "2026-12-07T12:00-05:00",
@@ -168,7 +161,7 @@
       "views": {
         "value": 35,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "likes": {
         "value": 0,
@@ -177,10 +170,10 @@
       },
       "ctr_48h_due": "2026-12-09T12:00-05:00",
       "ctr_48h_pct": {
-        "value": null,
-        "status": "MISSING",
-        "source": "Studio only (Analytics API v2 has no impressions/CTR)",
-        "note": "Window closed; daily routine must read Studio Reach and pass it via --studio-json."
+        "value": 1.1,
+        "status": "CURRENT",
+        "source": "Studio eyes-on (daily routine)",
+        "note": "impressions 94"
       },
       "analytics_views": {
         "value": 35,
@@ -222,7 +215,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "public_at": {
         "value": "2026-12-08T11:00-05:00",
@@ -232,7 +225,7 @@
       "views": {
         "value": 14,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "likes": {
         "value": 0,
@@ -241,10 +234,10 @@
       },
       "ctr_48h_due": "2026-12-10T11:00-05:00",
       "ctr_48h_pct": {
-        "value": null,
-        "status": "MISSING",
-        "source": "Studio only (Analytics API v2 has no impressions/CTR)",
-        "note": "Window closed; daily routine must read Studio Reach and pass it via --studio-json."
+        "value": 0.0,
+        "status": "CURRENT",
+        "source": "Studio eyes-on (daily routine)",
+        "note": "impressions 208"
       },
       "analytics_views": {
         "value": 14,
@@ -286,7 +279,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "public_at": {
         "value": "2026-12-10T11:00-05:00",
@@ -294,9 +287,9 @@
         "source": "Data API snippet.publishedAt (Public time; no publishAt scheduled)"
       },
       "views": {
-        "value": 137,
+        "value": 138,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "likes": {
         "value": 0,
@@ -350,7 +343,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "public_at": {
         "value": "2026-12-10T12:00-05:00",
@@ -360,7 +353,7 @@
       "views": {
         "value": 102,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "likes": {
         "value": 0,
@@ -414,7 +407,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "public_at": {
         "value": "2026-12-12T11:00-05:00",
@@ -424,7 +417,7 @@
       "views": {
         "value": 107,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "likes": {
         "value": 3,
@@ -478,7 +471,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "public_at": {
         "value": "2026-12-14T11:00-05:00",
@@ -488,7 +481,7 @@
       "views": {
         "value": 38,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "likes": {
         "value": 0,
@@ -542,7 +535,7 @@
       "privacy": {
         "value": "public",
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "public_at": {
         "value": "2026-12-14T12:00-05:00",
@@ -552,7 +545,7 @@
       "views": {
         "value": 146,
         "status": "CURRENT",
-        "source": "Data API videos.list 2026-12-30T05:41-05:00"
+        "source": "Data API videos.list 2026-12-30T07:42-05:00"
       },
       "likes": {
         "value": 1,
@@ -604,9 +597,9 @@
       "label": "48h CTR",
       "threshold": "< 5.0%",
       "action": "Title/Thumb Option B swap (YCM) + GD audit",
-      "state": "NOT EVALUABLE",
-      "label_status": "MISSING",
-      "note": "No 48h CTR measured yet; first window closes 2026-12-09 11:00 ET (Studio-only metric)."
+      "state": "TRIGGERED",
+      "label_status": "CURRENT",
+      "note": "2 of 3 measured videos under 5.0%."
     },
     {
       "key": "retention_30s",
@@ -624,7 +617,7 @@
       "action": "15-20 min search-pillar pivot (Gemini)",
       "state": "NOT YET DUE",
       "label_status": "LAST-KNOWN",
-      "note": "Due 2027-01-10. Last-known valid public watch hours 2 (Studio Earn, as of Dec 24, 2026)."
+      "note": "Due 2027-01-10. Last-known valid public watch hours 2 (Studio Earn, as of Dec 25, 2026)."
     }
   ],
   "revenue": {
@@ -637,27 +630,27 @@
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     "adsense_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "note": "Analytics token has no yt-analytics-monetary scope; estimatedRevenue returns 401. Channel is pre-YPP."
     },
     "affiliates_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "note": "Affiliate payout dashboards (Awin, Railway, ElevenLabs) are Eric-owned and not readable here."
     },
     "packs_usd": {
       "value": 0.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard (Studio/Awin/Gumroad not re-read this run)",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "note": "Gumroad workflow-pack-ep01 is an unpublished draft (not for sale) per Projects/ericchez-ai/monetization-links.md."
     }
   },
@@ -670,16 +663,16 @@
       "value": 11.0,
       "status": "LAST-KNOWN",
       "source": "Projects/ericchez-ai/README.md YPP & Revenue Scoreboard",
-      "as_of": "2026-12-29",
-      "note": "ElevenLabs Creator logged 2026-12-29; no separate spend ledger exists for @ericchez in the vault (Projects/ledger-and-ruin/spend-tracker.md covers L&R only)."
+      "as_of": "2026-12-30",
+      "note": "ElevenLabs Creator logged 2026-12-30; no separate spend ledger exists for @ericchez in the vault (Projects/ledger-and-ruin/spend-tracker.md covers L&R only)."
     },
     "state": "OK, under $42 flag"
   },
   "studio_known": {
     "subs": 55,
     "earn": 2,
-    "as_of": "2026-12-29",
-    "earn_as_of": "Dec 24, 2026",
+    "as_of": "2026-12-30",
+    "earn_as_of": "Dec 25, 2026",
     "src": "Studio eyes-on (daily routine)",
     "tgt_h": 3000,
     "tgt_s": 500
@@ -704,7 +697,7 @@
     {
       "id": "Ns-2rJ8NAaM",
       "title": "Antigravity vs Grok Bot: Speed and Automation on 3 Logged Repo Tasks",
-      "views": 137
+      "views": 138
     },
     {
       "id": "cpQQCQ_kXgc",

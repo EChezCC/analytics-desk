@@ -1,76 +1,53 @@
 [
   {
     "day": "2026-12-30",
-    "subs": null,
-    "subs_status": "MISSING",
-    "subs_error": "Studio exact subscriber count missing because the shared Google browser profile was signed out. Not falling back to Data API rounded subscriberCount.",
+    "subs": 1403,
+    "subs_status": "CURRENT",
     "subs_api_rounded": 1400,
-    "earn": null,
-    "earn_as_of": null,
-    "an7": null,
-    "views7": null,
-    "an28": null,
-    "views28": null,
+    "earn": 1,
+    "earn_as_of": "Dec 25, 2026",
+    "an7": 0.5,
+    "views7": 185,
+    "an28": 5.3,
+    "views28": 2868,
     "day_views": null,
     "day_watch_hours": null,
     "day_date": "2026-12-29",
     "channel": "@FilingZero",
     "channel_id": "UCS-6nTe2OvY-DCUWZW2yCog",
     "lane": "ledger-and-ruin",
-    "studio_status": "UNVERIFIED",
-    "source": "Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET. @FilingZero was not individually opened today; no Studio metrics were read. Data API CURRENT: rounded subs 1400; channel_views 2733; video_count 16.",
+    "studio_status": "CURRENT",
+    "source": "Studio eyes-on re-read 2026-12-30 7:36 AM ET identity PASS Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog; subs 1,403 exact; Earn meter 1 qualified hour as of Dec 25, 2026; shorts90 394; 7d Dec 23-29 185 views / 0.5 h; 28d Dec 2-29 2,868 views / 5.3 h; Dec 29 single-day not recorded (null)",
     "channel_views": 2733,
     "video_count": 16,
-    "last_known_studio": {
-      "status": "LAST-KNOWN",
-      "source": "EChezCC/analytics-desk data/ledger-and-ruin/latest.json (2026-12-29); /workspace/desk-studio-pull/20261229/studio-proof/ledger/REPORT.json",
-      "day": "2026-12-29",
-      "values": {
-        "subs": 1403,
-        "earn": 1,
-        "earn_as_of": "Dec 24, 2026",
-        "shorts90": 394,
-        "an7": 0.5,
-        "views7": 131,
-        "an28": 5.2,
-        "views28": 2753,
-        "an7_range": "Dec 22 – Dec 28, 2026",
-        "an28_range": "Dec 1 – Dec 28, 2026",
-        "day_views": 4,
-        "day_watch_hours": 0.1,
-        "day_date": "2026-12-28",
-        "earn_target_shown_early": 3000,
-        "earn_ads_tier_target_shown": 4000
-      }
-    },
     "metric_provenance": {
       "earn": {
-        "status": "UNVERIFIED",
-        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json; previous value LAST-KNOWN in last_known_studio / earlier snapshots"
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
       },
       "earn_as_of": {
-        "status": "UNVERIFIED",
-        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json; previous value LAST-KNOWN in last_known_studio / earlier snapshots"
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
       },
       "shorts90": {
-        "status": "UNVERIFIED",
-        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json; previous value LAST-KNOWN in last_known_studio / earlier snapshots"
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
       },
       "an7": {
-        "status": "UNVERIFIED",
-        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json; previous value LAST-KNOWN in last_known_studio / earlier snapshots"
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
       },
       "views7": {
-        "status": "UNVERIFIED",
-        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json; previous value LAST-KNOWN in last_known_studio / earlier snapshots"
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
       },
       "an28": {
-        "status": "UNVERIFIED",
-        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json; previous value LAST-KNOWN in last_known_studio / earlier snapshots"
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
       },
       "views28": {
-        "status": "UNVERIFIED",
-        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json; previous value LAST-KNOWN in last_known_studio / earlier snapshots"
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
       },
       "earn_target_shown_early": {
         "status": "UNVERIFIED",
@@ -85,16 +62,16 @@
         "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json; previous value LAST-KNOWN in last_known_studio / earlier snapshots"
       },
       "subs": {
-        "status": "MISSING",
+        "status": "CURRENT",
         "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
       },
       "day_views": {
         "status": "MISSING",
-        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
+        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json; Dec 29 single-day not recorded in the re-read"
       },
       "day_watch_hours": {
         "status": "MISSING",
-        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json"
+        "source": "/workspace/desk-studio-pull/20261230/studio-proof/ledger/REPORT.json; Dec 29 single-day not recorded in the re-read"
       },
       "ctr_48h": {
         "status": "MISSING",
@@ -116,7 +93,8 @@
         "status": "UNVERIFIED",
         "source": "/workspace/desk-studio-pull/20261230/ledger-retention.json (Analytics API, UNVERIFIED vs Studio)"
       }
-    }
+    },
+    "shorts90": 394
   },
   {
     "day": "2026-12-29",

@@ -1,62 +1,62 @@
 [
  {
   "day": "2026-12-30",
-  "subs": null,
+  "subs": 9118,
   "earn": null,
-  "an7": null,
-  "an28": null,
-  "views7": null,
-  "views28": null,
+  "an7": 125591.0,
+  "an28": 389909.6,
+  "views7": 532333,
+  "views28": 1573434,
   "shorts90": null,
   "channel_views": 3177035,
   "video_count": 391,
   "earn_as_of": null,
-  "an7_range": null,
-  "an28_range": null,
-  "day_views": null,
-  "day_watch_hours": null,
+  "an7_range": "2026-12-23/2026-12-29",
+  "an28_range": "2026-12-02/2026-12-29",
+  "day_views": 60519,
+  "day_watch_hours": 17167.9,
   "day_date": "2026-12-29",
   "est_revenue_day_usd": null,
-  "rpm_28d_usd": null,
+  "rpm_28d_usd": 0.03,
   "channel": "@DJChezerecta",
   "channel_id": "UC9HS14jsqdRpXw9tGBPckeg",
-  "source": "YouTube Data API CURRENT 2026-12-30 5:34 AM ET + Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET; no Studio metrics were read today. 7d/28d/yesterday UNVERIFIED; earnings UNVERIFIED; Earn meters/shorts90 MISSING; subs MISSING; pull status UNVERIFIED",
-  "studio_status": "UNVERIFIED",
+  "source": "YouTube Data API CURRENT 2026-12-30 5:34 AM ET + Studio CURRENT re-read 2026-12-30 7:33-7:37 AM ET (identity URL CID UC9HS14jsqdRpXw9tGBPckeg; 7d/28d/yesterday CURRENT; earnings CURRENT from Revenue tab; Earn meters/shorts90 MISSING; subs 9118 Studio exact; pull status OK)",
+  "studio_status": "CURRENT",
   "metric_provenance": {
    "subs": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    },
    "an7": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    },
    "views7": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    },
    "an28": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    },
    "views28": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    },
    "day_watch_hours": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    },
    "watch_hours_7d": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    },
    "watch_hours_28d": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    },
    "earnings": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    },
    "earn": {
@@ -80,22 +80,22 @@
     "source": "/workspace/desk-studio-pull/20261230/chezerecta-api.json"
    },
    "day_views": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    },
    "est_revenue_day_usd": {
-    "status": "UNVERIFIED",
-    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json; Dec 29 day revenue display —; latest numeric 2026-12-28 $1.29"
    },
    "rpm_28d_usd": {
-    "status": "UNVERIFIED",
+    "status": "CURRENT",
     "source": "/workspace/desk-studio-pull/20261230/studio-proof/chezerecta/REPORT.json"
    }
   },
-  "notes": "subs MISSING. Studio subscriber count missing from REPORT.json (no e['subscribers'] and no realtime_subs). Not falling back to Data API rounded subscriberCount. Data API CURRENT rounded 9,120 as subs_api_rounded. Studio UNVERIFIED 2026-12-30: the shared Google browser profile was signed out for all three accounts at 5:34 AM ET; no Studio metrics were read today. Earnings and 7d/28d analytics UNVERIFIED. day_views/day_watch_hours for 2026-12-29 UNVERIFIED (null). Previous Studio figures are LAST-KNOWN from 2026-12-29. No snapshots backfilled for Nov 14–20.",
+  "notes": "subs 9,118 Studio exact. Data API rounded 9,120 as subs_api_rounded. Earn meters MISSING (LAST-KNOWN 3,304 as of 2026-10-23). earnings: 7d $7.11 / 28d $23.58 ranges Dec 23–29, 2026 / Dec 2–29, 2026; day revenue null (2026-12-29 em-dash / still processing); revenue_as_of 2026-12-28 (2026-12-28 $1.29); RPM 7d $0.03 / 28d $0.03; CPM 28d $3.80 / 7d $4.26; playbacks 7d 1103 / 28d 2787; 28d source hub WP $6.12 SF $17.46; Advanced mode WP $5.82 SF $16.73 Premium $1.04 (Premium omitted from 4-key contract object). an7 125591.0 h / views7 532,333 Dec 23–29, 2026; an28 389909.6 h / views28 1,573,434 Dec 2–29, 2026. day_views/day_watch_hours = Studio single-day for 2026-12-29. Earlier snapshots unchanged. No snapshots backfilled for Nov 14–20.",
   "subs_api_rounded": 9120,
-  "subs_note": "Studio subscriber count missing from REPORT.json (no e['subscribers'] and no realtime_subs). Not falling back to Data API rounded subscriberCount.",
-  "subs_error": "Studio subscriber count missing from REPORT.json (no e['subscribers'] and no realtime_subs). Not falling back to Data API rounded subscriberCount."
+  "subs_note": "Studio exact from realtime_subs 9,118 (Studio re-read 2026-12-30 7:33-7:37 AM ET). Earn meters not in REPORT.",
+  "subs_error": null
  },
  {
   "day": "2026-12-29",
