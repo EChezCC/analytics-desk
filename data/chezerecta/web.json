@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-12-02",
-  "end": "2026-12-29"
+  "start": "2026-12-03",
+  "end": "2026-12-30"
  },
  "ga4_property": "558598980",
  "ga4": {
   "users": 142,
-  "sessions": 166,
-  "pageviews": 272,
+  "sessions": 165,
+  "pageviews": 271,
   "daily": [
-   {
-    "day": "2026-12-02",
-    "users": 1,
-    "sessions": 2,
-    "pageviews": 2
-   },
    {
     "day": "2026-12-03",
     "users": 4,
@@ -177,6 +171,12 @@
     "users": 1,
     "sessions": 2,
     "pageviews": 16
+   },
+   {
+    "day": "2026-12-30",
+    "users": 1,
+    "sessions": 1,
+    "pageviews": 1
    }
   ],
   "top_pages": [
@@ -187,8 +187,8 @@
    },
    {
     "page": "/es/",
-    "views": 51,
-    "users": 32
+    "views": 49,
+    "users": 31
    },
    {
     "page": "/mixes/",
@@ -234,15 +234,15 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 89
+    "sessions": 88
    },
    {
     "channel": "Organic Search",
-    "sessions": 33
+    "sessions": 34
    },
    {
     "channel": "Organic Video",
-    "sessions": 33
+    "sessions": 32
    },
    {
     "channel": "Organic Social",
@@ -260,27 +260,27 @@
  },
  "ga4_raw": {
   "users": 148,
-  "sessions": 172,
-  "pageviews": 278
+  "sessions": 171,
+  "pageviews": 277
  },
- "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (697 paths)",
+ "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (701 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 20,
-  "impressions": 1299,
+  "clicks": 21,
+  "impressions": 1348,
   "top_queries": [
+   {
+    "query": "bachatas de los 90 y 2000",
+    "clicks": 2,
+    "impressions": 31,
+    "position": 8.1
+   },
    {
     "query": "bachata de los 2000",
     "clicks": 1,
     "impressions": 3,
     "position": 11
-   },
-   {
-    "query": "bachatas de los 90 y 2000",
-    "clicks": 1,
-    "impressions": 30,
-    "position": 8.1
    },
    {
     "query": "2000",
@@ -309,14 +309,14 @@
    {
     "query": "bachata 2000",
     "clicks": 0,
-    "impressions": 3,
-    "position": 21.7
+    "impressions": 4,
+    "position": 19
    },
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 35,
-    "position": 23.1
+    "impressions": 36,
+    "position": 23.0
    },
    {
     "query": "bachata 2026 romeo santos",

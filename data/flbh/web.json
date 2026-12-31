@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-12-02",
-  "end": "2026-12-29"
+  "start": "2026-12-03",
+  "end": "2026-12-30"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 487,
-  "sessions": 496,
-  "pageviews": 525,
+  "users": 490,
+  "sessions": 500,
+  "pageviews": 527,
   "daily": [
-   {
-    "day": "2026-12-02",
-    "users": 10,
-    "sessions": 10,
-    "pageviews": 11
-   },
    {
     "day": "2026-12-03",
     "users": 9,
@@ -177,23 +171,29 @@
     "users": 16,
     "sessions": 18,
     "pageviews": 18
+   },
+   {
+    "day": "2026-12-30",
+    "users": 13,
+    "sessions": 14,
+    "pageviews": 13
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 26,
-    "users": 24
+    "views": 30,
+    "users": 28
+   },
+   {
+    "page": "/guides/florida-channel-markers-icw",
+    "views": 19,
+    "users": 14
    },
    {
     "page": "/radar/",
     "views": 19,
     "users": 18
-   },
-   {
-    "page": "/guides/florida-channel-markers-icw",
-    "views": 18,
-    "users": 13
    },
    {
     "page": "/tides/",
@@ -234,11 +234,11 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 426
+    "sessions": 428
    },
    {
     "channel": "Organic Search",
-    "sessions": 64
+    "sessions": 65
    },
    {
     "channel": "Referral",
@@ -246,7 +246,7 @@
    },
    {
     "channel": "AI Assistant",
-    "sessions": 2
+    "sessions": 3
    },
    {
     "channel": "Organic Social",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 514,
-  "sessions": 524,
-  "pageviews": 557
+  "users": 516,
+  "sessions": 527,
+  "pageviews": 558
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10535 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
-  "clicks": 2,
-  "impressions": 182,
+  "clicks": 3,
+  "impressions": 173,
   "top_queries": [
    {
     "query": "1.b 2.b",
@@ -283,6 +283,12 @@
     "clicks": 0,
     "impressions": 1,
     "position": 74
+   },
+   {
+    "query": "boat weather radar",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 87
    },
    {
     "query": "boating",
@@ -305,8 +311,8 @@
    {
     "query": "cutter bank channel",
     "clicks": 0,
-    "impressions": 13,
-    "position": 84.9
+    "impressions": 7,
+    "position": 87.1
    },
    {
     "query": "florida barge canal map",
@@ -319,12 +325,6 @@
     "clicks": 0,
     "impressions": 1,
     "position": 96
-   },
-   {
-    "query": "florida law states that a boater under 21",
-    "clicks": 0,
-    "impressions": 4,
-    "position": 86.2
    }
   ]
  }

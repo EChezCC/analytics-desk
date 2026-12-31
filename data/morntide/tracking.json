@@ -1,14 +1,14 @@
 {
- "fetched": "2026-12-30T07:43-05:00",
+ "fetched": "2026-12-31T05:58-05:00",
  "subs_public": null,
- "studio_day": "2026-12-30",
- "subs_studio": 506,
- "earn": 1091,
+ "studio_day": "2026-12-31",
+ "subs_studio": 507,
+ "earn": 1101,
  "uploads": [
   {
    "id": "uEiqmb5fkKI",
    "title": "Coding & Deep Work Music — 50/10 Pomodoro Timer with Rain & Wurlitzer (2 Hours)",
-   "views": 5,
+   "views": 3,
    "duration": 7133,
    "live": null
   },
@@ -281,17 +281,17 @@
  ],
  "streams": [
   {
-   "id": "fHmqsHze_KU",
+   "id": "DS3u3ZgbbhQ",
    "title": "Deep Work & Reading Live — 50/10 Pomodoro Timer · Sunlit Terrace Music (No Talking)",
-   "views": null,
-   "duration": null,
-   "live": "is_upcoming",
+   "views": 6,
+   "duration": 32012,
+   "live": "was_live",
    "tag": null
   },
   {
    "id": "3UI5NBlJuf8",
    "title": "Uninterrupted Work Hours Live — 50/10 Pomodoro Timer · Misty Pine Studio (No Vocals)",
-   "views": 24,
+   "views": 23,
    "duration": 40499,
    "live": "was_live",
    "tag": null
@@ -299,7 +299,7 @@
   {
    "id": "0TTU4MXrTdI",
    "title": "ADHD Deep Focus Live — 50/10 Pomodoro Timer · Quiet Fireplace Library (No Lyrics)",
-   "views": 36,
+   "views": 41,
    "duration": 40499,
    "live": "was_live",
    "tag": null
@@ -315,7 +315,7 @@
   {
    "id": "zuJsjC2rYO0",
    "title": "Coding & Study Music Live — 50/10 Pomodoro Timer · Rainy Night Desk (No Vocals)",
-   "views": 39,
+   "views": 42,
    "duration": 40496,
    "live": "was_live",
    "tag": null
@@ -670,7 +670,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-30)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2026-12-31)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }
