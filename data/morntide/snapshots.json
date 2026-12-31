@@ -1,5 +1,104 @@
 [
  {
+  "day": "2026-12-31",
+  "subs": 507,
+  "subs_api_rounded": 507,
+  "earn": 1101,
+  "an7": 63.9,
+  "an28": 192.3,
+  "views7": 672,
+  "views28": 2764,
+  "channel_views": 25284,
+  "video_count": 125,
+  "channel": "@morntidemusic",
+  "channel_id": "UCjIlIYsKiIyUOVsHpItKOWA",
+  "source": "Studio eyes-on 2026-12-31 ~5:48-5:51 AM ET @morntidemusic / UCjIlIYsKiIyUOVsHpItKOWA (URL channel id + account menu; subs exact from Earn + dashboard Current subscribers (realtime_subs 507; live-count not opened); Earn, shorts90, 7d views/hours/CTR/impressions/subs_change, 28d, 28d CTR/impressions, yesterday, content top CURRENT; pull status OK) + Data API CURRENT 5:41 AM ET",
+  "notes": "Subs 507 CURRENT Studio exact (API 507; live-count not opened). Earn 1101 CURRENT (as of Dec 26, 2026; up from 1091 as of 2026-12-25). video_count 125 CURRENT Data API (was 123). shorts90 662 CURRENT. uploads_90d 3/3 CURRENT. 7d 63.9h/672 CURRENT (Dec 24 – Dec 30, 2026, -1). 28d 192.3h/2764 CURRENT (Dec 3 – Dec 30, 2026, +6). day_views/day_watch_hours = Studio single-day for 2026-12-30 (70 / 2.2h as displayed). CTR/impressions 28d CURRENT 0.8% / 48204. 7d CTR/impressions CURRENT 0.9% / 12726. Analytics API 2026-12-23..2026-12-29 7d 37.9h/546 views, 28d 2026-12-02..2026-12-29 168.7h/2675 views (UNVERIFIED vs Studio; lags a day; not used for KPIs). No snapshots backfilled for Nov 14–20. Comparison values LAST-KNOWN from 2026-12-30 desk. Sources: Studio /workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json; Data API /workspace/desk-studio-pull/20261231/morntide-api.json.",
+  "shorts90": 662,
+  "ctr28": 0.8,
+  "impr28": 48204,
+  "day_views": 70,
+  "day_watch_hours": 2.2,
+  "day_date": "2026-12-30",
+  "note": "All Studio figures CURRENT 2026-12-31 (eyes-on; pull status OK); subs 507 Studio exact; Earn 1101 as of Dec 26, 2026 (up from 1091); yesterday bars for 2026-12-30",
+  "metric_provenance": {
+   "subs": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "earn": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "shorts90": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "an7": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "views7": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "an28": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "views28": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "subs_api_rounded": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/morntide-api.json"
+   },
+   "video_count": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/morntide-api.json"
+   },
+   "channel_views": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/morntide-api.json"
+   },
+   "ctr28": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "impr28": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "ctr7": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "impr7": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "day_views": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "day_watch_hours": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "earn_as_of": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20261231/studio-proof/morntide/REPORT.json"
+   },
+   "videos": {
+    "status": "LAST-KNOWN",
+    "source": "YCM tools/populate_per_video_kpis.py 2026-12-30T11:01:07-05:00: 15 most recent Public uploads (Data API) + YouTube Analytics API; CTR only from recorded Studio figures."
+   }
+  },
+  "studio_status": "CURRENT",
+  "earn_as_of": "2026-12-26"
+ },
+ {
   "day": "2026-12-30",
   "subs": 506,
   "subs_api_rounded": 506,
