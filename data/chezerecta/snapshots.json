@@ -1,5 +1,107 @@
 [
  {
+  "day": "2027-01-01",
+  "subs": 9390,
+  "earn": null,
+  "an7": 116229.9,
+  "an28": 397534.8,
+  "views7": 525212,
+  "views28": 1674821,
+  "shorts90": null,
+  "channel_views": 3320301,
+  "video_count": 394,
+  "earn_as_of": null,
+  "an7_range": "2026-12-25/2026-12-31",
+  "an28_range": "2026-12-04/2026-12-31",
+  "day_views": 144229,
+  "day_watch_hours": 21234.1,
+  "day_date": "2026-12-31",
+  "est_revenue_day_usd": null,
+  "rpm_28d_usd": 0.03,
+  "channel": "@DJChezerecta",
+  "channel_id": "UC9HS14jsqdRpXw9tGBPckeg",
+  "source": "YouTube Data API CURRENT + Desk Studio eyes-on 2027-01-01 Jan 1 ~5:45 AM ET (identity_ok True, URL CID + seen DJ Chezerecta / @DJChezerecta; 7d/28d/yesterday CURRENT; earnings CURRENT from Revenue tab; Earn meters/shorts90 MISSING; subs 9390 Studio exact from realtime_subs (Studio dashboard); pull status PARTIAL)",
+  "studio_status": "CURRENT",
+  "metric_provenance": {
+   "subs": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "an7": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "views7": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "an28": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "views28": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "day_watch_hours": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "watch_hours_7d": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "watch_hours_28d": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "day_views": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "earnings": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "earn": {
+    "status": "MISSING",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "shorts90": {
+    "status": "MISSING",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   },
+   "channel_views": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/chezerecta-api.json"
+   },
+   "video_count": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/chezerecta-api.json"
+   },
+   "subs_api_rounded": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/chezerecta-api.json"
+   },
+   "videos": {
+    "status": "LAST-KNOWN",
+    "source": "YCM tools/populate_per_video_kpis.py 2026-12-31T06:02:48-05:00: 15 most recent Public uploads (Data API) + YouTube Analytics API; CTR only from recorded Studio figures."
+   },
+   "est_revenue_day_usd": {
+    "status": "MISSING",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json; Studio showed — (revenue still processing)"
+   },
+   "rpm_28d_usd": {
+    "status": "CURRENT",
+    "source": "/workspace/desk-studio-pull/20270101/studio-proof/chezerecta/REPORT.json"
+   }
+  },
+  "notes": "subs 9,390 Studio exact (realtime_subs (Studio dashboard)). Data API rounded 9,390 as subs_api_rounded. Earn meters MISSING (LAST-KNOWN 3,304 as of 2026-10-23). earnings: 7d $5.54 / 28d $23.4 ranges Dec 25 – Dec 31, 2026 / Dec 4 – Dec 31, 2026; day revenue null (2026-12-31 em-dash / still processing); revenue_as_of 2026-12-30 (2026-12-30 $0.76); RPM 7d $0.03 / 28d $0.03; CPM 28d $3.09; playbacks 7d 888 / 28d 2872; 28d source (Advanced) WP $6.09 SF $16.28 Premium $1.03 (Premium omitted from 4-key contract object). top earning video_id kept as in REPORT. an7 116229.9 h / views7 525,212 Dec 25 – Dec 31, 2026 (+738); an28 397534.8 h / views28 1,674,821 Dec 4 – Dec 31, 2026 (+2331); 7d CTR 5.3% on 3,910,359; 28d CTR 5.7% on 12,822,290. day_views/day_watch_hours = Studio single-day for 2026-12-31. No snapshots backfilled for Nov 14–20.",
+  "subs_api_rounded": 9390,
+  "subs_note": "Studio exact from realtime_subs (Studio dashboard) (Earn meters not in REPORT)",
+  "subs_error": null
+ },
+ {
   "day": "2026-12-31",
   "subs": 9199,
   "earn": null,
