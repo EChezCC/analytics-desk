@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-12-03",
-  "end": "2026-12-30"
+  "start": "2026-12-04",
+  "end": "2026-12-31"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 490,
-  "sessions": 500,
-  "pageviews": 527,
+  "users": 489,
+  "sessions": 499,
+  "pageviews": 526,
   "daily": [
-   {
-    "day": "2026-12-03",
-    "users": 9,
-    "sessions": 9,
-    "pageviews": 9
-   },
    {
     "day": "2026-12-04",
     "users": 32,
@@ -177,13 +171,19 @@
     "users": 13,
     "sessions": 14,
     "pageviews": 13
+   },
+   {
+    "day": "2026-12-31",
+    "users": 8,
+    "sessions": 8,
+    "pageviews": 8
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 30,
-    "users": 28
+    "views": 33,
+    "users": 31
    },
    {
     "page": "/guides/florida-channel-markers-icw",
@@ -216,11 +216,6 @@
     "users": 6
    },
    {
-    "page": "/species/tarpon",
-    "views": 5,
-    "users": 5
-   },
-   {
     "page": "/ramps/",
     "views": 4,
     "users": 4
@@ -229,6 +224,11 @@
     "page": "/ramps/hernando/mountain-lake-public-boat-ramp",
     "views": 4,
     "users": 3
+   },
+   {
+    "page": "/regulations/",
+    "views": 4,
+    "users": 4
    }
   ],
   "sources": [
@@ -238,7 +238,7 @@
    },
    {
     "channel": "Organic Search",
-    "sessions": 65
+    "sessions": 64
    },
    {
     "channel": "Referral",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 516,
-  "sessions": 527,
-  "pageviews": 558
+  "users": 515,
+  "sessions": 526,
+  "pageviews": 557
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10535 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 3,
-  "impressions": 173,
+  "impressions": 181,
   "top_queries": [
    {
     "query": "1.b 2.b",
@@ -311,20 +311,20 @@
    {
     "query": "cutter bank channel",
     "clicks": 0,
-    "impressions": 7,
-    "position": 87.1
+    "impressions": 1,
+    "position": 83
+   },
+   {
+    "query": "fl snook regulations",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 51
    },
    {
     "query": "florida barge canal map",
     "clicks": 0,
-    "impressions": 2,
-    "position": 65.5
-   },
-   {
-    "query": "florida jet ski laws",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 96
+    "impressions": 3,
+    "position": 66.3
    }
   ]
  }

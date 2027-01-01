@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-12-03",
-  "end": "2026-12-30"
+  "start": "2026-12-04",
+  "end": "2026-12-31"
  },
  "ga4_property": "558598980",
  "ga4": {
   "users": 142,
   "sessions": 165,
-  "pageviews": 271,
+  "pageviews": 267,
   "daily": [
-   {
-    "day": "2026-12-03",
-    "users": 4,
-    "sessions": 4,
-    "pageviews": 9
-   },
    {
     "day": "2026-12-04",
     "users": 6,
@@ -177,18 +171,24 @@
     "users": 1,
     "sessions": 1,
     "pageviews": 1
+   },
+   {
+    "day": "2026-12-31",
+    "users": 4,
+    "sessions": 4,
+    "pageviews": 5
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 100,
-    "users": 72
+    "views": 101,
+    "users": 73
    },
    {
     "page": "/es/",
-    "views": 49,
-    "users": 31
+    "views": 48,
+    "users": 30
    },
    {
     "page": "/mixes/",
@@ -197,8 +197,8 @@
    },
    {
     "page": "/es/releases/cumbia-originals-mix-2026/",
-    "views": 13,
-    "users": 11
+    "views": 11,
+    "users": 9
    },
    {
     "page": "/player/",
@@ -206,14 +206,14 @@
     "users": 1
    },
    {
-    "page": "/es/releases/cumbia-mix-2026/",
-    "views": 8,
-    "users": 5
-   },
-   {
     "page": "/es/player/",
     "views": 7,
     "users": 4
+   },
+   {
+    "page": "/es/releases/cumbia-mix-2026/",
+    "views": 7,
+    "users": 5
    },
    {
     "page": "/es/releases/salsa-baul/",
@@ -234,19 +234,19 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 88
+    "sessions": 87
    },
    {
     "channel": "Organic Search",
-    "sessions": 34
+    "sessions": 35
    },
    {
     "channel": "Organic Video",
-    "sessions": 32
+    "sessions": 33
    },
    {
     "channel": "Organic Social",
-    "sessions": 9
+    "sessions": 8
    },
    {
     "channel": "Referral",
@@ -259,22 +259,22 @@
   ]
  },
  "ga4_raw": {
-  "users": 148,
-  "sessions": 171,
-  "pageviews": 277
+  "users": 149,
+  "sessions": 172,
+  "pageviews": 274
  },
  "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (701 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 21,
-  "impressions": 1348,
+  "clicks": 23,
+  "impressions": 1432,
   "top_queries": [
    {
     "query": "bachatas de los 90 y 2000",
     "clicks": 2,
-    "impressions": 31,
-    "position": 8.1
+    "impressions": 32,
+    "position": 7.8
    },
    {
     "query": "bachata de los 2000",
@@ -309,20 +309,20 @@
    {
     "query": "bachata 2000",
     "clicks": 0,
-    "impressions": 4,
-    "position": 19
+    "impressions": 3,
+    "position": 13.7
    },
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 36,
-    "position": 23.0
+    "impressions": 37,
+    "position": 23
    },
    {
     "query": "bachata 2026 romeo santos",
     "clicks": 0,
-    "impressions": 1,
-    "position": 10
+    "impressions": 2,
+    "position": 10.5
    },
    {
     "query": "bachata 90",
