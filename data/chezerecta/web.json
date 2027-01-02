@@ -1,21 +1,15 @@
 {
  "domain": "djchezerecta.com",
  "range": {
-  "start": "2026-12-04",
-  "end": "2026-12-31"
+  "start": "2026-12-05",
+  "end": "2027-01-01"
  },
  "ga4_property": "558598980",
  "ga4": {
-  "users": 142,
-  "sessions": 165,
-  "pageviews": 267,
+  "users": 139,
+  "sessions": 162,
+  "pageviews": 262,
   "daily": [
-   {
-    "day": "2026-12-04",
-    "users": 6,
-    "sessions": 6,
-    "pageviews": 8
-   },
    {
     "day": "2026-12-05",
     "users": 2,
@@ -177,13 +171,19 @@
     "users": 4,
     "sessions": 4,
     "pageviews": 5
+   },
+   {
+    "day": "2027-01-01",
+    "users": 3,
+    "sessions": 3,
+    "pageviews": 3
    }
   ],
   "top_pages": [
    {
     "page": "/",
-    "views": 101,
-    "users": 73
+    "views": 98,
+    "users": 70
    },
    {
     "page": "/es/",
@@ -196,14 +196,14 @@
     "users": 2
    },
    {
-    "page": "/es/releases/cumbia-originals-mix-2026/",
-    "views": 11,
-    "users": 9
-   },
-   {
     "page": "/player/",
     "views": 11,
     "users": 1
+   },
+   {
+    "page": "/es/releases/cumbia-originals-mix-2026/",
+    "views": 10,
+    "users": 8
    },
    {
     "page": "/es/player/",
@@ -226,15 +226,15 @@
     "users": 4
    },
    {
-    "page": "/releases/",
-    "views": 4,
-    "users": 2
+    "page": "/es/releases/bachatas-de-los-90s-y-2000s/",
+    "views": 3,
+    "users": 3
    }
   ],
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 87
+    "sessions": 86
    },
    {
     "channel": "Organic Search",
@@ -242,11 +242,11 @@
    },
    {
     "channel": "Organic Video",
-    "sessions": 33
+    "sessions": 35
    },
    {
     "channel": "Organic Social",
-    "sessions": 8
+    "sessions": 4
    },
    {
     "channel": "Referral",
@@ -259,28 +259,28 @@
   ]
  },
  "ga4_raw": {
-  "users": 149,
-  "sessions": 172,
-  "pageviews": 274
+  "users": 146,
+  "sessions": 169,
+  "pageviews": 269
  },
  "ga4_filter": "hostName in djchezerecta.com (+www), pagePath in sitemap allowlist (701 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:djchezerecta.com",
-  "clicks": 23,
-  "impressions": 1432,
+  "clicks": 24,
+  "impressions": 1675,
   "top_queries": [
    {
     "query": "bachatas de los 90 y 2000",
     "clicks": 2,
-    "impressions": 32,
-    "position": 7.8
+    "impressions": 35,
+    "position": 7.7
    },
    {
     "query": "bachata de los 2000",
     "clicks": 1,
-    "impressions": 3,
-    "position": 11
+    "impressions": 4,
+    "position": 10.8
    },
    {
     "query": "2000",
@@ -315,8 +315,8 @@
    {
     "query": "bachata 2000 hits",
     "clicks": 0,
-    "impressions": 37,
-    "position": 23
+    "impressions": 38,
+    "position": 23.0
    },
    {
     "query": "bachata 2026 romeo santos",

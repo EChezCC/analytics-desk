@@ -1,21 +1,15 @@
 {
  "domain": "flboatinghub.com",
  "range": {
-  "start": "2026-12-04",
-  "end": "2026-12-31"
+  "start": "2026-12-05",
+  "end": "2027-01-01"
  },
  "ga4_property": "546216215",
  "ga4": {
-  "users": 489,
-  "sessions": 499,
-  "pageviews": 526,
+  "users": 468,
+  "sessions": 478,
+  "pageviews": 505,
   "daily": [
-   {
-    "day": "2026-12-04",
-    "users": 32,
-    "sessions": 32,
-    "pageviews": 32
-   },
    {
     "day": "2026-12-05",
     "users": 37,
@@ -177,6 +171,12 @@
     "users": 8,
     "sessions": 8,
     "pageviews": 8
+   },
+   {
+    "day": "2027-01-01",
+    "users": 11,
+    "sessions": 11,
+    "pageviews": 11
    }
   ],
   "top_pages": [
@@ -196,14 +196,14 @@
     "users": 18
    },
    {
-    "page": "/tides/",
-    "views": 8,
-    "users": 8
-   },
-   {
     "page": "/destinations/",
     "views": 7,
     "users": 5
+   },
+   {
+    "page": "/tides/",
+    "views": 7,
+    "users": 7
    },
    {
     "page": "/map/",
@@ -234,7 +234,7 @@
   "sources": [
    {
     "channel": "Direct",
-    "sessions": 428
+    "sessions": 407
    },
    {
     "channel": "Organic Search",
@@ -255,16 +255,16 @@
   ]
  },
  "ga4_raw": {
-  "users": 515,
-  "sessions": 526,
-  "pageviews": 557
+  "users": 495,
+  "sessions": 506,
+  "pageviews": 537
  },
  "ga4_filter": "hostName in flboatinghub.com (+www), pagePath in sitemap allowlist (10535 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "sc-domain:flboatinghub.com",
   "clicks": 3,
-  "impressions": 181,
+  "impressions": 189,
   "top_queries": [
    {
     "query": "1.b 2.b",
@@ -273,16 +273,10 @@
     "position": 3
    },
    {
-    "query": "boat ramp palm beach",
-    "clicks": 0,
-    "impressions": 2,
-    "position": 53.5
-   },
-   {
     "query": "boat ramps in tampa",
     "clicks": 0,
-    "impressions": 1,
-    "position": 74
+    "impressions": 2,
+    "position": 69.5
    },
    {
     "query": "boat weather radar",
@@ -303,12 +297,6 @@
     "position": 98
    },
    {
-    "query": "channel markers",
-    "clicks": 0,
-    "impressions": 1,
-    "position": 3
-   },
-   {
     "query": "cutter bank channel",
     "clicks": 0,
     "impressions": 1,
@@ -325,6 +313,18 @@
     "clicks": 0,
     "impressions": 3,
     "position": 66.3
+   },
+   {
+    "query": "florida jet ski laws",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 96
+   },
+   {
+    "query": "franklin boat launch",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 86
    }
   ]
  }

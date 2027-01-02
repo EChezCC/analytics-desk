@@ -290,12 +290,16 @@
     {
      "day": "2027-01-01",
      "value": 507
+    },
+    {
+     "day": "2027-01-02",
+     "value": 507
     }
    ],
-   "rate_per_day": 0.101,
-   "window": "2026-10-14 to 2027-01-01 (79 days)",
+   "rate_per_day": 0.1,
+   "window": "2026-10-14 to 2027-01-02 (80 days)",
    "last": 507,
-   "projected": "2040-04-30",
+   "projected": "2040-07-02",
    "status": "projected"
   },
   {
@@ -574,12 +578,16 @@
     {
      "day": "2026-12-27",
      "value": 1102
+    },
+    {
+     "day": "2026-12-28",
+     "value": 1125
     }
    ],
-   "rate_per_day": 2.228,
-   "window": "2026-10-09 to 2026-12-27 (79 days)",
-   "last": 1102,
-   "projected": "2030-07-20",
+   "rate_per_day": 2.487,
+   "window": "2026-10-09 to 2026-12-28 (80 days)",
+   "last": 1125,
+   "projected": "2030-02-26",
    "status": "projected"
   }
  ]

@@ -1,14 +1,14 @@
 {
- "fetched": "2027-01-01T05:55-05:00",
+ "fetched": "2027-01-02T05:51-05:00",
  "subs_public": null,
- "studio_day": "2027-01-01",
+ "studio_day": "2027-01-02",
  "subs_studio": 507,
- "earn": 1102,
+ "earn": 1125,
  "uploads": [
   {
    "id": "vCUAQ7DVXoQ",
    "title": "Study & Reading Music — 2 Hours Quiet Fireplace Library & Felt Piano (No Vocals)",
-   "views": 4,
+   "views": 7,
    "duration": 7276,
    "live": null
   },
@@ -50,7 +50,7 @@
   {
    "id": "GrIhjz2Opgc",
    "title": "Coding & Study Music — 2 Hours Rainy Window & Soft Felt Piano (No Vocals)",
-   "views": 19,
+   "views": 20,
    "duration": 7147,
    "live": null
   },
@@ -183,7 +183,7 @@
   {
    "id": "s-IjylbAUDY",
    "title": "Deep Work Ambience: 2 Hours of Ocean Waves on a Rocky Cliff | Morntide",
-   "views": 51,
+   "views": 53,
    "duration": 7201,
    "live": null
   },
@@ -288,9 +288,17 @@
  ],
  "streams": [
   {
+   "id": "Nk4MwbLhhP8",
+   "title": "Uninterrupted Focus Live — 50/10 Pomodoro Timer · Morning Desk Music (Gentle Chimes)",
+   "views": 1,
+   "duration": 887,
+   "live": "was_live",
+   "tag": null
+  },
+  {
    "id": "pqBHFTuSBjc",
    "title": "Study With Me Live — 50/10 Pomodoro Timer · Calm Winter Piano (No Vocals)",
-   "views": 34,
+   "views": 39,
    "duration": 40499,
    "live": "was_live",
    "tag": null
@@ -298,7 +306,7 @@
   {
    "id": "DS3u3ZgbbhQ",
    "title": "Deep Work & Reading Live — 50/10 Pomodoro Timer · Sunlit Terrace Music (No Talking)",
-   "views": 9,
+   "views": 10,
    "duration": 32012,
    "live": "was_live",
    "tag": null
@@ -314,7 +322,7 @@
   {
    "id": "0TTU4MXrTdI",
    "title": "ADHD Deep Focus Live — 50/10 Pomodoro Timer · Quiet Fireplace Library (No Lyrics)",
-   "views": 42,
+   "views": 45,
    "duration": 40499,
    "live": "was_live",
    "tag": null
@@ -330,7 +338,7 @@
   {
    "id": "zuJsjC2rYO0",
    "title": "Coding & Study Music Live — 50/10 Pomodoro Timer · Rainy Night Desk (No Vocals)",
-   "views": 54,
+   "views": 61,
    "duration": 40496,
    "live": "was_live",
    "tag": null
@@ -685,7 +693,7 @@
  ],
  "sources": {
   "youtube": "yt-dlp public /videos and /streams tabs",
-  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2027-01-01)",
+  "hours": "YouTube Studio Earn reading in data/morntide/latest.json (2027-01-02)",
   "releases": "DistroKid Streaming Link Registry CSV"
  }
 }

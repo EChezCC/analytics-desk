@@ -1,22 +1,16 @@
 {
  "domain": "morntidemusic.com",
  "range": {
-  "start": "2026-12-04",
-  "end": "2026-12-31"
+  "start": "2026-12-05",
+  "end": "2027-01-01"
  },
  "ga4_note": "Admin API lookup unavailable (Admin API 403); using seo-api configured ID 558780885 (name not verified)",
  "ga4_property": "558780885",
  "ga4": {
-  "users": 9,
-  "sessions": 15,
-  "pageviews": 30,
+  "users": 8,
+  "sessions": 13,
+  "pageviews": 28,
   "daily": [
-   {
-    "day": "2026-12-04",
-    "users": 1,
-    "sessions": 2,
-    "pageviews": 2
-   },
    {
     "day": "2026-12-09",
     "users": 1,
@@ -57,8 +51,8 @@
   "top_pages": [
    {
     "page": "/",
-    "views": 18,
-    "users": 7
+    "views": 16,
+    "users": 6
    },
    {
     "page": "/pomodoro/",
@@ -94,24 +88,20 @@
    {
     "channel": "Organic Search",
     "sessions": 5
-   },
-   {
-    "channel": "Organic Video",
-    "sessions": 2
    }
   ]
  },
  "ga4_raw": {
-  "users": 10,
-  "sessions": 16,
-  "pageviews": 37
+  "users": 9,
+  "sessions": 14,
+  "pageviews": 35
  },
  "ga4_filter": "hostName in morntidemusic.com (+www), pagePath in sitemap allowlist (187 paths)",
  "bot_spikes": [],
  "gsc": {
   "property": "https://morntidemusic.com/",
   "clicks": 2,
-  "impressions": 94,
+  "impressions": 108,
   "top_queries": [
    {
     "query": "morntide",
@@ -136,6 +126,12 @@
     "clicks": 0,
     "impressions": 2,
     "position": 18.5
+   },
+   {
+    "query": "coding musicale",
+    "clicks": 0,
+    "impressions": 1,
+    "position": 20
    },
    {
     "query": "morningtide music happy alarm clock",
