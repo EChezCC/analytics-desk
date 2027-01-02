@@ -780,20 +780,22 @@
       "kind": "Short",
       "publishedAt": "2026-12-30T16:05:39Z",
       "duration_s": 55,
-      "views": 1136,
+      "views": 1135,
       "views_source": "Data API videos.list statistics.viewCount",
-      "analytics_views": null,
-      "watch_hours": null,
-      "avd_seconds": null,
-      "ctr_pct": null,
-      "ctr_status": "MISSING",
-      "ctr_source": "No Studio CTR recorded for this video in latest.json or studio-proof; not estimated",
-      "avd_pct": null,
-      "avd_status": "MISSING",
-      "retention_30s_pct": null,
-      "retention_30s_status": "MISSING",
-      "retention_note": "No audienceWatchRatio rows yet.",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-30..2026-12-31; UNVERIFIED vs Studio)"
+      "analytics_views": 544,
+      "watch_hours": 0.25,
+      "avd_seconds": 31,
+      "ctr_pct": 0,
+      "ctr_status": "CURRENT",
+      "ctr_source": "Studio 28d thumbnail CTR recorded in latest.json kpis.episodes_ctr_28d_window",
+      "avd_pct": 56.66,
+      "avd_status": "CURRENT",
+      "retention_30s_pct": 35.71,
+      "retention_30s_status": "CURRENT",
+      "retention_note": "nearest point elapsedVideoTimeRatio=0.55 to 30s/55s=0.545",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-30..2027-01-01; UNVERIFIED vs Studio)",
+      "impressions": 30,
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "A5lrCxVj8hg",
@@ -803,7 +805,7 @@
       "duration_s": 55,
       "views": 115,
       "views_source": "Data API videos.list statistics.viewCount",
-      "analytics_views": 115,
+      "analytics_views": 116,
       "watch_hours": 0.117,
       "avd_seconds": 31,
       "ctr_pct": 0,
@@ -814,9 +816,9 @@
       "retention_30s_pct": 36.36,
       "retention_30s_status": "CURRENT",
       "retention_note": "nearest point elapsedVideoTimeRatio=0.55 to 30s/55s=0.545",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-29..2026-12-31; UNVERIFIED vs Studio)",
-      "impressions": 49,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-29..2027-01-01; UNVERIFIED vs Studio)",
+      "impressions": 50,
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "fq_AXXjgVBM",
@@ -824,12 +826,12 @@
       "kind": "Long",
       "publishedAt": "2026-12-29T16:00:20Z",
       "duration_s": 1052,
-      "views": 6,
+      "views": 8,
       "views_source": "Data API videos.list statistics.viewCount",
       "analytics_views": 2,
       "watch_hours": 0.0,
       "avd_seconds": 0,
-      "ctr_pct": 0.4,
+      "ctr_pct": 0.7,
       "ctr_status": "CURRENT",
       "ctr_source": "Studio 28d thumbnail CTR recorded in latest.json kpis.episodes_ctr_28d_window",
       "avd_pct": 0.0,
@@ -837,9 +839,9 @@
       "retention_30s_pct": null,
       "retention_30s_status": "MISSING",
       "retention_note": "No audienceWatchRatio rows yet.",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-29..2026-12-31; UNVERIFIED vs Studio)",
-      "impressions": 266,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-29..2027-01-01; UNVERIFIED vs Studio)",
+      "impressions": 277,
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "_Mr7QmdN6T8",
@@ -860,9 +862,9 @@
       "retention_30s_pct": null,
       "retention_30s_status": "MISSING",
       "retention_note": "No audienceWatchRatio rows yet.",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-23..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-23..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 36,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "8Xlbvg5HBdU",
@@ -883,9 +885,9 @@
       "retention_30s_pct": null,
       "retention_30s_status": "MISSING",
       "retention_note": "No audienceWatchRatio rows yet.",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-22..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-22..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 34,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "KBd0cLlWiuc",
@@ -906,9 +908,9 @@
       "retention_30s_pct": null,
       "retention_30s_status": "MISSING",
       "retention_note": "No audienceWatchRatio rows yet.",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-22..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-22..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 320,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "WsD8wpU6AVU",
@@ -929,9 +931,9 @@
       "retention_30s_pct": 5.0,
       "retention_30s_status": "CURRENT",
       "retention_note": "nearest point elapsedVideoTimeRatio=0.68 to 30s/44s=0.682",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-19..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-19..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 12,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "CHWpRKP4EYc",
@@ -952,9 +954,9 @@
       "retention_30s_pct": 24.76,
       "retention_30s_status": "CURRENT",
       "retention_note": "nearest point elapsedVideoTimeRatio=0.75 to 30s/40s=0.750",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-18..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-18..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 24,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "J0RS8FcqP1s",
@@ -975,9 +977,9 @@
       "retention_30s_pct": null,
       "retention_30s_status": "MISSING",
       "retention_note": "No audienceWatchRatio rows yet.",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-18..2026-12-31; UNVERIFIED vs Studio)",
-      "impressions": 144,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-18..2027-01-01; UNVERIFIED vs Studio)",
+      "impressions": 145,
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "KEQ5mD7f2SM",
@@ -998,9 +1000,9 @@
       "retention_30s_pct": null,
       "retention_30s_status": "MISSING",
       "retention_note": "No audienceWatchRatio rows yet.",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-16..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-16..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 14,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "nbMiJk9uIrw",
@@ -1021,9 +1023,9 @@
       "retention_30s_pct": null,
       "retention_30s_status": "MISSING",
       "retention_note": "No audienceWatchRatio rows yet.",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-15..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-15..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 42,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "Wcs_8EzGQk8",
@@ -1044,9 +1046,9 @@
       "retention_30s_pct": null,
       "retention_30s_status": "MISSING",
       "retention_note": "No audienceWatchRatio rows yet.",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-15..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-15..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 89,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "W3r_9ZILk_o",
@@ -1067,9 +1069,9 @@
       "retention_30s_pct": 25.84,
       "retention_30s_status": "CURRENT",
       "retention_note": "nearest point elapsedVideoTimeRatio=0.75 to 30s/40s=0.750",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-12..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-12..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 29,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "11pgKeCR2QE",
@@ -1090,9 +1092,9 @@
       "retention_30s_pct": 24.32,
       "retention_30s_status": "CURRENT",
       "retention_note": "nearest point elapsedVideoTimeRatio=0.81 to 30s/37s=0.811",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-11..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-11..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 54,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     },
     {
       "id": "LmdDvONPUaI",
@@ -1102,7 +1104,7 @@
       "duration_s": 686,
       "views": 7,
       "views_source": "Data API videos.list statistics.viewCount",
-      "analytics_views": 6,
+      "analytics_views": 7,
       "watch_hours": 0.2,
       "avd_seconds": 152,
       "ctr_pct": 0,
@@ -1113,10 +1115,10 @@
       "retention_30s_pct": null,
       "retention_30s_status": "MISSING",
       "retention_note": "No audienceWatchRatio rows yet.",
-      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-11..2026-12-31; UNVERIFIED vs Studio)",
+      "analytics_source": "YouTube Analytics API (video==ID; lifetime since publish, 2026-12-11..2027-01-01; UNVERIFIED vs Studio)",
       "impressions": 87,
-      "ctr_window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window"
+      "ctr_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window"
     }
   ],
-  "videos_source": "YCM tools/populate_per_video_kpis.py 2027-01-01T05:57:10-05:00: 15 most recent Public uploads (Data API) + YouTube Analytics API; CTR only from recorded Studio figures."
+  "videos_source": "YCM tools/populate_per_video_kpis.py 2027-01-02T05:52:45-05:00: 15 most recent Public uploads (Data API) + YouTube Analytics API; CTR only from recorded Studio figures."
 }
