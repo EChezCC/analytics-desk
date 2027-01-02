@@ -1,5 +1,5 @@
 {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "channel": "@FilingZero",
   "channel_name_seen": "Filing Zero",
   "lane": "ledger-and-ruin",
@@ -8,40 +8,40 @@
     "subs": 1403,
     "subs_api_rounded": 1400,
     "subs_status": "CURRENT",
-    "subs_note": "Studio exact Current subscribers 1,403 on Filing Zero dashboard (eyes-on 2027-01-01, REPORT realtime_subs). Data API rounded 1400 stored separately as subs_api_rounded.",
+    "subs_note": "Studio exact Current subscribers 1,403 on Filing Zero dashboard (eyes-on 2027-01-02, REPORT realtime_subs). Data API rounded 1400 stored separately as subs_api_rounded.",
     "earn": 1,
-    "earn_as_of": "Dec 27, 2026",
+    "earn_as_of": "Dec 28, 2026",
     "earn_status": "CURRENT",
     "earn_target_shown_early": 3000,
     "earn_ads_tier_target_shown": 4000,
-    "earn_note": "Studio Earn eyes-on 2027-01-01 identity PASS Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog. Eligibility meter visibly shows 1 qualified watch hours (last 365 days) and 394 qualified Shorts views, as of Dec 27, 2026. Not blank. Prior desk 2026-12-31 recorded Earn 1 as of Dec 26, 2026. Early-access watch-hour bar shown 3,000; ads tier 4,000. Not an 8,000h bar.",
+    "earn_note": "Studio Earn eyes-on 2027-01-02 identity PASS Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog. Eligibility meter visibly shows 1 qualified watch hours (last 365 days) and 394 qualified Shorts views, as of Dec 28, 2026. Not blank. Prior desk 2027-01-01 recorded Earn 1 as of Dec 27, 2026. Early-access watch-hour bar shown 3,000; ads tier 4,000. Not an 8,000h bar.",
     "shorts90": 394,
     "an7": 0.7,
     "views7": 1272,
     "an28": 5.9,
     "views28": 4015,
-    "an7_range": "Dec 25 – Dec 31, 2026",
-    "an28_range": "Dec 4 – Dec 31, 2026",
+    "an7_range": "Dec 26, 2026 – Jan 1, 2027",
+    "an28_range": "Dec 5, 2026 – Jan 1, 2027",
     "analytics_status": "CURRENT",
-    "day_views": 602,
-    "day_watch_hours": 0.3,
-    "day_date": "2026-12-31",
+    "day_views": 1,
+    "day_watch_hours": 0.0,
+    "day_date": "2027-01-01",
     "day_status": "CURRENT",
-    "day_note": "Studio single-day Dec 31, 2026: 602 views / 0.3 h, as recorded in today's REPORT.json (Dec 31, 2026 row saved in ledger_day.png).",
-    "channel_views": 3485,
+    "day_note": "Studio single-day Jan 1, 2027: 1 views / 0.0 h, as recorded in today's REPORT.json (Jan 1, 2027 row saved in ledger_day.png).",
+    "channel_views": 4001,
     "video_count": 17,
     "ctr_48h": null,
     "ctr_48h_status": "MISSING",
-    "ctr_48h_note": "Studio shows no first-48h window (eyes-on 2027-01-01); ctr_48h MISSING, no true-48h CTR trip evaluated. kpis.episodes_ctr_28d_window separately records ctr_lifetime_pct (since published) and ctr_28d_window_pct (Last 28 days, Dec 4 – Dec 31, 2026); neither is 48h CTR. fq_AXXjgVBM: since published 0.4%; 28d 0.4% on 266 impressions; KBd0cLlWiuc: since published 0.9%; 28d 0.9% on 320 impressions; J0RS8FcqP1s: since published 0.7%; 28d 0.7% on 144 impressions; Wcs_8EzGQk8: since published 1.1%; 28d 1.1% on 89 impressions; LmdDvONPUaI: since published not shown; 28d 0% on 87 impressions; 3gZUiqM2nU4: since published 1.0%; 28d 1.0% on 303 impressions; A5lrCxVj8hg: since published not shown; 28d 0% on 49 impressions; _Mr7QmdN6T8: since published not shown; 28d 0% on 36 impressions; 8Xlbvg5HBdU: since published not shown; 28d 0% on 34 impressions; WsD8wpU6AVU: since published not shown; 28d 0% on 12 impressions; CHWpRKP4EYc: since published not shown; 28d 0% on 24 impressions; KEQ5mD7f2SM: since published not shown; 28d 0% on 14 impressions; nbMiJk9uIrw: since published not shown; 28d 0% on 42 impressions; W3r_9ZILk_o: since published not shown; 28d 0% on 29 impressions; 11pgKeCR2QE: since published not shown; 28d 0% on 54 impressions; vX0sdZTLaRI: since published not shown; 28d 0% on 33 impressions;",
+    "ctr_48h_note": "Studio shows no first-48h window (eyes-on 2027-01-02); ctr_48h MISSING, no true-48h CTR trip evaluated. kpis.episodes_ctr_28d_window separately records ctr_lifetime_pct (since published) and ctr_28d_window_pct (Last 28 days, Dec 4 – Dec 31, 2026); neither is 48h CTR. fq_AXXjgVBM: since published 0.7%; 28d 0.7% on 277 impressions; KBd0cLlWiuc: since published 0.9%; 28d 0.9% on 320 impressions; J0RS8FcqP1s: since published 0.7%; 28d 0.7% on 145 impressions; Wcs_8EzGQk8: since published 1.1%; 28d 1.1% on 89 impressions; LmdDvONPUaI: since published not shown; 28d 0% on 87 impressions; 3gZUiqM2nU4: since published 1.0%; 28d 1.0% on 304 impressions; MQFEQsH2PRY: since published not shown; 28d 0% on 30 impressions; A5lrCxVj8hg: since published not shown; 28d 0% on 50 impressions; _Mr7QmdN6T8: since published not shown; 28d 0% on 36 impressions; 8Xlbvg5HBdU: since published not shown; 28d 0% on 34 impressions; WsD8wpU6AVU: since published not shown; 28d 0% on 12 impressions; CHWpRKP4EYc: since published not shown; 28d 0% on 24 impressions; KEQ5mD7f2SM: since published not shown; 28d 0% on 14 impressions; nbMiJk9uIrw: since published not shown; 28d 0% on 42 impressions; W3r_9ZILk_o: since published not shown; 28d 0% on 29 impressions; 11pgKeCR2QE: since published not shown; 28d 0% on 54 impressions; vX0sdZTLaRI: since published not shown; 28d 0% on 36 impressions;",
     "retention_30s": null,
     "avd_pct": null,
     "retention_status": "UNVERIFIED",
-    "retention_note": "Per-episode values in kpis.retention_by_episode (Analytics API, UNVERIFIED vs Studio). 30s retention available only for A5lrCxVj8hg 36.36%, WsD8wpU6AVU 5.0%, CHWpRKP4EYc 24.76%, W3r_9ZILk_o 25.84%, 11pgKeCR2QE 24.32%, vX0sdZTLaRI 43.75%; other episodes returned 0 retention points. Window: 14 calendar days starting on publication date in America/Los_Angeles (YouTube Analytics day boundary), capped at today. Do not treat movement from the prior day as a like-for-like change. AVD % unusable for MQFEQsH2PRY (raw None). Channel-level retention_30s / avd_pct left null. Not treated as a retention or AVD trip.",
+    "retention_note": "Per-episode values in kpis.retention_by_episode (Analytics API, UNVERIFIED vs Studio). 30s retention available only for MQFEQsH2PRY 35.71%, A5lrCxVj8hg 36.36%, WsD8wpU6AVU 5.0%, CHWpRKP4EYc 24.76%, W3r_9ZILk_o 25.84%, 11pgKeCR2QE 24.32%, vX0sdZTLaRI 43.75%; other episodes returned 0 retention points. Window: 14 calendar days starting on publication date in America/Los_Angeles (YouTube Analytics day boundary), capped at today. Do not treat movement from the prior day as a like-for-like change. Channel-level retention_30s / avd_pct left null. Not treated as a retention or AVD trip.",
     "pivot": {
       "week": 4,
       "pivot_start": "2026-12-07",
       "week5_under_1500h": false,
-      "note": "Week 4 of the pivot (started 2026-12-07; week = days since start // 7 + 1). Week-5 collapse-pillar trigger not applicable (not yet Week 5). Earn meter visibly 1 qualified public watch hours as of Dec 27, 2026."
+      "note": "Week 4 of the pivot (started 2026-12-07; week = days since start // 7 + 1). Week-5 collapse-pillar trigger not applicable (not yet Week 5). Earn meter visibly 1 qualified public watch hours as of Dec 28, 2026."
     },
     "monetization": {
       "beehiiv": "Newsletter moved to dedicated MailerLite account 2856073 (The Filing Zero Dossier); beehiiv unused. Subscriber/click/revenue counts not in vault files: UNVERIFIED.",
@@ -69,17 +69,17 @@
         "published_at_note": "published_at as in REPORT (date only)",
         "ctr_48h": null,
         "ctr_48h_status": "MISSING",
-        "ctr_28d_window_pct": 0.4,
-        "impressions_28d_window": 266,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window_pct": 0.7,
+        "impressions_28d_window": 277,
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Since published (Dec 29, 2026 – Jan 1, 2027); no 48h window in Studio",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Since published (Dec 29, 2026 – Jan 2, 2027); no 48h window in Studio",
         "video_id_note": "video_id as read on screen; Data API title matches",
-        "ctr_lifetime_pct": 0.4,
-        "impressions_lifetime": 269,
+        "ctr_lifetime_pct": 0.7,
+        "impressions_lifetime": 280,
         "status": "CURRENT",
-        "ctr_lifetime_window": "Since published (2026-12-29 — Now, read 2027-01-01); NOT a first-48h window",
+        "ctr_lifetime_window": "Since published (2026-12-29 — Now, read 2027-01-02); NOT a first-48h window",
         "ctr_lifetime_status": "CURRENT"
       },
       {
@@ -91,15 +91,15 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0.9,
         "impressions_28d_window": 320,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Since published (Dec 22, 2026 – Jan 1, 2027); no 48h window in Studio",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Since published (Dec 22, 2026 – Jan 2, 2027); no 48h window in Studio",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": 0.9,
         "impressions_lifetime": 320,
         "status": "CURRENT",
-        "ctr_lifetime_window": "Since published (2026-12-22 — Now, read 2027-01-01); NOT a first-48h window",
+        "ctr_lifetime_window": "Since published (2026-12-22 — Now, read 2027-01-02); NOT a first-48h window",
         "ctr_lifetime_status": "CURRENT"
       },
       {
@@ -110,16 +110,16 @@
         "ctr_48h": null,
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0.7,
-        "impressions_28d_window": 144,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "impressions_28d_window": 145,
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Since published (Dec 18, 2026 – Jan 1, 2027); no 48h window in Studio",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Since published (Dec 18, 2026 – Jan 2, 2027); no 48h window in Studio",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": 0.7,
-        "impressions_lifetime": 144,
+        "impressions_lifetime": 145,
         "status": "CURRENT",
-        "ctr_lifetime_window": "Since published (2026-12-18 — Now, read 2027-01-01); NOT a first-48h window",
+        "ctr_lifetime_window": "Since published (2026-12-18 — Now, read 2027-01-02); NOT a first-48h window",
         "ctr_lifetime_status": "CURRENT"
       },
       {
@@ -131,15 +131,15 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 1.1,
         "impressions_28d_window": 89,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Since published (Dec 15, 2026 – Jan 1, 2027); no 48h window in Studio",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Since published (Dec 15, 2026 – Jan 2, 2027); no 48h window in Studio",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": 1.1,
         "impressions_lifetime": 89,
         "status": "CURRENT",
-        "ctr_lifetime_window": "Since published (2026-12-15 — Now, read 2027-01-01); NOT a first-48h window",
+        "ctr_lifetime_window": "Since published (2026-12-15 — Now, read 2027-01-02); NOT a first-48h window",
         "ctr_lifetime_status": "CURRENT"
       },
       {
@@ -151,15 +151,15 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
         "impressions_28d_window": 87,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Since published (Dec 11, 2026 – Jan 1, 2027); no 48h window in Studio; CTR — MISSING (main Reach card). Separate Reach funnel shows 0.0% Thumbnail click-through rate for Dec 11 – Dec 31, 2026",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Since published (Dec 11, 2026 – Jan 2, 2027); no 48h window in Studio; CTR — MISSING (main Reach card). Separate Reach funnel shows 0.0% Thumbnail click-through rate for Dec 11, 2026 – Jan 1, 2027",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": 87,
         "status": "CURRENT",
-        "ctr_lifetime_window": "Since published (2026-12-11 — Now, read 2027-01-01); NOT a first-48h window",
+        "ctr_lifetime_window": "Since published (2026-12-11 — Now, read 2027-01-02); NOT a first-48h window",
         "ctr_lifetime_status": "MISSING",
         "funnel_ctr_pct": 0.0
       },
@@ -171,17 +171,35 @@
         "ctr_48h": null,
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 1.0,
-        "impressions_28d_window": 303,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "impressions_28d_window": 304,
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Since published (Dec 9, 2026 – Jan 1, 2027); no 48h window in Studio",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Since published (Dec 9, 2026 – Jan 2, 2027); no 48h window in Studio",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": 1.0,
-        "impressions_lifetime": 303,
+        "impressions_lifetime": 304,
         "status": "CURRENT",
-        "ctr_lifetime_window": "Since published (2026-12-09 — Now, read 2027-01-01); NOT a first-48h window",
+        "ctr_lifetime_window": "Since published (2026-12-09 — Now, read 2027-01-02); NOT a first-48h window",
         "ctr_lifetime_status": "CURRENT"
+      },
+      {
+        "video_id": "MQFEQsH2PRY",
+        "title": "Berkshire's Insurance Float: $84B to $176B (2014–2025) & Acquisitions #shorts",
+        "published_at": "2026-12-30",
+        "published_at_note": "published_at as in REPORT (date only)",
+        "ctr_48h": null,
+        "ctr_48h_status": "MISSING",
+        "ctr_28d_window_pct": 0,
+        "impressions_28d_window": 30,
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
+        "ctr_window_parse_note": null,
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "video_id_note": "video_id as read on screen; Data API title matches",
+        "ctr_lifetime_pct": null,
+        "impressions_lifetime": null,
+        "status": "CURRENT"
       },
       {
         "video_id": "A5lrCxVj8hg",
@@ -191,11 +209,11 @@
         "ctr_48h": null,
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
-        "impressions_28d_window": 49,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "impressions_28d_window": 50,
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Last 28 days (Dec 4 – Dec 31, 2026); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null,
@@ -210,10 +228,10 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
         "impressions_28d_window": 36,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Last 28 days (Dec 4 – Dec 31, 2026); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null,
@@ -228,10 +246,10 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
         "impressions_28d_window": 34,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Last 28 days (Dec 4 – Dec 31, 2026); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null,
@@ -246,10 +264,10 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
         "impressions_28d_window": 12,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Last 28 days (Dec 4 – Dec 31, 2026); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null,
@@ -264,10 +282,10 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
         "impressions_28d_window": 24,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Last 28 days (Dec 4 – Dec 31, 2026); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null,
@@ -282,10 +300,10 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
         "impressions_28d_window": 14,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Last 28 days (Dec 4 – Dec 31, 2026); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null,
@@ -300,10 +318,10 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
         "impressions_28d_window": 42,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Last 28 days (Dec 4 – Dec 31, 2026); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null,
@@ -318,10 +336,10 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
         "impressions_28d_window": 29,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Last 28 days (Dec 4 – Dec 31, 2026); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null,
@@ -336,10 +354,10 @@
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
         "impressions_28d_window": 54,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Last 28 days (Dec 4 – Dec 31, 2026); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null,
@@ -353,26 +371,15 @@
         "ctr_48h": null,
         "ctr_48h_status": "MISSING",
         "ctr_28d_window_pct": 0,
-        "impressions_28d_window": 33,
-        "ctr_28d_window": "Last 28 days (Dec 4 – Dec 31, 2026); NOT a first-48h window",
+        "impressions_28d_window": 36,
+        "ctr_28d_window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); NOT a first-48h window",
         "ctr_window_parse_note": null,
-        "window": "Last 28 days (Dec 4 – Dec 31, 2026) Advanced Content table thumbnail CTR; NOT a first-48h window",
-        "label": "Last 28 days (Dec 4 – Dec 31, 2026); no 48h window in Studio; Advanced Content table thumbnail CTR",
+        "window": "Last 28 days (Dec 5, 2026 – Jan 1, 2027) Advanced Content table thumbnail CTR; NOT a first-48h window",
+        "label": "Last 28 days (Dec 5, 2026 – Jan 1, 2027); no 48h window in Studio; Advanced Content table thumbnail CTR",
         "video_id_note": "video_id as read on screen; Data API title matches",
         "ctr_lifetime_pct": null,
         "impressions_lifetime": null,
         "status": "CURRENT"
-      },
-      {
-        "video_id": "MQFEQsH2PRY",
-        "title": "Berkshire's Insurance Float: $84B to $176B (2014–2025) & Acquisitions #shorts",
-        "published_at": "2026-12-30T16:05:39Z",
-        "ctr_48h": null,
-        "ctr_48h_status": "MISSING",
-        "ctr_28d_window_pct": null,
-        "impressions_28d_window": null,
-        "label": "Excluded: published 2026-12-30T16:05:39Z, under 48h old at the Studio read.",
-        "status": "EXCLUDED"
       }
     ],
     "retention_by_episode": [
@@ -381,32 +388,30 @@
         "title": "Berkshire's Insurance Float: $84B to $176B (2014–2025) & Acquisitions #shorts",
         "privacy": "public",
         "duration_sec": 55,
-        "analytics_api_views": null,
-        "avd_pct": null,
-        "avd_status": "MISSING",
-        "retention_points": 0,
-        "retention_30s_pct": null,
-        "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-30..2027-01-01 (UNVERIFIED vs Studio)",
-        "range": "2026-12-30..2027-01-01",
+        "analytics_api_views": 544,
+        "avd_pct": 56.66,
+        "avd_status": "UNVERIFIED",
+        "retention_points": 100,
+        "retention_30s_pct": 35.71,
+        "retention_30s_status": "UNVERIFIED",
+        "source": "Analytics API ledger-retention.json range 2026-12-30..2027-01-02 (UNVERIFIED vs Studio)",
+        "range": "2026-12-30..2027-01-02",
         "kind": "short",
-        "avd_raw": null,
-        "avd_note": "averageViewPercentage not returned (null); not recorded",
-        "retention_30s_note": "no retention curve returned (0 points)"
+        "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.55 (30s of 55s = 0.545) x 100"
       },
       {
         "video_id": "A5lrCxVj8hg",
         "title": "Berkshire's 10-Q: Approximately $178.5B in Insurance Float #shorts",
         "privacy": "public",
         "duration_sec": 55,
-        "analytics_api_views": 115,
+        "analytics_api_views": 116,
         "avd_pct": 56.61999999999999,
         "avd_status": "UNVERIFIED",
         "retention_points": 100,
         "retention_30s_pct": 36.36,
         "retention_30s_status": "UNVERIFIED",
-        "source": "Analytics API ledger-retention.json range 2026-12-29..2027-01-01 (UNVERIFIED vs Studio)",
-        "range": "2026-12-29..2027-01-01",
+        "source": "Analytics API ledger-retention.json range 2026-12-29..2027-01-02 (UNVERIFIED vs Studio)",
+        "range": "2026-12-29..2027-01-02",
         "kind": "short",
         "retention_30s_note": "audienceWatchRatio at elapsed_ratio 0.55 (30s of 55s = 0.545) x 100"
       },
@@ -421,8 +426,8 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-29..2027-01-01 (UNVERIFIED vs Studio)",
-        "range": "2026-12-29..2027-01-01",
+        "source": "Analytics API ledger-retention.json range 2026-12-29..2027-01-02 (UNVERIFIED vs Studio)",
+        "range": "2026-12-29..2027-01-02",
         "kind": "long",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
@@ -437,8 +442,8 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-23..2027-01-01 (UNVERIFIED vs Studio)",
-        "range": "2026-12-23..2027-01-01",
+        "source": "Analytics API ledger-retention.json range 2026-12-23..2027-01-02 (UNVERIFIED vs Studio)",
+        "range": "2026-12-23..2027-01-02",
         "kind": "short",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
@@ -453,8 +458,8 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-22..2027-01-01 (UNVERIFIED vs Studio)",
-        "range": "2026-12-22..2027-01-01",
+        "source": "Analytics API ledger-retention.json range 2026-12-22..2027-01-02 (UNVERIFIED vs Studio)",
+        "range": "2026-12-22..2027-01-02",
         "kind": "short",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
@@ -469,8 +474,8 @@
         "retention_points": 0,
         "retention_30s_pct": null,
         "retention_30s_status": "MISSING",
-        "source": "Analytics API ledger-retention.json range 2026-12-22..2027-01-01 (UNVERIFIED vs Studio)",
-        "range": "2026-12-22..2027-01-01",
+        "source": "Analytics API ledger-retention.json range 2026-12-22..2027-01-02 (UNVERIFIED vs Studio)",
+        "range": "2026-12-22..2027-01-02",
         "kind": "long",
         "retention_30s_note": "no retention curve returned (0 points)"
       },
@@ -667,23 +672,23 @@
         "retention_30s_note": "no retention curve returned (0 points)"
       }
     ],
-    "episodes_ctr_28d_window_status": "CURRENT (re-read 2027-01-01 from Studio REPORT and verified against screenshots; 28d and since-published CTR stored separately; NOT a first-48h window)"
+    "episodes_ctr_28d_window_status": "CURRENT (re-read 2027-01-02 from Studio REPORT and verified against screenshots; 28d and since-published CTR stored separately; NOT a first-48h window)"
   },
-  "content_source": "Studio eyes-on 2027-01-01 ~5:51 AM ET (REPORT read_at 2027-01-01T05:51:23-05:00) Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog identity PASS + Data API CURRENT. Analytics API UNVERIFIED vs Studio. Initial Ledger URL returned a permission error because another channel was active; switched via avatar > Switch account and verified identity before reading. All 16 requested videos are Public. Studio Content checked: all 10 Videos, all 23 Shorts, and Live (no live streams). No additional eligible Public uploads. MQFEQsH2PRY (Dec 30 Short) is Public but not yet 48 hours old (eligible Jan 1, 2027, 11:05 AM ET). Remaining uploads are Unlisted or Private. Both Earn eligibility tiers as of Dec 27, 2026. Memberships not used. Analytics are current through Dec 31, 2026; total reach includes Official Artist Channel and Other channels. Advanced mode opened through UI. Reach date options included First 24 hours but no First 48 hours; recorded CTR values are not 48-hour CTR. Long episodes read from top Reach metrics; Shorts from 28-day Advanced Content table. Red Lobster LmdDvONPUaI main Reach CTR showed an em dash (MISSING); separate funnel showed 0.0%. Dec 31 daily subscriber change displayed an em dash; daily impressions and CTR were not collected for the single day. New long fq_AXXjgVBM separate funnel: 266 impressions, 0.4% CTR, Dec 29–31, 2026. Dashboard banner was informational (Your 2026 Artist Recap is ready); no new strikes or restrictions observed. No sign-in or verification prompt. No YouTube changes. Desktop screenshots saved proof files.",
+  "content_source": "Studio eyes-on 2027-01-02 ~5:51 AM ET (REPORT read_at 2027-01-02T05:48:39-05:00) Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog identity PASS + Data API CURRENT. Analytics API UNVERIFIED vs Studio. Read-only live check; signed in. Switched to Filing Zero via avatar > Switch account and verified the channel URL and account menu before reading. All 17 eligible videos are Public. Studio Content checked: all 10 Videos, all 23 Shorts, and Live (no live streams). No additional eligible Public uploads. Remaining uploads are Unlisted or Private. Both Earn eligibility tiers as of Dec 28, 2026; first tier target is 3,000 qualified watch hours, ads tier 4,000. Memberships not used. Analytics are current through Jan 1, 2027; total reach includes Official Artist Channel and Other channels. No delayed-data retries needed. Advanced mode opened through UI. Reach date options included First 24 hours but no First 48 hours; recorded CTR values are not 48-hour CTR. Long episodes read from top Reach metrics; Shorts from 28-day Advanced Content table. Red Lobster LmdDvONPUaI main Reach CTR showed an em dash (MISSING); separate funnel showed 0.0%. Jan 1 daily subscriber change displayed an em dash; daily impressions and CTR were not collected for the single day. New Berkshire long fq_AXXjgVBM separate funnel: 277 impressions, 0.7% CTR, Dec 29, 2026 – Jan 1, 2027. No sign-in or verification prompt. No YouTube changes.",
   "content": [],
   "recs": [],
   "seeded": false,
   "analytics_api_unverified": {
     "7d": {
-      "range": "2026-12-25..2026-12-31",
-      "views": 124,
-      "watch_hours": 0.17,
-      "subs_net": -2
+      "range": "2026-12-26..2027-01-01",
+      "views": 670,
+      "watch_hours": 0.42,
+      "subs_net": -1
     },
     "28d": {
-      "range": "2026-12-04..2026-12-31",
-      "views": 2867,
-      "watch_hours": 5.32,
+      "range": "2026-12-05..2027-01-01",
+      "views": 3413,
+      "watch_hours": 5.57,
       "subs_net": -8
     },
     "note": "Analytics API, UNVERIFIED vs Studio; not used for KPIs"
@@ -693,78 +698,78 @@
   "metric_provenance": {
     "earn": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "earn_as_of": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "shorts90": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "an7": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "views7": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "an28": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "views28": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "earn_target_shown_early": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "earn_ads_tier_target_shown": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "episodes_ctr_28d_window": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "subs": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "day_views": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "day_watch_hours": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
     },
     "ctr_48h": {
       "status": "MISSING",
-      "source": "/workspace/desk-studio-pull/20270101/studio-proof/ledger/REPORT.json; Studio shows no first-48h window"
+      "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json; Studio shows no first-48h window"
     },
     "subs_api_rounded": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/ledger-api.json"
+      "source": "/workspace/desk-studio-pull/20270102/ledger-api.json"
     },
     "channel_views": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/ledger-api.json"
+      "source": "/workspace/desk-studio-pull/20270102/ledger-api.json"
     },
     "video_count": {
       "status": "CURRENT",
-      "source": "/workspace/desk-studio-pull/20270101/ledger-api.json"
+      "source": "/workspace/desk-studio-pull/20270102/ledger-api.json"
     },
     "retention_by_episode": {
       "status": "UNVERIFIED",
-      "source": "/workspace/desk-studio-pull/20270101/ledger-retention.json (Analytics API, UNVERIFIED vs Studio)"
+      "source": "/workspace/desk-studio-pull/20270102/ledger-retention.json (Analytics API, UNVERIFIED vs Studio)"
     },
     "videos": {
-      "status": "CURRENT",
+      "status": "LAST-KNOWN",
       "source": "YCM tools/populate_per_video_kpis.py 2027-01-01T05:57:10-05:00: 15 most recent Public uploads (Data API) + YouTube Analytics API; CTR only from recorded Studio figures."
     }
   },
