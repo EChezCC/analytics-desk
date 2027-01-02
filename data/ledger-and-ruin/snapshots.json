@@ -1,5 +1,106 @@
 [
   {
+    "day": "2027-01-02",
+    "subs": 1403,
+    "subs_api_rounded": 1400,
+    "earn": 1,
+    "earn_as_of": "Dec 28, 2026",
+    "an7": 0.7,
+    "views7": 1272,
+    "an28": 5.9,
+    "views28": 4015,
+    "day_views": 1,
+    "day_watch_hours": 0.0,
+    "day_date": "2027-01-01",
+    "channel": "@FilingZero",
+    "channel_id": "UCS-6nTe2OvY-DCUWZW2yCog",
+    "lane": "ledger-and-ruin",
+    "source": "Studio eyes-on 2027-01-02 identity PASS Filing Zero / @FilingZero / UCS-6nTe2OvY-DCUWZW2yCog; subs 1,403 exact; Earn meter visibly 1 qualified hours as of Dec 28, 2026; 7d/28d Studio CURRENT; Jan 1 day 1 views / 0.0 h",
+    "subs_status": "CURRENT",
+    "studio_status": "CURRENT",
+    "channel_views": 4001,
+    "video_count": 17,
+    "metric_provenance": {
+      "earn": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "earn_as_of": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "shorts90": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "an7": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "views7": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "an28": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "views28": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "earn_target_shown_early": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "earn_ads_tier_target_shown": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "episodes_ctr_28d_window": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "subs": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "day_views": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "day_watch_hours": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json"
+      },
+      "ctr_48h": {
+        "status": "MISSING",
+        "source": "/workspace/desk-studio-pull/20270102/studio-proof/ledger/REPORT.json; Studio shows no first-48h window"
+      },
+      "subs_api_rounded": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/ledger-api.json"
+      },
+      "channel_views": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/ledger-api.json"
+      },
+      "video_count": {
+        "status": "CURRENT",
+        "source": "/workspace/desk-studio-pull/20270102/ledger-api.json"
+      },
+      "retention_by_episode": {
+        "status": "UNVERIFIED",
+        "source": "/workspace/desk-studio-pull/20270102/ledger-retention.json (Analytics API, UNVERIFIED vs Studio)"
+      },
+      "videos": {
+        "status": "LAST-KNOWN",
+        "source": "YCM tools/populate_per_video_kpis.py 2027-01-01T05:57:10-05:00: 15 most recent Public uploads (Data API) + YouTube Analytics API; CTR only from recorded Studio figures."
+      }
+    },
+    "shorts90": 394
+  },
+  {
     "day": "2027-01-01",
     "subs": 1403,
     "subs_api_rounded": 1400,
